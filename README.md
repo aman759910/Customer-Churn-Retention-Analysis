@@ -27,7 +27,7 @@ A business-analyst portfolio project for a **fictional** subscription streaming 
 | [03_user_stories.md](docs/03_user_stories.md) | 11 user stories with Given/When/Then acceptance criteria and MoSCoW priority |
 | [04_traceability_matrix.md](docs/04_traceability_matrix.md) | Business need → requirement → story → test |
 | [05_data_dictionary.md](docs/05_data_dictionary.md) | Every field, relationship and data quality rule |
-| [06_dashboard_wireframe.md](docs/06_dashboard_wireframe.md) | Agreed layout of both dashboard pages |
+| [06_dashboard_wireframe.md](docs/06_dashboard_wireframe.md) | Planned layout of both dashboard pages |
 | [07_UAT_test_cases.md](docs/07_UAT_test_cases.md) | 14 test cases with expected results from the SQL |
 | [08_insights_and_recommendations.md](docs/08_insights_and_recommendations.md) | One-page summary for the sponsor |
 
@@ -38,6 +38,9 @@ sql/         analysis_queries.sql   (13 queries: quality checks, KPIs, segments,
 powerbi/     dax_measures.txt       (columns, measures, expected test values)
 docs/        BRD, FRD, user stories, RTM, data dictionary, wireframe, UAT, insights
 BUILD_GUIDE.md   step-by-step Power BI build
+Churn_Dashboard.pbix   the Power BI file (open in Power BI Desktop)
+Churn_Dashboard.pdf    exported 2-page dashboard
+images/          dashboard previews
 ```
 
 ## How to reproduce
@@ -52,6 +55,11 @@ BUILD_GUIDE.md   step-by-step Power BI build
 - Correlation is not causation: the analysis shows association between tickets and churn, not proof of cause.
 
 ## Dashboard (Power BI)
+![Churn Overview page](images/dashboard_overview.png)
+![Why They Leave and Who Is At Risk page](images/dashboard_risk.png)
+
+Full PDF: [Churn_Dashboard.pdf](Churn_Dashboard.pdf)
+
 `Churn_Dashboard.pbix` has two pages: **Churn Overview** (KPI cards, churn by contract, plan, tenure, monthly churn trend, 5 slicers) and **Why They Leave and Who Is At Risk** (reasons, ticket bands, age, payment, city, and an at-risk table of active customers scoring 4-5, sorted by score then tickets). Open it in Power BI Desktop; the CSVs are in `data/`.
 
 ## Build notes and learnings
