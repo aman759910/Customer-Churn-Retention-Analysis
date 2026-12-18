@@ -36,8 +36,8 @@ Priority uses MoSCoW (Must / Should / Could). Estimates are story points (Fibona
 - **Given** the whole customer base, **when** I count active customers scoring 4 or 5, **then** the result is 92.
 
 ### US-07 Filter everything by segment  | Should | 3 pts | Traces: BR-07, FR-02
-**As a** Marketing Manager, **I want** slicers for plan, contract, city, age group, payment method and signup year, **so that** I can focus on the group I am targeting.
-- **Given** I select Contract = Annual, **when** the dashboard refreshes, **then** the churn rate card shows 8.6% and every visual reflects Annual customers only.
+**As a** Marketing Manager, **I want** slicers for plan, contract, city, age group and payment method, **so that** I can focus on the group I am targeting.
+- **Given** I select Contract = Annual, **when** the dashboard refreshes, **then** the churn rate card shows 8.6% and every page-1 visual reflects Annual customers only.
 - **Given** two slicers are applied together, **when** I clear one, **then** the other stays applied.
 
 ### US-08 See the churn trend  | Should | 2 pts | Traces: BR-06, FR-08

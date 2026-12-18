@@ -36,4 +36,4 @@ Headline text: "Monthly contracts churn 5x more than annual (43.7% vs 8.6%)"
 - Left-to-right, top-to-bottom: summary first, detail below.
 - One colour for churn (dark red/orange) and one neutral for context; avoid red-green pairs.
 - Every visual has a title; percentages show 1 decimal place; currency shows ₹.
-- Slicers sit at the top and apply to every visual.
+- Slicers sit in the right-hand column of page 1 and filter every page-1 visual (page 2 shows the full population).

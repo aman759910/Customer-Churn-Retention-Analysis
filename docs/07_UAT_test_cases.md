@@ -15,7 +15,7 @@ Expected results come from the SQL analysis (`sql/analysis_queries.sql`). Actual
 | TC-10 | FR-11 / US-09 | View page 2 breakdowns | Net Banking 38.4%; Kolkata 35.8%; age 18-25 34.2% | | |
 | TC-11 | FR-08 / US-08 | View monthly trend | One point per month, March 2023 to November 2025; no spike in December 2025 | | |
 | TC-12 | FR-12 / US-10 | Run the 5 quality checks | Each returns 0 issues | | |
-| TC-13 | FR-02 / US-07 | Select Contract = Annual | Churn rate card shows 8.6%; all visuals update; clearing the slicer restores 29.7% | | |
+| TC-13 | FR-02 / US-07 | Select Contract = Annual | Churn rate card shows 8.6%; all page-1 visuals update; clearing the slicer restores 29.7% | | |
 | TC-14 | FR-13 / US-11 | Export to PDF | 2-page PDF, all visuals visible, nothing cut off | | |
 
 ## Negative / edge tests

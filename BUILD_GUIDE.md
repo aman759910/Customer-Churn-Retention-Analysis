@@ -36,7 +36,7 @@ Drop the measures into a Card and compare with the expected values at the bottom
 - Rename every visual title in plain English; format Churn Rate % as 0.0%.
 - Add a headline text box per page ("Monthly contracts churn 5x more than annual").
 - Use one accent colour for churn. Avoid red/green pairs.
-- Add a slicer sync so filters apply to both pages (View → Sync slicers).
+- Slicers sit on page 1 only; page 2 shows the full population (optional improvement: View → Sync slicers).
 
 ## 7. Test and export
 Run the test cases in `docs/07_UAT_test_cases.md`, fill the "Actual" column, then **File → Export → PDF**.

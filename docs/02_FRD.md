@@ -17,7 +17,7 @@ tickets.csv  ──┘
 | ID | Requirement | Traces to | Priority |
 |---|---|---|---|
 | FR-01 | The overview page shall show four KPI cards: Total Customers, Churned Customers, Churn Rate %, Monthly Revenue Lost | BR-01 | Must |
-| FR-02 | The dashboard shall provide slicers for Plan, Contract Type, City, Age Group, and Payment Method (Signup Year was dropped during the build: a cohort-by-year comparison misleads because newer signups have had less time to churn), and every visual shall respond to them | BR-07 | Should |
+| FR-02 | The dashboard shall provide slicers for Plan, Contract Type, City, Age Group, and Payment Method (Signup Year was dropped during the build: a cohort-by-year comparison misleads because newer signups have had less time to churn), and every page-1 visual shall respond to them | BR-07 | Should |
 | FR-03 | The system shall show Churn Rate % by Contract Type as a bar chart | BR-02 | Must |
 | FR-04 | The system shall show Churn Rate % by Tenure Band (0-6, 7-12, 13-24, 25+ months) as a column chart in that order | BR-02 | Must |
 | FR-05 | The system shall show Churn Rate % by Plan | BR-02 | Must |
