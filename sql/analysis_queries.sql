@@ -13,7 +13,7 @@ UNION ALL SELECT 'zero or negative tenure', COUNT(*) FROM customers WHERE tenure
 -- Q1. Headline KPIs
 SELECT COUNT(*) AS total_customers,
        SUM(churned='Yes') AS churned_customers,
-       ROUND(100.0*SUM(churned='Yes')/COUNT(*),2) AS churn_rate_pct,  -- 29.65 exactly; Power BI shows 29.7%
+       ROUND(100.0*SUM(churned='Yes')/COUNT(*),2) AS churn_rate_pct,  -- 29.65 exactly, Power BI shows 29.7%
        SUM(CASE WHEN churned='Yes' THEN monthly_charge END) AS monthly_revenue_lost,
        SUM(monthly_charge) AS total_monthly_revenue_base,
        ROUND(AVG(monthly_charge),0) AS avg_monthly_charge
