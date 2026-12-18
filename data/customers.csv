@@ -1,0 +1,2001 @@
+customer_id,signup_date,plan,contract_type,city,age_group,payment_method,monthly_charge,tenure_months,churned,churn_date,churn_reason
+C1000,2025-06-26,Premium,Monthly,Pune,46+,Credit Card,799,6,No,,
+C1001,2023-07-10,Basic,Monthly,Hyderabad,36-45,Debit Card,299,29,No,,
+C1002,2023-01-29,Standard,Monthly,Bengaluru,18-25,Net Banking,499,35,No,,
+C1003,2024-11-12,Standard,Monthly,Chennai,26-35,Debit Card,499,13,No,,
+C1004,2024-01-25,Standard,Annual,Delhi,18-25,Debit Card,499,23,No,,
+C1005,2024-05-12,Basic,Monthly,Chennai,46+,UPI,299,15,Yes,2025-08-12,Price too high
+C1006,2023-03-27,Premium,Annual,Delhi,26-35,Credit Card,799,33,No,,
+C1007,2024-01-30,Basic,Monthly,Bengaluru,36-45,Net Banking,299,14,Yes,2025-03-30,Technical issues
+C1008,2024-11-16,Premium,Monthly,Delhi,26-35,UPI,799,4,Yes,2025-03-16,Not using the service
+C1009,2024-01-13,Basic,Monthly,Bengaluru,36-45,UPI,299,23,No,,
+C1010,2025-06-04,Standard,Monthly,Chennai,46+,Credit Card,499,6,No,,
+C1011,2025-04-21,Basic,Monthly,Delhi,26-35,Net Banking,299,8,No,,
+C1012,2025-01-20,Basic,Monthly,Kolkata,18-25,UPI,299,11,No,,
+C1013,2025-08-21,Premium,Monthly,Bengaluru,18-25,Debit Card,799,4,No,,
+C1014,2025-02-07,Basic,Monthly,Mumbai,36-45,Net Banking,299,10,No,,
+C1015,2023-07-08,Standard,Monthly,Bengaluru,18-25,Debit Card,499,29,No,,
+C1016,2025-07-03,Standard,Monthly,Bengaluru,18-25,UPI,499,3,Yes,2025-10-03,Price too high
+C1017,2024-11-26,Basic,Monthly,Bengaluru,18-25,Net Banking,299,1,Yes,2024-12-26,Price too high
+C1018,2023-04-15,Standard,Annual,Bengaluru,46+,Net Banking,499,32,No,,
+C1019,2023-11-14,Premium,Annual,Bengaluru,26-35,UPI,799,25,No,,
+C1020,2023-06-26,Standard,Monthly,Delhi,18-25,Credit Card,499,30,No,,
+C1021,2025-10-26,Premium,Annual,Delhi,18-25,UPI,799,2,No,,
+C1022,2025-02-14,Basic,Monthly,Bengaluru,36-45,UPI,299,5,Yes,2025-07-14,Not using the service
+C1023,2025-09-06,Standard,Annual,Bengaluru,36-45,UPI,499,3,No,,
+C1024,2023-10-28,Basic,Monthly,Bengaluru,26-35,UPI,299,3,Yes,2024-01-28,Poor customer service
+C1025,2024-11-08,Basic,Annual,Hyderabad,18-25,Debit Card,299,13,No,,
+C1026,2024-10-05,Standard,Monthly,Mumbai,18-25,UPI,499,14,No,,
+C1027,2025-03-12,Basic,Annual,Pune,26-35,Credit Card,299,9,No,,
+C1028,2023-05-06,Premium,Annual,Mumbai,46+,Debit Card,799,31,No,,
+C1029,2024-07-02,Standard,Annual,Hyderabad,18-25,UPI,499,17,No,,
+C1030,2024-11-17,Basic,Annual,Hyderabad,26-35,UPI,299,13,No,,
+C1031,2025-05-29,Standard,Annual,Chennai,26-35,Debit Card,499,7,No,,
+C1032,2024-11-29,Basic,Monthly,Delhi,26-35,UPI,299,13,No,,
+C1033,2024-04-22,Standard,Monthly,Mumbai,26-35,UPI,499,20,No,,
+C1034,2024-05-05,Premium,Annual,Bengaluru,26-35,UPI,799,19,No,,
+C1035,2023-12-27,Premium,Annual,Bengaluru,36-45,UPI,799,24,No,,
+C1036,2023-06-17,Basic,Annual,Delhi,36-45,Debit Card,299,30,No,,
+C1037,2023-10-23,Basic,Monthly,Pune,36-45,UPI,299,26,No,,
+C1038,2023-06-05,Standard,Annual,Mumbai,46+,Credit Card,499,30,No,,
+C1039,2023-08-30,Basic,Annual,Pune,18-25,Debit Card,299,28,No,,
+C1040,2025-06-28,Premium,Annual,Mumbai,18-25,Debit Card,799,6,No,,
+C1041,2024-07-13,Standard,Annual,Ranchi,18-25,UPI,499,17,No,,
+C1042,2023-04-08,Standard,Annual,Pune,18-25,Net Banking,499,8,Yes,2023-12-08,Poor customer service
+C1043,2024-04-03,Standard,Annual,Bengaluru,36-45,Debit Card,499,20,No,,
+C1044,2023-10-16,Premium,Monthly,Hyderabad,46+,UPI,799,26,No,,
+C1045,2024-12-07,Standard,Monthly,Kolkata,26-35,Net Banking,499,6,Yes,2025-06-07,Price too high
+C1046,2025-06-03,Standard,Monthly,Mumbai,46+,Net Banking,499,2,Yes,2025-08-03,Price too high
+C1047,2023-01-14,Basic,Monthly,Delhi,36-45,Debit Card,299,35,No,,
+C1048,2024-05-11,Premium,Annual,Chennai,18-25,Debit Card,799,19,No,,
+C1049,2024-04-21,Premium,Monthly,Delhi,18-25,UPI,799,7,Yes,2024-11-21,Technical issues
+C1050,2025-11-21,Basic,Monthly,Chennai,18-25,Credit Card,299,1,No,,
+C1051,2024-01-24,Basic,Annual,Bengaluru,46+,UPI,299,23,No,,
+C1052,2023-06-25,Premium,Annual,Kolkata,26-35,UPI,799,17,Yes,2024-11-25,Technical issues
+C1053,2023-07-28,Standard,Annual,Bengaluru,26-35,Credit Card,499,29,No,,
+C1054,2024-05-23,Basic,Monthly,Mumbai,26-35,Debit Card,299,6,Yes,2024-11-23,Poor customer service
+C1055,2024-09-25,Basic,Monthly,Hyderabad,26-35,UPI,299,13,Yes,2025-10-25,Found better competitor offer
+C1056,2023-12-14,Standard,Monthly,Mumbai,26-35,UPI,499,24,No,,
+C1057,2024-04-08,Standard,Annual,Kolkata,18-25,Net Banking,499,20,No,,
+C1058,2024-12-07,Basic,Monthly,Mumbai,26-35,UPI,299,9,Yes,2025-09-07,Poor customer service
+C1059,2023-11-16,Standard,Annual,Mumbai,36-45,UPI,499,25,No,,
+C1060,2025-10-24,Premium,Annual,Chennai,46+,UPI,799,2,No,,
+C1061,2023-08-12,Premium,Annual,Hyderabad,18-25,UPI,799,19,Yes,2025-03-12,Technical issues
+C1062,2025-09-23,Standard,Annual,Mumbai,26-35,Credit Card,499,3,No,,
+C1063,2025-07-20,Premium,Monthly,Bengaluru,26-35,Net Banking,799,5,No,,
+C1064,2025-10-16,Standard,Monthly,Mumbai,46+,Credit Card,499,2,No,,
+C1065,2025-04-29,Premium,Annual,Mumbai,26-35,Net Banking,799,8,No,,
+C1066,2024-07-17,Basic,Monthly,Pune,26-35,Credit Card,299,1,Yes,2024-08-17,Price too high
+C1067,2024-10-08,Basic,Monthly,Kolkata,26-35,UPI,299,1,Yes,2024-11-08,Not using the service
+C1068,2023-08-09,Basic,Annual,Delhi,18-25,UPI,299,12,Yes,2024-08-09,Poor customer service
+C1069,2024-01-03,Standard,Monthly,Ranchi,46+,Net Banking,499,1,Yes,2024-02-03,Price too high
+C1070,2024-05-08,Basic,Monthly,Mumbai,26-35,Credit Card,299,19,No,,
+C1071,2025-10-05,Premium,Monthly,Hyderabad,26-35,UPI,799,2,No,,
+C1072,2025-04-26,Basic,Monthly,Mumbai,26-35,UPI,299,8,No,,
+C1073,2024-08-22,Premium,Monthly,Bengaluru,18-25,Credit Card,799,10,Yes,2025-06-22,Found better competitor offer
+C1074,2024-09-25,Basic,Annual,Bengaluru,36-45,Net Banking,299,15,No,,
+C1075,2024-04-05,Basic,Monthly,Bengaluru,36-45,Debit Card,299,11,Yes,2025-03-05,Not using the service
+C1076,2024-03-22,Basic,Monthly,Bengaluru,36-45,Net Banking,299,4,Yes,2024-07-22,Not using the service
+C1077,2025-08-16,Basic,Monthly,Ranchi,26-35,UPI,299,4,No,,
+C1078,2023-01-05,Basic,Monthly,Bengaluru,36-45,UPI,299,5,Yes,2023-06-05,Poor customer service
+C1079,2023-12-07,Basic,Monthly,Pune,36-45,UPI,299,17,Yes,2025-05-07,Found better competitor offer
+C1080,2024-03-10,Premium,Monthly,Pune,36-45,Credit Card,799,13,Yes,2025-04-10,Poor customer service
+C1081,2025-01-11,Standard,Annual,Delhi,46+,UPI,499,11,No,,
+C1082,2024-03-14,Standard,Annual,Delhi,18-25,Net Banking,499,21,No,,
+C1083,2023-12-01,Basic,Monthly,Hyderabad,36-45,UPI,299,9,Yes,2024-09-01,Poor customer service
+C1084,2023-03-25,Basic,Monthly,Mumbai,18-25,UPI,299,11,Yes,2024-02-25,Price too high
+C1085,2023-10-06,Standard,Monthly,Mumbai,26-35,UPI,499,13,Yes,2024-11-06,Poor customer service
+C1086,2023-04-23,Basic,Monthly,Bengaluru,18-25,Debit Card,299,25,Yes,2025-05-23,Poor customer service
+C1087,2025-01-16,Basic,Annual,Bengaluru,26-35,Credit Card,299,11,No,,
+C1088,2024-03-31,Basic,Monthly,Delhi,26-35,Credit Card,299,6,Yes,2024-09-30,Found better competitor offer
+C1089,2023-08-31,Standard,Annual,Mumbai,26-35,UPI,499,28,No,,
+C1090,2024-07-29,Premium,Annual,Pune,18-25,Credit Card,799,17,No,,
+C1091,2024-06-09,Basic,Monthly,Chennai,26-35,UPI,299,18,No,,
+C1092,2024-05-18,Basic,Monthly,Mumbai,36-45,UPI,299,19,No,,
+C1093,2024-09-09,Basic,Monthly,Hyderabad,18-25,Debit Card,299,15,No,,
+C1094,2024-10-29,Basic,Monthly,Pune,36-45,Debit Card,299,3,Yes,2025-01-29,Poor customer service
+C1095,2023-07-21,Basic,Monthly,Chennai,26-35,UPI,299,2,Yes,2023-09-21,Poor customer service
+C1096,2023-06-15,Premium,Monthly,Kolkata,18-25,UPI,799,1,Yes,2023-07-15,Price too high
+C1097,2025-02-17,Basic,Monthly,Bengaluru,26-35,Credit Card,299,10,No,,
+C1098,2025-11-01,Premium,Monthly,Delhi,18-25,Net Banking,799,1,No,,
+C1099,2024-08-07,Basic,Monthly,Delhi,36-45,UPI,299,16,No,,
+C1100,2024-04-25,Standard,Annual,Bengaluru,26-35,Debit Card,499,20,No,,
+C1101,2024-10-23,Standard,Annual,Hyderabad,26-35,Debit Card,499,14,No,,
+C1102,2023-02-06,Basic,Annual,Bengaluru,26-35,Debit Card,299,34,No,,
+C1103,2024-02-01,Premium,Monthly,Bengaluru,36-45,UPI,799,3,Yes,2024-05-01,Poor customer service
+C1104,2024-01-18,Standard,Annual,Chennai,18-25,UPI,499,23,No,,
+C1105,2024-03-23,Standard,Monthly,Kolkata,46+,Debit Card,499,4,Yes,2024-07-23,Price too high
+C1106,2025-03-03,Basic,Monthly,Chennai,18-25,Debit Card,299,1,Yes,2025-04-03,Price too high
+C1107,2024-06-10,Basic,Monthly,Pune,36-45,Net Banking,299,18,No,,
+C1108,2025-06-30,Standard,Monthly,Delhi,26-35,Debit Card,499,6,No,,
+C1109,2024-05-15,Basic,Monthly,Delhi,26-35,Debit Card,299,8,Yes,2025-01-15,Found better competitor offer
+C1110,2023-02-06,Premium,Annual,Mumbai,36-45,UPI,799,34,No,,
+C1111,2024-12-20,Premium,Annual,Bengaluru,18-25,Debit Card,799,12,No,,
+C1112,2025-04-29,Standard,Annual,Bengaluru,18-25,Credit Card,499,8,No,,
+C1113,2024-09-06,Standard,Annual,Mumbai,46+,Credit Card,499,15,No,,
+C1114,2025-09-25,Standard,Annual,Pune,18-25,UPI,499,3,No,,
+C1115,2024-03-19,Basic,Monthly,Bengaluru,36-45,Credit Card,299,17,Yes,2025-08-19,Not using the service
+C1116,2025-04-28,Basic,Monthly,Delhi,26-35,UPI,299,8,No,,
+C1117,2023-01-02,Standard,Annual,Ranchi,36-45,UPI,499,35,No,,
+C1118,2023-02-11,Standard,Annual,Kolkata,18-25,Credit Card,499,34,No,,
+C1119,2025-04-25,Standard,Monthly,Bengaluru,36-45,UPI,499,8,No,,
+C1120,2025-07-19,Standard,Monthly,Chennai,36-45,UPI,499,5,No,,
+C1121,2024-07-07,Basic,Annual,Pune,26-35,UPI,299,17,No,,
+C1122,2025-03-12,Premium,Annual,Bengaluru,18-25,Debit Card,799,1,Yes,2025-04-12,Price too high
+C1123,2023-12-14,Basic,Monthly,Mumbai,18-25,Net Banking,299,3,Yes,2024-03-14,Technical issues
+C1124,2025-02-13,Basic,Annual,Hyderabad,18-25,UPI,299,10,No,,
+C1125,2024-06-16,Basic,Monthly,Chennai,18-25,UPI,299,18,No,,
+C1126,2023-11-20,Standard,Monthly,Pune,46+,UPI,499,12,Yes,2024-11-20,Poor customer service
+C1127,2023-04-10,Premium,Annual,Mumbai,36-45,Debit Card,799,19,Yes,2024-11-10,Found better competitor offer
+C1128,2023-07-06,Standard,Annual,Bengaluru,26-35,UPI,499,29,No,,
+C1129,2025-08-21,Standard,Monthly,Ranchi,26-35,UPI,499,4,No,,
+C1130,2024-04-17,Premium,Annual,Mumbai,18-25,Net Banking,799,6,Yes,2024-10-17,Poor customer service
+C1131,2025-11-20,Premium,Monthly,Chennai,36-45,Credit Card,799,1,No,,
+C1132,2024-01-11,Standard,Annual,Kolkata,26-35,Net Banking,499,23,No,,
+C1133,2023-03-04,Standard,Monthly,Delhi,26-35,UPI,499,5,Yes,2023-08-04,Found better competitor offer
+C1134,2023-09-30,Premium,Monthly,Delhi,26-35,Credit Card,799,27,No,,
+C1135,2024-01-17,Basic,Monthly,Mumbai,36-45,UPI,299,15,Yes,2025-04-17,Found better competitor offer
+C1136,2025-01-16,Standard,Monthly,Bengaluru,26-35,Credit Card,499,11,No,,
+C1137,2025-02-16,Standard,Monthly,Bengaluru,26-35,Net Banking,499,10,No,,
+C1138,2025-02-23,Standard,Monthly,Chennai,26-35,Debit Card,499,10,No,,
+C1139,2023-12-01,Basic,Monthly,Bengaluru,18-25,UPI,299,25,No,,
+C1140,2024-02-09,Basic,Monthly,Delhi,46+,Credit Card,299,22,No,,
+C1141,2024-08-26,Premium,Monthly,Delhi,36-45,UPI,799,4,Yes,2024-12-26,Technical issues
+C1142,2024-10-07,Premium,Annual,Kolkata,36-45,Credit Card,799,14,No,,
+C1143,2024-03-19,Basic,Monthly,Delhi,18-25,Credit Card,299,15,Yes,2025-06-19,Technical issues
+C1144,2023-07-22,Standard,Annual,Hyderabad,26-35,Net Banking,499,1,Yes,2023-08-22,Price too high
+C1145,2025-04-04,Standard,Annual,Chennai,18-25,Debit Card,499,8,No,,
+C1146,2024-07-08,Standard,Monthly,Mumbai,18-25,Debit Card,499,4,Yes,2024-11-08,Price too high
+C1147,2025-10-17,Basic,Monthly,Hyderabad,18-25,Credit Card,299,2,No,,
+C1148,2025-10-04,Basic,Monthly,Bengaluru,26-35,UPI,299,1,Yes,2025-11-04,Price too high
+C1149,2025-08-04,Standard,Annual,Bengaluru,36-45,UPI,499,4,No,,
+C1150,2025-10-20,Standard,Annual,Ranchi,36-45,UPI,499,2,No,,
+C1151,2024-10-23,Standard,Monthly,Mumbai,26-35,UPI,499,2,Yes,2024-12-23,Not using the service
+C1152,2023-11-14,Standard,Annual,Delhi,26-35,UPI,499,25,No,,
+C1153,2023-06-20,Premium,Monthly,Bengaluru,46+,Credit Card,799,30,No,,
+C1154,2023-04-23,Standard,Annual,Mumbai,18-25,Debit Card,499,32,No,,
+C1155,2025-10-05,Basic,Annual,Kolkata,26-35,Debit Card,299,2,No,,
+C1156,2023-10-15,Basic,Monthly,Kolkata,46+,Credit Card,299,4,Yes,2024-02-15,Not using the service
+C1157,2023-01-26,Standard,Monthly,Hyderabad,26-35,Net Banking,499,34,Yes,2025-11-26,Poor customer service
+C1158,2023-02-09,Basic,Monthly,Bengaluru,26-35,UPI,299,34,No,,
+C1159,2023-11-14,Standard,Annual,Kolkata,26-35,Debit Card,499,25,No,,
+C1160,2025-11-09,Basic,Monthly,Chennai,26-35,UPI,299,1,No,,
+C1161,2023-10-27,Basic,Monthly,Bengaluru,36-45,UPI,299,26,No,,
+C1162,2023-04-19,Basic,Monthly,Hyderabad,18-25,Credit Card,299,32,No,,
+C1163,2024-12-16,Basic,Annual,Mumbai,18-25,UPI,299,12,No,,
+C1164,2023-03-05,Basic,Monthly,Bengaluru,36-45,Debit Card,299,6,Yes,2023-09-05,Found better competitor offer
+C1165,2024-06-03,Premium,Monthly,Mumbai,36-45,UPI,799,1,Yes,2024-07-03,Poor customer service
+C1166,2023-04-02,Basic,Monthly,Delhi,18-25,UPI,299,32,No,,
+C1167,2023-04-09,Premium,Monthly,Delhi,46+,Debit Card,799,32,No,,
+C1168,2024-01-19,Basic,Monthly,Ranchi,26-35,Debit Card,299,15,Yes,2025-04-19,Not using the service
+C1169,2023-01-14,Standard,Annual,Delhi,26-35,UPI,499,35,No,,
+C1170,2025-06-24,Standard,Monthly,Mumbai,36-45,UPI,499,6,No,,
+C1171,2024-10-05,Standard,Monthly,Pune,46+,Debit Card,499,14,No,,
+C1172,2025-09-21,Premium,Annual,Delhi,26-35,Debit Card,799,3,No,,
+C1173,2024-06-07,Basic,Monthly,Delhi,36-45,UPI,299,18,No,,
+C1174,2024-08-15,Standard,Monthly,Bengaluru,26-35,Net Banking,499,3,Yes,2024-11-15,Found better competitor offer
+C1175,2024-10-02,Basic,Annual,Chennai,26-35,Net Banking,299,4,Yes,2025-02-02,Poor customer service
+C1176,2024-05-11,Standard,Annual,Chennai,46+,UPI,499,19,No,,
+C1177,2024-08-23,Standard,Monthly,Delhi,26-35,Debit Card,499,16,No,,
+C1178,2024-09-01,Basic,Monthly,Mumbai,46+,Debit Card,299,15,No,,
+C1179,2025-08-06,Basic,Monthly,Delhi,26-35,UPI,299,4,No,,
+C1180,2023-11-20,Basic,Monthly,Pune,36-45,Debit Card,299,25,No,,
+C1181,2025-09-05,Standard,Monthly,Hyderabad,36-45,Net Banking,499,1,Yes,2025-10-05,Price too high
+C1182,2023-07-03,Standard,Monthly,Pune,36-45,Credit Card,499,29,No,,
+C1183,2023-07-20,Standard,Monthly,Delhi,18-25,Debit Card,499,29,No,,
+C1184,2023-09-29,Standard,Annual,Hyderabad,46+,UPI,499,27,No,,
+C1185,2025-09-30,Basic,Annual,Delhi,26-35,Debit Card,299,3,No,,
+C1186,2023-09-18,Premium,Annual,Hyderabad,18-25,UPI,799,27,No,,
+C1187,2025-04-18,Standard,Annual,Delhi,18-25,UPI,499,8,No,,
+C1188,2024-09-12,Standard,Annual,Delhi,46+,UPI,499,15,No,,
+C1189,2024-11-11,Basic,Annual,Mumbai,46+,Credit Card,299,13,No,,
+C1190,2023-03-24,Basic,Annual,Delhi,18-25,Debit Card,299,33,No,,
+C1191,2024-12-03,Basic,Monthly,Mumbai,36-45,UPI,299,12,No,,
+C1192,2023-03-16,Standard,Monthly,Kolkata,18-25,Credit Card,499,9,Yes,2023-12-16,Price too high
+C1193,2024-08-04,Basic,Annual,Mumbai,46+,Credit Card,299,16,No,,
+C1194,2025-04-18,Basic,Annual,Pune,26-35,Credit Card,299,8,No,,
+C1195,2025-09-03,Standard,Monthly,Pune,36-45,Credit Card,499,3,No,,
+C1196,2025-11-20,Basic,Monthly,Hyderabad,18-25,Debit Card,299,1,No,,
+C1197,2023-09-06,Basic,Monthly,Hyderabad,46+,UPI,299,5,Yes,2024-02-06,Not using the service
+C1198,2025-03-28,Basic,Monthly,Chennai,36-45,Net Banking,299,9,No,,
+C1199,2024-09-30,Basic,Monthly,Chennai,26-35,Debit Card,299,15,No,,
+C1200,2025-02-20,Standard,Monthly,Delhi,26-35,UPI,499,6,Yes,2025-08-20,Found better competitor offer
+C1201,2025-05-17,Standard,Annual,Bengaluru,46+,Credit Card,499,7,No,,
+C1202,2024-05-20,Premium,Annual,Delhi,26-35,Credit Card,799,15,Yes,2025-08-20,Poor customer service
+C1203,2023-05-24,Standard,Annual,Mumbai,46+,Credit Card,499,31,No,,
+C1204,2025-04-19,Basic,Monthly,Ranchi,36-45,UPI,299,8,No,,
+C1205,2024-10-17,Standard,Annual,Mumbai,18-25,UPI,499,14,No,,
+C1206,2023-05-23,Basic,Monthly,Hyderabad,26-35,Net Banking,299,1,Yes,2023-06-23,Poor customer service
+C1207,2024-03-05,Standard,Monthly,Mumbai,36-45,UPI,499,4,Yes,2024-07-05,Found better competitor offer
+C1208,2023-06-04,Basic,Monthly,Ranchi,26-35,UPI,299,30,No,,
+C1209,2025-03-26,Standard,Monthly,Ranchi,46+,Credit Card,499,9,No,,
+C1210,2023-12-23,Premium,Annual,Delhi,26-35,Credit Card,799,24,No,,
+C1211,2023-03-14,Premium,Annual,Ranchi,36-45,Debit Card,799,33,No,,
+C1212,2023-10-30,Standard,Monthly,Mumbai,46+,Debit Card,499,26,No,,
+C1213,2024-10-08,Basic,Monthly,Bengaluru,26-35,UPI,299,14,No,,
+C1214,2024-09-21,Basic,Monthly,Kolkata,18-25,UPI,299,15,No,,
+C1215,2025-07-01,Basic,Annual,Mumbai,26-35,UPI,299,6,No,,
+C1216,2024-01-20,Basic,Monthly,Delhi,36-45,Credit Card,299,23,No,,
+C1217,2024-10-31,Basic,Monthly,Kolkata,18-25,UPI,299,1,Yes,2024-11-30,Price too high
+C1218,2025-10-03,Premium,Monthly,Mumbai,46+,Net Banking,799,2,No,,
+C1219,2023-12-09,Basic,Annual,Delhi,36-45,Debit Card,299,24,No,,
+C1220,2023-02-02,Basic,Monthly,Delhi,36-45,Net Banking,299,34,No,,
+C1221,2024-11-29,Premium,Annual,Delhi,46+,Debit Card,799,13,No,,
+C1222,2024-10-01,Standard,Monthly,Hyderabad,46+,Credit Card,499,14,No,,
+C1223,2023-12-27,Basic,Monthly,Delhi,18-25,Credit Card,299,24,No,,
+C1224,2024-08-22,Standard,Annual,Delhi,46+,UPI,499,16,No,,
+C1225,2024-12-13,Standard,Monthly,Hyderabad,36-45,UPI,499,5,Yes,2025-05-13,Price too high
+C1226,2025-05-21,Standard,Monthly,Kolkata,46+,UPI,499,1,Yes,2025-06-21,Technical issues
+C1227,2023-05-17,Basic,Annual,Kolkata,18-25,Credit Card,299,21,Yes,2025-02-17,Technical issues
+C1228,2024-05-16,Standard,Monthly,Mumbai,36-45,Debit Card,499,9,Yes,2025-02-16,Not using the service
+C1229,2023-10-26,Basic,Monthly,Mumbai,26-35,Net Banking,299,2,Yes,2023-12-26,Poor customer service
+C1230,2023-12-22,Standard,Monthly,Delhi,18-25,Debit Card,499,7,Yes,2024-07-22,Price too high
+C1231,2023-02-04,Premium,Annual,Chennai,46+,Debit Card,799,34,No,,
+C1232,2024-03-25,Basic,Annual,Chennai,18-25,Net Banking,299,21,No,,
+C1233,2023-03-31,Standard,Monthly,Bengaluru,26-35,UPI,499,33,No,,
+C1234,2025-09-13,Basic,Annual,Kolkata,36-45,Credit Card,299,3,No,,
+C1235,2024-08-13,Basic,Annual,Delhi,26-35,Net Banking,299,16,No,,
+C1236,2024-03-24,Standard,Monthly,Mumbai,26-35,Net Banking,499,2,Yes,2024-05-24,Price too high
+C1237,2023-09-04,Basic,Monthly,Hyderabad,26-35,UPI,299,4,Yes,2024-01-04,Found better competitor offer
+C1238,2025-09-27,Standard,Annual,Mumbai,26-35,Debit Card,499,3,No,,
+C1239,2024-07-03,Standard,Annual,Chennai,36-45,UPI,499,17,No,,
+C1240,2025-11-15,Standard,Monthly,Chennai,18-25,Credit Card,499,1,No,,
+C1241,2024-12-03,Premium,Monthly,Pune,26-35,Net Banking,799,5,Yes,2025-05-03,Poor customer service
+C1242,2025-11-23,Premium,Monthly,Chennai,26-35,Net Banking,799,1,No,,
+C1243,2025-07-27,Standard,Monthly,Ranchi,36-45,Net Banking,499,4,Yes,2025-11-27,Not using the service
+C1244,2025-03-01,Premium,Annual,Mumbai,46+,Credit Card,799,10,No,,
+C1245,2024-01-14,Premium,Monthly,Delhi,36-45,UPI,799,12,Yes,2025-01-14,Technical issues
+C1246,2025-04-08,Standard,Annual,Delhi,26-35,UPI,499,8,No,,
+C1247,2023-12-06,Basic,Monthly,Chennai,36-45,Net Banking,299,24,No,,
+C1248,2025-07-04,Basic,Monthly,Hyderabad,26-35,UPI,299,2,Yes,2025-09-04,Poor customer service
+C1249,2023-12-01,Standard,Annual,Delhi,36-45,UPI,499,25,No,,
+C1250,2023-03-24,Standard,Monthly,Hyderabad,26-35,Debit Card,499,4,Yes,2023-07-24,Price too high
+C1251,2023-05-06,Basic,Monthly,Delhi,26-35,UPI,299,12,Yes,2024-05-06,Found better competitor offer
+C1252,2024-04-28,Premium,Monthly,Kolkata,18-25,UPI,799,5,Yes,2024-09-28,Price too high
+C1253,2024-12-07,Standard,Monthly,Delhi,18-25,UPI,499,12,No,,
+C1254,2023-11-05,Basic,Monthly,Mumbai,36-45,Net Banking,299,3,Yes,2024-02-05,Price too high
+C1255,2025-05-22,Premium,Annual,Delhi,26-35,UPI,799,7,No,,
+C1256,2023-09-30,Standard,Monthly,Delhi,26-35,UPI,499,27,No,,
+C1257,2024-05-18,Basic,Monthly,Delhi,36-45,Credit Card,299,19,No,,
+C1258,2023-12-24,Standard,Annual,Chennai,46+,Credit Card,499,24,No,,
+C1259,2024-08-17,Standard,Annual,Delhi,36-45,Net Banking,499,14,Yes,2025-10-17,Not using the service
+C1260,2023-07-21,Premium,Monthly,Delhi,26-35,UPI,799,9,Yes,2024-04-21,Poor customer service
+C1261,2025-10-17,Standard,Annual,Bengaluru,26-35,Credit Card,499,2,No,,
+C1262,2025-09-12,Basic,Monthly,Chennai,26-35,UPI,299,3,No,,
+C1263,2025-01-14,Standard,Monthly,Ranchi,36-45,Net Banking,499,6,Yes,2025-07-14,Price too high
+C1264,2024-07-19,Basic,Monthly,Hyderabad,18-25,Credit Card,299,5,Yes,2024-12-19,Not using the service
+C1265,2025-03-04,Basic,Monthly,Pune,26-35,UPI,299,7,Yes,2025-10-04,Found better competitor offer
+C1266,2024-05-14,Premium,Annual,Mumbai,26-35,Net Banking,799,19,No,,
+C1267,2025-08-05,Standard,Monthly,Kolkata,26-35,Debit Card,499,4,No,,
+C1268,2023-03-12,Premium,Annual,Bengaluru,36-45,Credit Card,799,33,No,,
+C1269,2023-08-18,Basic,Annual,Ranchi,18-25,Credit Card,299,28,No,,
+C1270,2024-05-01,Standard,Annual,Pune,36-45,Debit Card,499,20,No,,
+C1271,2024-11-23,Basic,Annual,Ranchi,26-35,Net Banking,299,13,No,,
+C1272,2025-01-22,Basic,Monthly,Mumbai,36-45,Credit Card,299,3,Yes,2025-04-22,Price too high
+C1273,2025-02-03,Standard,Monthly,Bengaluru,36-45,Net Banking,499,10,No,,
+C1274,2025-09-28,Premium,Monthly,Chennai,46+,Net Banking,799,3,No,,
+C1275,2025-06-15,Standard,Annual,Bengaluru,26-35,UPI,499,6,No,,
+C1276,2025-09-02,Basic,Monthly,Chennai,18-25,Debit Card,299,2,Yes,2025-11-02,Price too high
+C1277,2024-01-02,Basic,Monthly,Mumbai,36-45,Net Banking,299,8,Yes,2024-09-02,Poor customer service
+C1278,2025-01-10,Basic,Monthly,Bengaluru,26-35,UPI,299,4,Yes,2025-05-10,Price too high
+C1279,2025-01-03,Standard,Monthly,Mumbai,26-35,UPI,499,11,No,,
+C1280,2024-10-06,Premium,Annual,Bengaluru,46+,UPI,799,14,No,,
+C1281,2024-10-05,Standard,Monthly,Delhi,18-25,Credit Card,499,14,No,,
+C1282,2024-07-13,Standard,Monthly,Mumbai,26-35,UPI,499,7,Yes,2025-02-13,Price too high
+C1283,2024-03-11,Basic,Annual,Mumbai,18-25,UPI,299,21,No,,
+C1284,2023-05-26,Standard,Annual,Bengaluru,26-35,UPI,499,31,No,,
+C1285,2023-04-19,Standard,Annual,Chennai,18-25,Debit Card,499,32,No,,
+C1286,2023-01-03,Standard,Annual,Chennai,36-45,UPI,499,17,Yes,2024-06-03,Poor customer service
+C1287,2024-01-11,Basic,Monthly,Delhi,36-45,Net Banking,299,12,Yes,2025-01-11,Price too high
+C1288,2024-02-01,Standard,Annual,Delhi,26-35,UPI,499,22,No,,
+C1289,2025-10-23,Basic,Monthly,Chennai,36-45,Credit Card,299,2,No,,
+C1290,2023-09-16,Basic,Monthly,Ranchi,46+,Credit Card,299,27,No,,
+C1291,2023-08-19,Basic,Monthly,Pune,18-25,UPI,299,28,No,,
+C1292,2023-02-17,Standard,Annual,Delhi,26-35,UPI,499,34,No,,
+C1293,2023-05-02,Basic,Annual,Kolkata,18-25,Debit Card,299,31,No,,
+C1294,2024-12-01,Standard,Monthly,Hyderabad,18-25,Credit Card,499,5,Yes,2025-05-01,Price too high
+C1295,2024-01-27,Standard,Monthly,Mumbai,36-45,UPI,499,23,No,,
+C1296,2024-10-21,Basic,Annual,Hyderabad,18-25,Credit Card,299,14,No,,
+C1297,2023-04-18,Standard,Annual,Hyderabad,18-25,UPI,499,32,No,,
+C1298,2025-03-23,Standard,Monthly,Ranchi,46+,UPI,499,9,No,,
+C1299,2023-10-12,Premium,Monthly,Delhi,26-35,UPI,799,26,No,,
+C1300,2023-03-04,Premium,Monthly,Delhi,26-35,UPI,799,2,Yes,2023-05-04,Poor customer service
+C1301,2025-08-31,Premium,Monthly,Bengaluru,46+,UPI,799,4,No,,
+C1302,2024-01-18,Premium,Monthly,Delhi,36-45,Debit Card,799,23,No,,
+C1303,2023-12-06,Premium,Monthly,Mumbai,26-35,UPI,799,24,No,,
+C1304,2023-02-21,Premium,Annual,Chennai,36-45,Debit Card,799,34,No,,
+C1305,2024-09-15,Premium,Annual,Kolkata,26-35,UPI,799,15,No,,
+C1306,2023-10-25,Basic,Monthly,Pune,46+,Net Banking,299,26,No,,
+C1307,2023-09-12,Basic,Monthly,Bengaluru,36-45,UPI,299,27,No,,
+C1308,2024-12-21,Premium,Monthly,Hyderabad,26-35,Credit Card,799,12,No,,
+C1309,2024-12-12,Basic,Annual,Hyderabad,46+,Debit Card,299,12,No,,
+C1310,2023-06-05,Premium,Monthly,Mumbai,26-35,UPI,799,14,Yes,2024-08-05,Technical issues
+C1311,2023-05-16,Premium,Monthly,Delhi,26-35,UPI,799,1,Yes,2023-06-16,Price too high
+C1312,2023-09-15,Standard,Annual,Delhi,26-35,Credit Card,499,27,No,,
+C1313,2025-04-21,Basic,Monthly,Mumbai,18-25,Debit Card,299,8,No,,
+C1314,2023-10-11,Standard,Monthly,Delhi,26-35,UPI,499,11,Yes,2024-09-11,Poor customer service
+C1315,2024-03-26,Premium,Annual,Pune,36-45,UPI,799,21,No,,
+C1316,2023-05-17,Basic,Annual,Bengaluru,18-25,Debit Card,299,31,No,,
+C1317,2023-07-15,Premium,Monthly,Ranchi,46+,UPI,799,29,No,,
+C1318,2024-12-10,Standard,Annual,Hyderabad,18-25,Debit Card,499,12,No,,
+C1319,2025-03-18,Premium,Monthly,Ranchi,26-35,UPI,799,9,No,,
+C1320,2025-07-11,Basic,Annual,Delhi,18-25,Credit Card,299,5,No,,
+C1321,2024-08-13,Premium,Annual,Chennai,46+,UPI,799,16,No,,
+C1322,2023-10-23,Basic,Monthly,Pune,36-45,UPI,299,26,No,,
+C1323,2024-04-11,Standard,Monthly,Mumbai,18-25,Credit Card,499,15,Yes,2025-07-11,Poor customer service
+C1324,2023-06-16,Premium,Monthly,Kolkata,26-35,Credit Card,799,30,No,,
+C1325,2023-09-14,Standard,Monthly,Bengaluru,26-35,Net Banking,499,27,No,,
+C1326,2024-05-27,Basic,Monthly,Chennai,46+,Debit Card,299,19,No,,
+C1327,2025-04-12,Premium,Monthly,Delhi,18-25,UPI,799,2,Yes,2025-06-12,Found better competitor offer
+C1328,2023-10-03,Standard,Monthly,Kolkata,26-35,UPI,499,26,No,,
+C1329,2024-01-25,Basic,Monthly,Delhi,26-35,UPI,299,23,No,,
+C1330,2023-02-10,Premium,Annual,Chennai,26-35,UPI,799,34,No,,
+C1331,2023-02-15,Premium,Annual,Mumbai,26-35,Debit Card,799,34,No,,
+C1332,2024-08-04,Premium,Monthly,Mumbai,46+,UPI,799,16,No,,
+C1333,2025-10-25,Standard,Monthly,Hyderabad,36-45,Credit Card,499,2,No,,
+C1334,2024-09-04,Basic,Monthly,Mumbai,26-35,Credit Card,299,15,No,,
+C1335,2023-02-02,Standard,Annual,Mumbai,18-25,UPI,499,34,No,,
+C1336,2024-09-03,Standard,Monthly,Delhi,18-25,Credit Card,499,15,No,,
+C1337,2023-05-09,Standard,Monthly,Chennai,26-35,Debit Card,499,4,Yes,2023-09-09,Poor customer service
+C1338,2025-01-07,Basic,Monthly,Hyderabad,26-35,Credit Card,299,4,Yes,2025-05-07,Price too high
+C1339,2024-05-11,Basic,Monthly,Bengaluru,46+,Debit Card,299,19,No,,
+C1340,2024-01-23,Basic,Monthly,Kolkata,36-45,Net Banking,299,23,No,,
+C1341,2023-08-10,Basic,Monthly,Delhi,26-35,Credit Card,299,28,No,,
+C1342,2023-07-07,Basic,Monthly,Bengaluru,36-45,UPI,299,4,Yes,2023-11-07,Technical issues
+C1343,2023-12-23,Standard,Monthly,Chennai,26-35,UPI,499,1,Yes,2024-01-23,Poor customer service
+C1344,2024-04-24,Standard,Annual,Chennai,26-35,UPI,499,20,No,,
+C1345,2024-08-27,Standard,Annual,Bengaluru,18-25,Credit Card,499,16,No,,
+C1346,2025-01-03,Standard,Monthly,Chennai,26-35,Net Banking,499,11,No,,
+C1347,2025-10-17,Basic,Monthly,Delhi,18-25,UPI,299,2,No,,
+C1348,2023-02-04,Basic,Annual,Mumbai,46+,UPI,299,34,No,,
+C1349,2025-09-24,Basic,Monthly,Hyderabad,26-35,UPI,299,3,No,,
+C1350,2024-08-20,Basic,Annual,Delhi,26-35,UPI,299,16,No,,
+C1351,2023-03-20,Basic,Monthly,Hyderabad,26-35,UPI,299,33,No,,
+C1352,2025-07-12,Standard,Monthly,Ranchi,26-35,UPI,499,5,No,,
+C1353,2025-06-27,Basic,Monthly,Bengaluru,26-35,Debit Card,299,6,No,,
+C1354,2023-11-03,Basic,Annual,Mumbai,46+,UPI,299,25,No,,
+C1355,2023-06-28,Standard,Annual,Chennai,26-35,Debit Card,499,30,No,,
+C1356,2023-11-17,Basic,Annual,Chennai,26-35,Credit Card,299,25,No,,
+C1357,2025-05-14,Basic,Monthly,Bengaluru,18-25,UPI,299,7,No,,
+C1358,2025-09-05,Standard,Monthly,Mumbai,18-25,Net Banking,499,3,No,,
+C1359,2023-11-12,Standard,Annual,Delhi,18-25,UPI,499,25,No,,
+C1360,2024-05-21,Standard,Monthly,Kolkata,26-35,Debit Card,499,2,Yes,2024-07-21,Poor customer service
+C1361,2025-02-03,Standard,Monthly,Chennai,26-35,Debit Card,499,10,No,,
+C1362,2023-07-11,Basic,Annual,Ranchi,36-45,UPI,299,29,No,,
+C1363,2025-02-04,Premium,Annual,Delhi,46+,Debit Card,799,10,No,,
+C1364,2023-08-28,Standard,Monthly,Chennai,26-35,UPI,499,4,Yes,2023-12-28,Price too high
+C1365,2025-06-24,Premium,Monthly,Kolkata,26-35,UPI,799,6,No,,
+C1366,2023-05-23,Basic,Monthly,Delhi,18-25,Net Banking,299,23,Yes,2025-04-23,Price too high
+C1367,2025-11-09,Basic,Annual,Kolkata,46+,UPI,299,1,No,,
+C1368,2025-02-06,Premium,Annual,Mumbai,26-35,Debit Card,799,10,No,,
+C1369,2023-10-21,Basic,Monthly,Delhi,26-35,Net Banking,299,7,Yes,2024-05-21,Poor customer service
+C1370,2025-05-09,Premium,Monthly,Mumbai,18-25,Credit Card,799,7,No,,
+C1371,2024-10-31,Standard,Monthly,Bengaluru,36-45,UPI,499,2,Yes,2024-12-31,Price too high
+C1372,2024-05-21,Basic,Monthly,Delhi,26-35,Net Banking,299,6,Yes,2024-11-21,Not using the service
+C1373,2025-02-26,Standard,Monthly,Chennai,26-35,Debit Card,499,10,No,,
+C1374,2025-01-04,Basic,Annual,Pune,26-35,Credit Card,299,11,No,,
+C1375,2023-03-26,Premium,Monthly,Pune,26-35,UPI,799,7,Yes,2023-10-26,Not using the service
+C1376,2023-09-02,Standard,Monthly,Bengaluru,46+,Debit Card,499,7,Yes,2024-04-02,Found better competitor offer
+C1377,2024-12-07,Standard,Monthly,Pune,18-25,Debit Card,499,12,No,,
+C1378,2024-03-07,Basic,Monthly,Chennai,26-35,UPI,299,4,Yes,2024-07-07,Found better competitor offer
+C1379,2023-12-09,Basic,Monthly,Pune,36-45,UPI,299,24,No,,
+C1380,2024-08-03,Standard,Monthly,Bengaluru,18-25,Debit Card,499,1,Yes,2024-09-03,Price too high
+C1381,2023-06-21,Standard,Monthly,Delhi,36-45,Net Banking,499,30,No,,
+C1382,2025-11-12,Premium,Monthly,Mumbai,36-45,Credit Card,799,1,No,,
+C1383,2024-08-08,Basic,Monthly,Bengaluru,26-35,UPI,299,16,No,,
+C1384,2023-01-08,Standard,Monthly,Hyderabad,26-35,Credit Card,499,35,No,,
+C1385,2024-05-06,Premium,Annual,Hyderabad,26-35,Credit Card,799,19,No,,
+C1386,2025-03-03,Basic,Annual,Pune,26-35,Credit Card,299,9,No,,
+C1387,2024-09-06,Standard,Monthly,Ranchi,26-35,UPI,499,15,No,,
+C1388,2024-06-26,Premium,Annual,Mumbai,26-35,UPI,799,18,No,,
+C1389,2024-11-14,Standard,Monthly,Bengaluru,18-25,UPI,499,13,No,,
+C1390,2023-01-28,Basic,Monthly,Delhi,36-45,UPI,299,3,Yes,2023-04-28,Price too high
+C1391,2024-06-15,Standard,Monthly,Ranchi,36-45,Debit Card,499,18,No,,
+C1392,2024-03-04,Basic,Monthly,Kolkata,26-35,Net Banking,299,11,Yes,2025-02-04,Price too high
+C1393,2025-08-21,Basic,Monthly,Mumbai,36-45,UPI,299,3,Yes,2025-11-21,Found better competitor offer
+C1394,2024-09-13,Premium,Annual,Mumbai,18-25,Debit Card,799,15,No,,
+C1395,2023-07-09,Standard,Annual,Delhi,18-25,UPI,499,29,No,,
+C1396,2025-06-27,Basic,Annual,Pune,36-45,UPI,299,6,No,,
+C1397,2023-11-04,Standard,Annual,Chennai,36-45,UPI,499,25,No,,
+C1398,2025-11-26,Standard,Monthly,Mumbai,26-35,Credit Card,499,1,No,,
+C1399,2024-01-15,Premium,Annual,Mumbai,26-35,Net Banking,799,23,No,,
+C1400,2025-06-22,Standard,Annual,Mumbai,36-45,UPI,499,6,No,,
+C1401,2025-04-04,Premium,Monthly,Ranchi,26-35,Debit Card,799,1,Yes,2025-05-04,Poor customer service
+C1402,2025-02-08,Standard,Monthly,Bengaluru,46+,Debit Card,499,10,No,,
+C1403,2024-11-25,Basic,Monthly,Mumbai,18-25,Credit Card,299,13,No,,
+C1404,2023-01-24,Standard,Monthly,Kolkata,36-45,Credit Card,499,35,No,,
+C1405,2023-08-08,Basic,Annual,Hyderabad,26-35,UPI,299,28,No,,
+C1406,2025-07-19,Basic,Monthly,Bengaluru,26-35,Net Banking,299,4,Yes,2025-11-19,Technical issues
+C1407,2025-03-03,Basic,Monthly,Bengaluru,36-45,Credit Card,299,9,No,,
+C1408,2024-05-07,Standard,Annual,Kolkata,46+,Net Banking,499,19,No,,
+C1409,2025-04-01,Basic,Monthly,Hyderabad,26-35,Credit Card,299,9,No,,
+C1410,2024-11-30,Basic,Monthly,Kolkata,18-25,UPI,299,1,Yes,2024-12-30,Found better competitor offer
+C1411,2025-03-31,Premium,Monthly,Pune,36-45,Credit Card,799,5,Yes,2025-08-31,Price too high
+C1412,2024-07-21,Basic,Monthly,Bengaluru,26-35,UPI,299,17,No,,
+C1413,2023-03-25,Standard,Annual,Mumbai,26-35,UPI,499,33,No,,
+C1414,2024-03-10,Standard,Annual,Hyderabad,26-35,UPI,499,21,No,,
+C1415,2023-08-14,Basic,Monthly,Mumbai,18-25,UPI,299,14,Yes,2024-10-14,Price too high
+C1416,2025-07-07,Standard,Monthly,Mumbai,18-25,Debit Card,499,3,Yes,2025-10-07,Price too high
+C1417,2025-08-11,Basic,Monthly,Kolkata,18-25,UPI,299,4,No,,
+C1418,2023-08-05,Premium,Annual,Hyderabad,18-25,Debit Card,799,28,No,,
+C1419,2025-07-25,Basic,Monthly,Kolkata,18-25,Credit Card,299,5,No,,
+C1420,2023-12-17,Basic,Monthly,Mumbai,36-45,Debit Card,299,24,No,,
+C1421,2023-08-07,Standard,Annual,Pune,26-35,Credit Card,499,28,No,,
+C1422,2023-10-17,Standard,Annual,Mumbai,18-25,UPI,499,26,No,,
+C1423,2024-08-10,Premium,Annual,Hyderabad,46+,Credit Card,799,16,No,,
+C1424,2023-09-13,Standard,Annual,Hyderabad,46+,Credit Card,499,27,No,,
+C1425,2023-10-07,Premium,Annual,Bengaluru,46+,UPI,799,17,Yes,2025-03-07,Price too high
+C1426,2025-01-14,Standard,Monthly,Delhi,26-35,UPI,499,11,No,,
+C1427,2024-03-19,Premium,Annual,Kolkata,26-35,UPI,799,2,Yes,2024-05-19,Price too high
+C1428,2025-01-12,Premium,Monthly,Chennai,36-45,UPI,799,2,Yes,2025-03-12,Poor customer service
+C1429,2023-01-23,Premium,Annual,Mumbai,36-45,UPI,799,35,No,,
+C1430,2023-04-14,Basic,Monthly,Bengaluru,36-45,Net Banking,299,32,No,,
+C1431,2023-10-28,Premium,Monthly,Bengaluru,26-35,Credit Card,799,26,No,,
+C1432,2024-01-21,Standard,Monthly,Pune,46+,UPI,499,2,Yes,2024-03-21,Found better competitor offer
+C1433,2023-10-16,Basic,Monthly,Bengaluru,36-45,Credit Card,299,4,Yes,2024-02-16,Found better competitor offer
+C1434,2024-02-26,Basic,Annual,Bengaluru,36-45,Net Banking,299,22,No,,
+C1435,2025-09-05,Basic,Monthly,Mumbai,26-35,Credit Card,299,3,No,,
+C1436,2024-05-04,Standard,Monthly,Bengaluru,26-35,UPI,499,1,Yes,2024-06-04,Poor customer service
+C1437,2024-09-18,Basic,Monthly,Mumbai,36-45,UPI,299,4,Yes,2025-01-18,Poor customer service
+C1438,2025-04-20,Standard,Annual,Bengaluru,18-25,Debit Card,499,8,No,,
+C1439,2023-07-09,Basic,Annual,Mumbai,26-35,UPI,299,29,No,,
+C1440,2023-06-03,Basic,Monthly,Chennai,18-25,UPI,299,1,Yes,2023-07-03,Poor customer service
+C1441,2024-03-31,Basic,Monthly,Chennai,18-25,UPI,299,8,Yes,2024-11-30,Found better competitor offer
+C1442,2024-10-24,Basic,Monthly,Hyderabad,46+,UPI,299,14,No,,
+C1443,2024-06-08,Premium,Annual,Bengaluru,36-45,Net Banking,799,18,No,,
+C1444,2023-05-08,Standard,Monthly,Kolkata,18-25,Debit Card,499,14,Yes,2024-07-08,Found better competitor offer
+C1445,2024-11-09,Standard,Monthly,Delhi,26-35,UPI,499,13,No,,
+C1446,2025-09-11,Premium,Monthly,Bengaluru,26-35,Net Banking,799,3,No,,
+C1447,2024-07-21,Standard,Annual,Hyderabad,18-25,Debit Card,499,17,No,,
+C1448,2025-08-14,Premium,Monthly,Ranchi,26-35,Net Banking,799,4,No,,
+C1449,2024-03-24,Standard,Annual,Kolkata,18-25,Debit Card,499,21,No,,
+C1450,2024-03-02,Standard,Annual,Mumbai,26-35,UPI,499,21,No,,
+C1451,2023-11-27,Standard,Annual,Bengaluru,18-25,Credit Card,499,25,No,,
+C1452,2024-07-07,Standard,Monthly,Kolkata,46+,UPI,499,17,No,,
+C1453,2024-09-04,Basic,Monthly,Delhi,26-35,Debit Card,299,5,Yes,2025-02-04,Not using the service
+C1454,2023-04-23,Basic,Annual,Pune,26-35,UPI,299,32,No,,
+C1455,2025-11-05,Premium,Annual,Chennai,26-35,Debit Card,799,1,No,,
+C1456,2023-06-13,Basic,Monthly,Hyderabad,26-35,Net Banking,299,9,Yes,2024-03-13,Price too high
+C1457,2024-08-11,Premium,Monthly,Kolkata,26-35,Net Banking,799,16,No,,
+C1458,2023-11-27,Standard,Monthly,Kolkata,26-35,UPI,499,25,No,,
+C1459,2025-08-02,Basic,Monthly,Ranchi,26-35,UPI,299,4,No,,
+C1460,2024-11-16,Standard,Monthly,Mumbai,18-25,Debit Card,499,13,No,,
+C1461,2023-01-17,Basic,Monthly,Pune,36-45,Debit Card,299,16,Yes,2024-05-17,Poor customer service
+C1462,2023-01-30,Standard,Monthly,Bengaluru,36-45,Credit Card,499,35,No,,
+C1463,2023-08-05,Basic,Monthly,Kolkata,26-35,Debit Card,299,5,Yes,2024-01-05,Price too high
+C1464,2025-05-23,Standard,Monthly,Hyderabad,46+,Debit Card,499,7,No,,
+C1465,2025-07-09,Basic,Monthly,Hyderabad,46+,UPI,299,5,No,,
+C1466,2024-08-09,Basic,Monthly,Bengaluru,18-25,Net Banking,299,1,Yes,2024-09-09,Price too high
+C1467,2024-08-29,Basic,Annual,Mumbai,26-35,UPI,299,16,No,,
+C1468,2024-11-19,Premium,Monthly,Bengaluru,46+,UPI,799,13,No,,
+C1469,2024-06-03,Basic,Monthly,Kolkata,26-35,Debit Card,299,9,Yes,2025-03-03,Not using the service
+C1470,2024-06-28,Standard,Annual,Hyderabad,36-45,Net Banking,499,5,Yes,2024-11-28,Price too high
+C1471,2024-01-28,Basic,Monthly,Bengaluru,18-25,Debit Card,299,1,Yes,2024-02-28,Found better competitor offer
+C1472,2024-06-06,Basic,Monthly,Mumbai,26-35,Net Banking,299,4,Yes,2024-10-06,Not using the service
+C1473,2023-11-11,Basic,Monthly,Bengaluru,36-45,Debit Card,299,22,Yes,2025-09-11,Poor customer service
+C1474,2025-03-07,Standard,Annual,Hyderabad,26-35,UPI,499,9,No,,
+C1475,2024-12-23,Standard,Monthly,Hyderabad,26-35,Credit Card,499,12,No,,
+C1476,2025-02-02,Premium,Annual,Bengaluru,26-35,UPI,799,10,No,,
+C1477,2024-01-25,Premium,Annual,Mumbai,18-25,Debit Card,799,14,Yes,2025-03-25,Poor customer service
+C1478,2024-02-26,Premium,Annual,Bengaluru,36-45,UPI,799,22,No,,
+C1479,2024-04-08,Basic,Monthly,Hyderabad,26-35,UPI,299,20,No,,
+C1480,2024-10-03,Standard,Monthly,Mumbai,18-25,Credit Card,499,7,Yes,2025-05-03,Found better competitor offer
+C1481,2025-04-07,Basic,Monthly,Mumbai,46+,UPI,299,8,No,,
+C1482,2023-01-10,Premium,Annual,Bengaluru,18-25,Credit Card,799,35,No,,
+C1483,2025-10-04,Basic,Annual,Chennai,36-45,Net Banking,299,2,No,,
+C1484,2025-07-07,Standard,Monthly,Ranchi,26-35,UPI,499,5,No,,
+C1485,2025-11-24,Basic,Monthly,Mumbai,46+,Credit Card,299,1,No,,
+C1486,2023-10-23,Basic,Monthly,Pune,36-45,UPI,299,10,Yes,2024-08-23,Price too high
+C1487,2024-05-31,Premium,Annual,Delhi,18-25,Credit Card,799,19,No,,
+C1488,2024-08-04,Standard,Annual,Hyderabad,46+,Net Banking,499,16,No,,
+C1489,2023-05-28,Standard,Monthly,Chennai,26-35,UPI,499,5,Yes,2023-10-28,Price too high
+C1490,2024-01-16,Standard,Annual,Bengaluru,18-25,UPI,499,23,No,,
+C1491,2023-01-27,Standard,Annual,Bengaluru,18-25,UPI,499,35,No,,
+C1492,2023-05-07,Premium,Annual,Mumbai,26-35,Credit Card,799,31,No,,
+C1493,2024-06-10,Premium,Monthly,Chennai,36-45,UPI,799,18,No,,
+C1494,2023-12-03,Basic,Monthly,Bengaluru,26-35,Credit Card,299,24,No,,
+C1495,2023-03-23,Standard,Monthly,Chennai,26-35,Credit Card,499,33,No,,
+C1496,2025-06-08,Basic,Annual,Hyderabad,18-25,UPI,299,6,No,,
+C1497,2023-05-06,Basic,Monthly,Hyderabad,46+,UPI,299,1,Yes,2023-06-06,Poor customer service
+C1498,2023-09-04,Basic,Monthly,Bengaluru,26-35,Credit Card,299,2,Yes,2023-11-04,Not using the service
+C1499,2023-09-08,Standard,Monthly,Hyderabad,26-35,UPI,499,27,No,,
+C1500,2024-07-04,Basic,Monthly,Delhi,36-45,Debit Card,299,17,No,,
+C1501,2025-11-22,Standard,Annual,Chennai,26-35,Credit Card,499,1,No,,
+C1502,2023-01-30,Standard,Annual,Mumbai,26-35,Credit Card,499,35,No,,
+C1503,2023-06-22,Premium,Annual,Hyderabad,18-25,UPI,799,12,Yes,2024-06-22,Poor customer service
+C1504,2023-12-21,Premium,Annual,Bengaluru,26-35,Net Banking,799,24,No,,
+C1505,2023-04-28,Basic,Monthly,Delhi,26-35,Net Banking,299,2,Yes,2023-06-28,Poor customer service
+C1506,2023-01-08,Standard,Annual,Mumbai,46+,Debit Card,499,35,No,,
+C1507,2025-09-02,Basic,Monthly,Kolkata,18-25,UPI,299,3,No,,
+C1508,2023-08-27,Standard,Monthly,Chennai,26-35,Debit Card,499,4,Yes,2023-12-27,Price too high
+C1509,2024-10-24,Basic,Monthly,Ranchi,26-35,UPI,299,14,No,,
+C1510,2025-07-30,Basic,Monthly,Delhi,26-35,Debit Card,299,5,No,,
+C1511,2025-02-26,Premium,Annual,Mumbai,26-35,UPI,799,10,No,,
+C1512,2023-02-15,Premium,Annual,Hyderabad,46+,Credit Card,799,34,No,,
+C1513,2024-01-13,Standard,Monthly,Hyderabad,18-25,Net Banking,499,1,Yes,2024-02-13,Price too high
+C1514,2023-02-23,Basic,Monthly,Mumbai,26-35,UPI,299,34,No,,
+C1515,2025-09-21,Basic,Monthly,Delhi,36-45,Credit Card,299,3,No,,
+C1516,2024-05-08,Basic,Annual,Bengaluru,26-35,UPI,299,19,No,,
+C1517,2025-11-05,Basic,Monthly,Kolkata,46+,Net Banking,299,1,No,,
+C1518,2024-03-02,Basic,Monthly,Bengaluru,26-35,Net Banking,299,21,No,,
+C1519,2024-08-17,Basic,Monthly,Kolkata,18-25,UPI,299,4,Yes,2024-12-17,Poor customer service
+C1520,2023-03-08,Basic,Monthly,Delhi,18-25,Debit Card,299,8,Yes,2023-11-08,Technical issues
+C1521,2025-11-16,Basic,Monthly,Hyderabad,36-45,UPI,299,1,No,,
+C1522,2025-07-02,Premium,Annual,Delhi,46+,Credit Card,799,5,No,,
+C1523,2024-06-22,Standard,Monthly,Bengaluru,46+,Debit Card,499,6,Yes,2024-12-22,Poor customer service
+C1524,2023-09-05,Standard,Monthly,Hyderabad,36-45,Debit Card,499,27,No,,
+C1525,2024-04-13,Standard,Annual,Hyderabad,26-35,Net Banking,499,20,No,,
+C1526,2024-04-10,Basic,Monthly,Mumbai,26-35,Credit Card,299,8,Yes,2024-12-10,Poor customer service
+C1527,2025-04-16,Standard,Annual,Chennai,18-25,UPI,499,8,No,,
+C1528,2023-11-14,Premium,Annual,Ranchi,26-35,Credit Card,799,25,No,,
+C1529,2024-11-17,Premium,Annual,Delhi,26-35,UPI,799,13,No,,
+C1530,2025-05-12,Standard,Annual,Chennai,18-25,Net Banking,499,7,No,,
+C1531,2023-08-02,Premium,Monthly,Bengaluru,26-35,Debit Card,799,19,Yes,2025-03-02,Poor customer service
+C1532,2025-04-07,Standard,Annual,Mumbai,46+,Credit Card,499,8,No,,
+C1533,2024-07-02,Basic,Monthly,Kolkata,26-35,Credit Card,299,17,No,,
+C1534,2023-08-06,Standard,Monthly,Mumbai,18-25,UPI,499,28,No,,
+C1535,2023-01-18,Basic,Monthly,Delhi,18-25,Credit Card,299,3,Yes,2023-04-18,Poor customer service
+C1536,2025-07-30,Basic,Monthly,Bengaluru,36-45,Net Banking,299,5,No,,
+C1537,2025-07-21,Standard,Annual,Kolkata,18-25,Debit Card,499,5,No,,
+C1538,2023-03-09,Standard,Monthly,Delhi,26-35,Credit Card,499,33,No,,
+C1539,2024-07-31,Basic,Monthly,Bengaluru,46+,Net Banking,299,6,Yes,2025-01-31,Found better competitor offer
+C1540,2023-04-10,Basic,Monthly,Hyderabad,36-45,Credit Card,299,32,No,,
+C1541,2023-02-19,Basic,Annual,Ranchi,36-45,Debit Card,299,34,No,,
+C1542,2023-03-03,Basic,Annual,Mumbai,46+,Net Banking,299,33,No,,
+C1543,2025-09-25,Standard,Annual,Mumbai,18-25,UPI,499,3,No,,
+C1544,2024-06-23,Basic,Annual,Bengaluru,26-35,Debit Card,299,18,No,,
+C1545,2025-11-30,Standard,Annual,Mumbai,36-45,Credit Card,499,1,No,,
+C1546,2025-04-02,Premium,Annual,Chennai,46+,Net Banking,799,8,No,,
+C1547,2025-02-24,Premium,Monthly,Chennai,26-35,Net Banking,799,10,No,,
+C1548,2023-04-24,Basic,Annual,Bengaluru,26-35,Net Banking,299,32,No,,
+C1549,2024-04-04,Basic,Monthly,Kolkata,26-35,UPI,299,20,No,,
+C1550,2024-08-22,Basic,Monthly,Delhi,36-45,UPI,299,16,No,,
+C1551,2024-09-21,Basic,Monthly,Kolkata,46+,Debit Card,299,11,Yes,2025-08-21,Poor customer service
+C1552,2023-05-28,Basic,Monthly,Kolkata,18-25,UPI,299,31,No,,
+C1553,2023-01-11,Standard,Monthly,Mumbai,46+,Debit Card,499,35,No,,
+C1554,2024-10-14,Standard,Annual,Delhi,18-25,UPI,499,14,No,,
+C1555,2023-04-26,Basic,Annual,Bengaluru,18-25,Credit Card,299,32,No,,
+C1556,2025-09-24,Basic,Monthly,Kolkata,26-35,Debit Card,299,3,No,,
+C1557,2023-12-19,Basic,Annual,Pune,18-25,Net Banking,299,24,No,,
+C1558,2025-09-14,Standard,Monthly,Mumbai,26-35,UPI,499,3,No,,
+C1559,2024-03-14,Basic,Annual,Pune,26-35,Net Banking,299,21,No,,
+C1560,2024-03-26,Basic,Monthly,Mumbai,26-35,Credit Card,299,21,No,,
+C1561,2025-03-16,Standard,Monthly,Chennai,46+,Net Banking,499,8,Yes,2025-11-16,Found better competitor offer
+C1562,2025-08-16,Basic,Monthly,Hyderabad,26-35,UPI,299,4,No,,
+C1563,2023-07-01,Standard,Annual,Mumbai,36-45,UPI,499,30,No,,
+C1564,2024-04-16,Basic,Monthly,Delhi,26-35,UPI,299,17,Yes,2025-09-16,Poor customer service
+C1565,2023-05-04,Standard,Monthly,Chennai,36-45,Debit Card,499,30,Yes,2025-11-04,Price too high
+C1566,2025-01-15,Basic,Monthly,Kolkata,18-25,UPI,299,6,Yes,2025-07-15,Poor customer service
+C1567,2025-01-12,Basic,Monthly,Chennai,36-45,UPI,299,9,Yes,2025-10-12,Poor customer service
+C1568,2023-05-31,Standard,Monthly,Kolkata,36-45,Debit Card,499,31,No,,
+C1569,2025-08-03,Basic,Monthly,Bengaluru,26-35,UPI,299,4,No,,
+C1570,2025-11-09,Standard,Annual,Mumbai,36-45,UPI,499,1,No,,
+C1571,2025-07-25,Premium,Annual,Chennai,36-45,UPI,799,5,No,,
+C1572,2025-05-04,Basic,Monthly,Pune,26-35,UPI,299,7,No,,
+C1573,2025-03-01,Standard,Annual,Mumbai,36-45,UPI,499,10,No,,
+C1574,2023-10-24,Standard,Monthly,Delhi,26-35,Net Banking,499,26,No,,
+C1575,2025-11-13,Basic,Monthly,Bengaluru,26-35,UPI,299,1,No,,
+C1576,2023-11-24,Standard,Annual,Hyderabad,26-35,UPI,499,25,No,,
+C1577,2024-07-10,Basic,Monthly,Bengaluru,36-45,UPI,299,17,No,,
+C1578,2025-01-18,Basic,Monthly,Hyderabad,36-45,Credit Card,299,11,No,,
+C1579,2025-04-04,Basic,Monthly,Hyderabad,26-35,UPI,299,4,Yes,2025-08-04,Poor customer service
+C1580,2023-12-14,Standard,Annual,Delhi,46+,UPI,499,24,No,,
+C1581,2024-03-20,Standard,Annual,Mumbai,36-45,Debit Card,499,21,No,,
+C1582,2024-05-21,Standard,Monthly,Mumbai,26-35,Credit Card,499,6,Yes,2024-11-21,Found better competitor offer
+C1583,2024-01-12,Premium,Annual,Pune,36-45,Net Banking,799,15,Yes,2025-04-12,Poor customer service
+C1584,2023-12-15,Premium,Monthly,Chennai,36-45,UPI,799,9,Yes,2024-09-15,Poor customer service
+C1585,2025-08-28,Basic,Monthly,Delhi,36-45,Debit Card,299,2,Yes,2025-10-28,Poor customer service
+C1586,2023-09-15,Standard,Annual,Delhi,36-45,UPI,499,27,No,,
+C1587,2024-04-03,Basic,Monthly,Hyderabad,46+,Credit Card,299,20,No,,
+C1588,2023-06-08,Basic,Monthly,Mumbai,46+,Debit Card,299,1,Yes,2023-07-08,Found better competitor offer
+C1589,2025-03-05,Premium,Monthly,Bengaluru,46+,UPI,799,9,No,,
+C1590,2025-05-08,Standard,Monthly,Bengaluru,36-45,Net Banking,499,7,No,,
+C1591,2024-06-13,Standard,Annual,Pune,46+,Credit Card,499,18,No,,
+C1592,2023-03-07,Basic,Monthly,Pune,26-35,UPI,299,9,Yes,2023-12-07,Found better competitor offer
+C1593,2023-04-30,Standard,Monthly,Delhi,36-45,Credit Card,499,32,No,,
+C1594,2023-09-27,Premium,Monthly,Bengaluru,46+,UPI,799,16,Yes,2025-01-27,Price too high
+C1595,2023-05-16,Standard,Monthly,Chennai,26-35,Debit Card,499,1,Yes,2023-06-16,Price too high
+C1596,2023-08-29,Standard,Monthly,Hyderabad,18-25,UPI,499,5,Yes,2024-01-29,Poor customer service
+C1597,2024-06-27,Basic,Annual,Hyderabad,26-35,Net Banking,299,18,No,,
+C1598,2024-09-14,Basic,Annual,Chennai,26-35,Debit Card,299,15,No,,
+C1599,2025-01-23,Standard,Monthly,Hyderabad,18-25,Net Banking,499,5,Yes,2025-06-23,Poor customer service
+C1600,2025-09-20,Standard,Annual,Bengaluru,36-45,Credit Card,499,3,No,,
+C1601,2025-03-01,Basic,Monthly,Mumbai,26-35,Net Banking,299,10,No,,
+C1602,2024-05-19,Basic,Monthly,Mumbai,18-25,UPI,299,14,Yes,2025-07-19,Price too high
+C1603,2023-12-24,Premium,Annual,Kolkata,26-35,UPI,799,24,No,,
+C1604,2025-07-15,Basic,Monthly,Mumbai,26-35,UPI,299,5,No,,
+C1605,2023-01-10,Standard,Monthly,Hyderabad,18-25,Debit Card,499,2,Yes,2023-03-10,Technical issues
+C1606,2025-02-17,Standard,Monthly,Bengaluru,26-35,UPI,499,8,Yes,2025-10-17,Found better competitor offer
+C1607,2024-07-22,Premium,Monthly,Mumbai,18-25,UPI,799,17,No,,
+C1608,2024-06-08,Basic,Monthly,Mumbai,18-25,Credit Card,299,3,Yes,2024-09-08,Technical issues
+C1609,2023-07-21,Standard,Annual,Delhi,18-25,UPI,499,29,No,,
+C1610,2023-10-30,Premium,Annual,Ranchi,36-45,UPI,799,20,Yes,2025-06-30,Poor customer service
+C1611,2023-12-07,Standard,Annual,Bengaluru,36-45,Credit Card,499,24,No,,
+C1612,2023-02-14,Basic,Monthly,Hyderabad,18-25,Debit Card,299,34,No,,
+C1613,2024-08-26,Premium,Annual,Kolkata,36-45,UPI,799,16,No,,
+C1614,2024-08-29,Premium,Monthly,Chennai,36-45,Debit Card,799,8,Yes,2025-04-29,Price too high
+C1615,2024-02-22,Standard,Annual,Mumbai,26-35,Credit Card,499,22,No,,
+C1616,2025-08-17,Basic,Monthly,Chennai,26-35,Debit Card,299,4,No,,
+C1617,2024-05-03,Standard,Annual,Hyderabad,36-45,Credit Card,499,3,Yes,2024-08-03,Price too high
+C1618,2023-03-19,Premium,Monthly,Mumbai,18-25,Debit Card,799,2,Yes,2023-05-19,Not using the service
+C1619,2023-02-23,Standard,Monthly,Mumbai,26-35,UPI,499,2,Yes,2023-04-23,Poor customer service
+C1620,2024-01-27,Basic,Monthly,Hyderabad,26-35,Credit Card,299,23,No,,
+C1621,2023-07-14,Premium,Annual,Chennai,36-45,UPI,799,29,No,,
+C1622,2025-07-06,Basic,Annual,Mumbai,26-35,Debit Card,299,5,No,,
+C1623,2025-06-15,Basic,Annual,Pune,18-25,UPI,299,6,No,,
+C1624,2025-10-23,Premium,Annual,Delhi,26-35,Debit Card,799,2,No,,
+C1625,2024-06-29,Standard,Annual,Delhi,26-35,Net Banking,499,15,Yes,2025-09-29,Price too high
+C1626,2024-06-04,Basic,Monthly,Hyderabad,46+,UPI,299,1,Yes,2024-07-04,Poor customer service
+C1627,2025-07-31,Standard,Monthly,Delhi,26-35,UPI,499,5,No,,
+C1628,2024-11-08,Premium,Monthly,Mumbai,36-45,Debit Card,799,13,No,,
+C1629,2025-07-02,Premium,Annual,Pune,18-25,UPI,799,5,No,,
+C1630,2023-07-27,Basic,Monthly,Bengaluru,26-35,UPI,299,7,Yes,2024-02-27,Price too high
+C1631,2023-07-25,Basic,Monthly,Hyderabad,46+,UPI,299,29,No,,
+C1632,2023-03-02,Basic,Monthly,Kolkata,36-45,UPI,299,34,No,,
+C1633,2024-03-01,Basic,Annual,Bengaluru,36-45,Debit Card,299,22,No,,
+C1634,2025-04-19,Basic,Monthly,Mumbai,18-25,Debit Card,299,7,Yes,2025-11-19,Price too high
+C1635,2024-07-13,Basic,Monthly,Kolkata,36-45,Credit Card,299,17,No,,
+C1636,2024-08-07,Standard,Monthly,Bengaluru,26-35,UPI,499,16,No,,
+C1637,2023-04-14,Standard,Annual,Delhi,18-25,Net Banking,499,32,No,,
+C1638,2023-05-16,Basic,Monthly,Ranchi,26-35,UPI,299,4,Yes,2023-09-16,Price too high
+C1639,2023-04-01,Premium,Annual,Bengaluru,36-45,UPI,799,33,No,,
+C1640,2024-01-27,Standard,Monthly,Bengaluru,26-35,Debit Card,499,5,Yes,2024-06-27,Found better competitor offer
+C1641,2025-06-15,Basic,Monthly,Mumbai,26-35,UPI,299,6,No,,
+C1642,2025-02-26,Standard,Monthly,Bengaluru,46+,Credit Card,499,10,No,,
+C1643,2025-05-30,Basic,Monthly,Bengaluru,18-25,Net Banking,299,7,No,,
+C1644,2023-11-13,Basic,Monthly,Delhi,26-35,UPI,299,25,No,,
+C1645,2024-02-13,Standard,Annual,Delhi,18-25,UPI,499,22,No,,
+C1646,2025-10-18,Basic,Monthly,Ranchi,36-45,Debit Card,299,2,No,,
+C1647,2025-01-22,Standard,Monthly,Kolkata,26-35,UPI,499,11,No,,
+C1648,2025-01-04,Standard,Annual,Bengaluru,36-45,UPI,499,11,No,,
+C1649,2024-07-05,Premium,Annual,Delhi,26-35,UPI,799,17,No,,
+C1650,2023-04-23,Basic,Monthly,Bengaluru,26-35,UPI,299,11,Yes,2024-03-23,Price too high
+C1651,2025-03-07,Premium,Annual,Mumbai,46+,Credit Card,799,9,No,,
+C1652,2024-01-29,Standard,Monthly,Mumbai,36-45,Net Banking,499,5,Yes,2024-06-29,Poor customer service
+C1653,2023-12-02,Premium,Annual,Delhi,18-25,UPI,799,24,No,,
+C1654,2025-02-09,Basic,Monthly,Bengaluru,46+,Credit Card,299,10,No,,
+C1655,2024-05-19,Basic,Monthly,Kolkata,26-35,Net Banking,299,1,Yes,2024-06-19,Technical issues
+C1656,2023-06-30,Basic,Monthly,Delhi,26-35,Net Banking,299,7,Yes,2024-01-30,Not using the service
+C1657,2025-08-08,Premium,Annual,Bengaluru,26-35,UPI,799,4,No,,
+C1658,2024-02-25,Basic,Monthly,Delhi,26-35,Debit Card,299,22,No,,
+C1659,2025-05-19,Basic,Annual,Pune,18-25,Net Banking,299,7,No,,
+C1660,2024-03-08,Standard,Monthly,Delhi,36-45,Credit Card,499,5,Yes,2024-08-08,Not using the service
+C1661,2023-11-27,Premium,Annual,Delhi,46+,Net Banking,799,25,No,,
+C1662,2025-05-04,Standard,Monthly,Pune,36-45,Net Banking,499,7,No,,
+C1663,2025-07-28,Basic,Monthly,Bengaluru,26-35,Net Banking,299,5,No,,
+C1664,2023-12-01,Basic,Monthly,Kolkata,26-35,Net Banking,299,2,Yes,2024-02-01,Price too high
+C1665,2024-02-29,Standard,Monthly,Ranchi,26-35,Debit Card,499,3,Yes,2024-05-29,Price too high
+C1666,2024-08-11,Standard,Annual,Mumbai,18-25,UPI,499,16,No,,
+C1667,2024-12-27,Basic,Annual,Mumbai,36-45,UPI,299,12,No,,
+C1668,2024-06-18,Basic,Monthly,Hyderabad,46+,Credit Card,299,18,No,,
+C1669,2025-01-27,Standard,Monthly,Kolkata,18-25,Credit Card,499,11,No,,
+C1670,2025-05-31,Basic,Monthly,Mumbai,36-45,UPI,299,7,No,,
+C1671,2024-03-03,Standard,Monthly,Mumbai,26-35,Debit Card,499,2,Yes,2024-05-03,Found better competitor offer
+C1672,2025-06-20,Premium,Monthly,Ranchi,26-35,Net Banking,799,6,No,,
+C1673,2025-05-30,Basic,Annual,Ranchi,46+,Credit Card,299,7,No,,
+C1674,2025-11-07,Standard,Annual,Hyderabad,26-35,Net Banking,499,1,No,,
+C1675,2024-05-10,Basic,Monthly,Delhi,26-35,Credit Card,299,3,Yes,2024-08-10,Price too high
+C1676,2025-06-19,Basic,Monthly,Mumbai,36-45,Net Banking,299,6,No,,
+C1677,2025-10-20,Standard,Monthly,Kolkata,36-45,Credit Card,499,2,No,,
+C1678,2025-09-29,Basic,Monthly,Delhi,26-35,Debit Card,299,3,No,,
+C1679,2025-09-24,Basic,Monthly,Pune,36-45,UPI,299,3,No,,
+C1680,2024-02-21,Premium,Annual,Chennai,26-35,UPI,799,22,No,,
+C1681,2025-08-16,Standard,Monthly,Delhi,46+,UPI,499,4,No,,
+C1682,2024-04-10,Premium,Annual,Bengaluru,26-35,Debit Card,799,20,No,,
+C1683,2025-08-25,Basic,Monthly,Delhi,18-25,UPI,299,4,No,,
+C1684,2025-05-12,Basic,Annual,Chennai,46+,Credit Card,299,7,No,,
+C1685,2023-06-06,Standard,Annual,Ranchi,36-45,Credit Card,499,15,Yes,2024-09-06,Poor customer service
+C1686,2023-05-17,Premium,Annual,Delhi,36-45,Net Banking,799,31,No,,
+C1687,2024-11-21,Standard,Monthly,Pune,36-45,UPI,499,13,No,,
+C1688,2023-09-19,Basic,Monthly,Mumbai,36-45,UPI,299,27,No,,
+C1689,2025-02-28,Basic,Monthly,Kolkata,18-25,UPI,299,10,No,,
+C1690,2025-04-11,Basic,Annual,Mumbai,46+,UPI,299,8,No,,
+C1691,2024-07-17,Standard,Monthly,Mumbai,18-25,Debit Card,499,17,No,,
+C1692,2025-04-09,Basic,Monthly,Chennai,18-25,Debit Card,299,6,Yes,2025-10-09,Price too high
+C1693,2024-07-17,Basic,Monthly,Pune,18-25,Credit Card,299,11,Yes,2025-06-17,Price too high
+C1694,2024-08-29,Standard,Monthly,Bengaluru,46+,UPI,499,5,Yes,2025-01-29,Found better competitor offer
+C1695,2023-08-03,Basic,Annual,Delhi,18-25,UPI,299,28,No,,
+C1696,2024-09-16,Premium,Annual,Delhi,26-35,UPI,799,15,No,,
+C1697,2023-06-21,Standard,Monthly,Pune,26-35,Credit Card,499,11,Yes,2024-05-21,Poor customer service
+C1698,2024-10-22,Basic,Annual,Delhi,26-35,UPI,299,14,No,,
+C1699,2025-04-14,Standard,Annual,Mumbai,36-45,UPI,499,8,No,,
+C1700,2025-03-28,Basic,Monthly,Bengaluru,36-45,UPI,299,9,No,,
+C1701,2023-06-09,Standard,Monthly,Delhi,36-45,Credit Card,499,30,No,,
+C1702,2025-04-20,Standard,Monthly,Bengaluru,46+,Debit Card,499,8,No,,
+C1703,2025-02-14,Basic,Annual,Pune,18-25,Credit Card,299,10,No,,
+C1704,2023-06-08,Premium,Annual,Delhi,46+,UPI,799,30,No,,
+C1705,2023-03-24,Basic,Monthly,Delhi,26-35,UPI,299,2,Yes,2023-05-24,Price too high
+C1706,2024-11-24,Standard,Monthly,Mumbai,26-35,Credit Card,499,11,Yes,2025-10-24,Poor customer service
+C1707,2024-03-15,Basic,Monthly,Pune,18-25,UPI,299,8,Yes,2024-11-15,Technical issues
+C1708,2024-06-14,Standard,Monthly,Chennai,26-35,Debit Card,499,4,Yes,2024-10-14,Poor customer service
+C1709,2023-01-26,Premium,Annual,Bengaluru,36-45,UPI,799,35,No,,
+C1710,2023-09-12,Basic,Annual,Kolkata,26-35,UPI,299,1,Yes,2023-10-12,Poor customer service
+C1711,2024-12-04,Standard,Monthly,Mumbai,26-35,Credit Card,499,4,Yes,2025-04-04,Price too high
+C1712,2024-11-05,Standard,Annual,Bengaluru,46+,UPI,499,13,No,,
+C1713,2023-11-08,Basic,Annual,Bengaluru,46+,Net Banking,299,25,No,,
+C1714,2023-12-31,Standard,Monthly,Hyderabad,18-25,UPI,499,1,Yes,2024-01-31,Price too high
+C1715,2024-05-13,Premium,Annual,Mumbai,26-35,UPI,799,7,Yes,2024-12-13,Price too high
+C1716,2023-12-29,Premium,Monthly,Hyderabad,18-25,Credit Card,799,4,Yes,2024-04-29,Price too high
+C1717,2023-11-02,Standard,Monthly,Chennai,18-25,Credit Card,499,1,Yes,2023-12-02,Found better competitor offer
+C1718,2023-11-30,Basic,Annual,Bengaluru,18-25,UPI,299,25,No,,
+C1719,2024-07-03,Basic,Annual,Pune,36-45,UPI,299,17,No,,
+C1720,2024-08-13,Premium,Annual,Chennai,36-45,UPI,799,16,No,,
+C1721,2024-12-01,Standard,Annual,Mumbai,26-35,UPI,499,12,No,,
+C1722,2023-09-23,Standard,Annual,Chennai,18-25,UPI,499,27,No,,
+C1723,2023-06-27,Standard,Monthly,Delhi,26-35,Debit Card,499,10,Yes,2024-04-27,Price too high
+C1724,2023-11-30,Basic,Monthly,Delhi,26-35,Net Banking,299,4,Yes,2024-03-30,Technical issues
+C1725,2025-04-07,Standard,Annual,Bengaluru,26-35,UPI,499,8,No,,
+C1726,2025-06-09,Standard,Monthly,Delhi,26-35,UPI,499,3,Yes,2025-09-09,Not using the service
+C1727,2025-04-13,Basic,Annual,Bengaluru,46+,UPI,299,8,No,,
+C1728,2024-02-22,Basic,Monthly,Chennai,18-25,UPI,299,3,Yes,2024-05-22,Price too high
+C1729,2025-09-30,Standard,Monthly,Bengaluru,18-25,Net Banking,499,1,Yes,2025-10-30,Price too high
+C1730,2024-08-31,Basic,Monthly,Delhi,36-45,UPI,299,15,No,,
+C1731,2024-02-10,Basic,Annual,Chennai,18-25,Net Banking,299,22,No,,
+C1732,2024-09-13,Basic,Monthly,Kolkata,18-25,Credit Card,299,15,No,,
+C1733,2025-07-18,Standard,Annual,Hyderabad,18-25,UPI,499,5,No,,
+C1734,2024-04-07,Basic,Monthly,Delhi,26-35,UPI,299,12,Yes,2025-04-07,Found better competitor offer
+C1735,2023-04-10,Standard,Monthly,Delhi,18-25,UPI,499,20,Yes,2024-12-10,Price too high
+C1736,2023-11-23,Basic,Monthly,Kolkata,26-35,Credit Card,299,25,No,,
+C1737,2025-11-24,Standard,Annual,Pune,26-35,UPI,499,1,No,,
+C1738,2024-05-09,Basic,Monthly,Delhi,26-35,Net Banking,299,4,Yes,2024-09-09,Found better competitor offer
+C1739,2023-08-15,Standard,Annual,Kolkata,18-25,Credit Card,499,2,Yes,2023-10-15,Found better competitor offer
+C1740,2025-07-27,Premium,Monthly,Mumbai,26-35,UPI,799,5,No,,
+C1741,2024-02-03,Standard,Monthly,Bengaluru,36-45,UPI,499,4,Yes,2024-06-03,Price too high
+C1742,2023-12-07,Standard,Annual,Ranchi,46+,UPI,499,24,No,,
+C1743,2023-04-10,Premium,Monthly,Pune,18-25,UPI,799,7,Yes,2023-11-10,Found better competitor offer
+C1744,2025-10-04,Basic,Monthly,Delhi,36-45,UPI,299,2,No,,
+C1745,2025-06-08,Standard,Monthly,Bengaluru,36-45,Debit Card,499,4,Yes,2025-10-08,Not using the service
+C1746,2024-02-19,Standard,Annual,Hyderabad,46+,Debit Card,499,22,No,,
+C1747,2024-06-01,Standard,Annual,Hyderabad,36-45,UPI,499,13,Yes,2025-07-01,Not using the service
+C1748,2023-09-28,Premium,Annual,Bengaluru,26-35,Debit Card,799,27,No,,
+C1749,2025-10-21,Basic,Monthly,Mumbai,26-35,UPI,299,2,No,,
+C1750,2025-09-05,Basic,Monthly,Mumbai,26-35,UPI,299,1,Yes,2025-10-05,Found better competitor offer
+C1751,2023-06-04,Premium,Annual,Kolkata,36-45,UPI,799,18,Yes,2024-12-04,Poor customer service
+C1752,2023-09-16,Standard,Annual,Bengaluru,18-25,UPI,499,27,No,,
+C1753,2025-08-07,Premium,Annual,Bengaluru,46+,Debit Card,799,4,No,,
+C1754,2023-08-21,Standard,Annual,Mumbai,26-35,Debit Card,499,28,No,,
+C1755,2024-01-18,Standard,Monthly,Delhi,26-35,Net Banking,499,23,No,,
+C1756,2025-05-11,Premium,Annual,Mumbai,46+,Debit Card,799,7,No,,
+C1757,2023-09-09,Standard,Monthly,Mumbai,36-45,UPI,499,27,No,,
+C1758,2025-06-20,Basic,Monthly,Hyderabad,18-25,Net Banking,299,5,Yes,2025-11-20,Price too high
+C1759,2024-11-30,Standard,Monthly,Mumbai,26-35,Debit Card,499,12,Yes,2025-11-30,Poor customer service
+C1760,2023-07-17,Basic,Annual,Delhi,18-25,Debit Card,299,29,No,,
+C1761,2023-02-02,Premium,Annual,Delhi,46+,UPI,799,34,No,,
+C1762,2023-07-03,Premium,Annual,Mumbai,26-35,UPI,799,29,No,,
+C1763,2024-07-13,Basic,Monthly,Bengaluru,46+,Credit Card,299,13,Yes,2025-08-13,Price too high
+C1764,2025-10-19,Basic,Monthly,Bengaluru,26-35,Debit Card,299,2,No,,
+C1765,2024-05-19,Premium,Monthly,Mumbai,26-35,Credit Card,799,19,No,,
+C1766,2023-05-17,Basic,Monthly,Pune,36-45,UPI,299,2,Yes,2023-07-17,Poor customer service
+C1767,2023-02-21,Basic,Annual,Ranchi,18-25,UPI,299,34,No,,
+C1768,2023-07-19,Basic,Monthly,Bengaluru,46+,UPI,299,29,No,,
+C1769,2024-04-07,Premium,Annual,Kolkata,26-35,Net Banking,799,20,No,,
+C1770,2024-04-15,Standard,Annual,Mumbai,26-35,Net Banking,499,20,No,,
+C1771,2023-11-21,Basic,Monthly,Mumbai,36-45,Credit Card,299,25,No,,
+C1772,2024-10-23,Basic,Annual,Bengaluru,26-35,Credit Card,299,14,No,,
+C1773,2023-09-22,Basic,Annual,Bengaluru,36-45,UPI,299,25,Yes,2025-10-22,Price too high
+C1774,2023-09-29,Standard,Monthly,Bengaluru,46+,Credit Card,499,27,No,,
+C1775,2025-09-17,Basic,Monthly,Mumbai,26-35,Credit Card,299,3,No,,
+C1776,2024-07-22,Standard,Annual,Ranchi,18-25,UPI,499,17,No,,
+C1777,2024-09-29,Premium,Monthly,Kolkata,26-35,Net Banking,799,6,Yes,2025-03-29,Price too high
+C1778,2024-09-01,Standard,Monthly,Chennai,36-45,UPI,499,15,No,,
+C1779,2023-06-14,Basic,Monthly,Chennai,36-45,UPI,299,2,Yes,2023-08-14,Not using the service
+C1780,2024-09-11,Basic,Annual,Delhi,18-25,UPI,299,15,No,,
+C1781,2025-03-17,Basic,Monthly,Mumbai,26-35,UPI,299,9,No,,
+C1782,2023-02-15,Standard,Monthly,Delhi,26-35,Credit Card,499,2,Yes,2023-04-15,Poor customer service
+C1783,2024-01-29,Basic,Monthly,Hyderabad,26-35,UPI,299,6,Yes,2024-07-29,Found better competitor offer
+C1784,2023-10-25,Basic,Annual,Delhi,26-35,Net Banking,299,26,No,,
+C1785,2024-09-29,Standard,Monthly,Delhi,46+,Debit Card,499,4,Yes,2025-01-29,Not using the service
+C1786,2025-08-22,Standard,Monthly,Mumbai,26-35,UPI,499,2,Yes,2025-10-22,Price too high
+C1787,2024-02-09,Standard,Monthly,Bengaluru,26-35,Debit Card,499,22,No,,
+C1788,2023-03-11,Basic,Monthly,Hyderabad,18-25,Net Banking,299,3,Yes,2023-06-11,Found better competitor offer
+C1789,2024-11-11,Basic,Monthly,Hyderabad,26-35,UPI,299,13,No,,
+C1790,2023-11-26,Standard,Monthly,Ranchi,46+,Debit Card,499,2,Yes,2024-01-26,Price too high
+C1791,2024-12-27,Standard,Monthly,Pune,26-35,Credit Card,499,12,No,,
+C1792,2023-05-30,Basic,Monthly,Hyderabad,18-25,Debit Card,299,8,Yes,2024-01-30,Technical issues
+C1793,2023-10-29,Premium,Monthly,Delhi,36-45,UPI,799,10,Yes,2024-08-29,Found better competitor offer
+C1794,2024-02-18,Premium,Annual,Bengaluru,18-25,Debit Card,799,22,No,,
+C1795,2025-06-04,Standard,Annual,Hyderabad,26-35,UPI,499,6,No,,
+C1796,2024-08-08,Premium,Monthly,Bengaluru,18-25,Debit Card,799,16,No,,
+C1797,2024-10-20,Standard,Annual,Mumbai,26-35,Debit Card,499,14,No,,
+C1798,2025-01-21,Basic,Annual,Bengaluru,18-25,UPI,299,11,No,,
+C1799,2024-10-06,Premium,Monthly,Ranchi,46+,UPI,799,14,No,,
+C1800,2025-07-29,Standard,Annual,Chennai,26-35,Credit Card,499,5,No,,
+C1801,2023-08-21,Basic,Monthly,Mumbai,36-45,Net Banking,299,28,No,,
+C1802,2024-11-10,Premium,Annual,Pune,26-35,UPI,799,13,No,,
+C1803,2023-09-28,Premium,Annual,Mumbai,26-35,UPI,799,27,No,,
+C1804,2024-08-16,Basic,Monthly,Mumbai,36-45,UPI,299,16,No,,
+C1805,2024-02-26,Standard,Monthly,Hyderabad,26-35,Credit Card,499,22,No,,
+C1806,2025-09-04,Standard,Annual,Mumbai,18-25,UPI,499,3,No,,
+C1807,2023-02-06,Standard,Monthly,Bengaluru,36-45,UPI,499,34,No,,
+C1808,2024-08-07,Basic,Monthly,Delhi,18-25,Net Banking,299,16,No,,
+C1809,2023-02-28,Basic,Annual,Pune,26-35,UPI,299,34,No,,
+C1810,2024-01-24,Premium,Monthly,Mumbai,46+,Debit Card,799,8,Yes,2024-09-24,Price too high
+C1811,2024-12-06,Standard,Annual,Delhi,26-35,Credit Card,499,12,No,,
+C1812,2023-09-12,Premium,Monthly,Bengaluru,46+,Net Banking,799,27,No,,
+C1813,2023-12-04,Standard,Annual,Ranchi,18-25,Debit Card,499,24,No,,
+C1814,2024-12-20,Basic,Monthly,Bengaluru,36-45,UPI,299,10,Yes,2025-10-20,Poor customer service
+C1815,2025-02-06,Premium,Annual,Chennai,26-35,Net Banking,799,10,No,,
+C1816,2024-11-19,Basic,Monthly,Mumbai,46+,UPI,299,7,Yes,2025-06-19,Price too high
+C1817,2023-03-21,Premium,Annual,Bengaluru,46+,UPI,799,33,No,,
+C1818,2023-12-27,Basic,Annual,Kolkata,26-35,Credit Card,299,24,No,,
+C1819,2025-02-27,Standard,Monthly,Bengaluru,18-25,Net Banking,499,10,No,,
+C1820,2025-07-08,Standard,Monthly,Bengaluru,26-35,Net Banking,499,5,No,,
+C1821,2023-08-17,Basic,Monthly,Mumbai,26-35,UPI,299,28,No,,
+C1822,2024-02-25,Standard,Monthly,Bengaluru,26-35,Net Banking,499,3,Yes,2024-05-25,Price too high
+C1823,2025-07-15,Basic,Monthly,Hyderabad,26-35,UPI,299,5,No,,
+C1824,2023-05-13,Basic,Monthly,Kolkata,26-35,Debit Card,299,10,Yes,2024-03-13,Poor customer service
+C1825,2025-08-23,Standard,Annual,Bengaluru,26-35,Credit Card,499,4,No,,
+C1826,2024-02-05,Standard,Annual,Chennai,26-35,Credit Card,499,22,No,,
+C1827,2025-01-04,Basic,Monthly,Delhi,26-35,UPI,299,11,No,,
+C1828,2024-04-13,Basic,Monthly,Bengaluru,46+,UPI,299,12,Yes,2025-04-13,Price too high
+C1829,2024-02-24,Basic,Monthly,Delhi,46+,UPI,299,13,Yes,2025-03-24,Technical issues
+C1830,2024-02-05,Basic,Monthly,Delhi,26-35,Net Banking,299,12,Yes,2025-02-05,Technical issues
+C1831,2023-01-28,Standard,Annual,Mumbai,36-45,UPI,499,35,No,,
+C1832,2025-08-27,Standard,Annual,Bengaluru,26-35,UPI,499,4,No,,
+C1833,2025-03-21,Basic,Monthly,Delhi,26-35,UPI,299,1,Yes,2025-04-21,Poor customer service
+C1834,2025-09-10,Basic,Monthly,Pune,26-35,Credit Card,299,3,No,,
+C1835,2024-08-22,Standard,Monthly,Mumbai,26-35,Net Banking,499,16,No,,
+C1836,2025-10-20,Standard,Monthly,Bengaluru,26-35,Debit Card,499,2,No,,
+C1837,2023-03-29,Standard,Monthly,Hyderabad,26-35,UPI,499,33,No,,
+C1838,2024-01-17,Standard,Monthly,Kolkata,18-25,UPI,499,3,Yes,2024-04-17,Price too high
+C1839,2024-08-30,Basic,Monthly,Ranchi,26-35,Debit Card,299,16,No,,
+C1840,2024-05-26,Basic,Monthly,Pune,26-35,Net Banking,299,2,Yes,2024-07-26,Poor customer service
+C1841,2023-01-07,Basic,Monthly,Bengaluru,26-35,Credit Card,299,2,Yes,2023-03-07,Not using the service
+C1842,2023-04-19,Standard,Annual,Delhi,36-45,UPI,499,32,No,,
+C1843,2024-04-25,Basic,Monthly,Delhi,26-35,Debit Card,299,5,Yes,2024-09-25,Price too high
+C1844,2025-05-30,Standard,Monthly,Bengaluru,46+,UPI,499,6,Yes,2025-11-30,Not using the service
+C1845,2024-10-15,Premium,Annual,Bengaluru,26-35,UPI,799,14,No,,
+C1846,2023-11-02,Basic,Monthly,Hyderabad,36-45,Debit Card,299,25,No,,
+C1847,2025-05-04,Basic,Monthly,Bengaluru,18-25,Credit Card,299,7,No,,
+C1848,2025-08-04,Standard,Annual,Pune,36-45,UPI,499,4,No,,
+C1849,2023-11-06,Standard,Monthly,Delhi,36-45,UPI,499,3,Yes,2024-02-06,Poor customer service
+C1850,2025-09-05,Standard,Annual,Bengaluru,18-25,Debit Card,499,3,No,,
+C1851,2023-09-05,Basic,Monthly,Mumbai,46+,Net Banking,299,27,No,,
+C1852,2024-09-06,Standard,Annual,Hyderabad,46+,Credit Card,499,15,No,,
+C1853,2023-12-19,Basic,Annual,Mumbai,36-45,UPI,299,24,No,,
+C1854,2025-02-05,Basic,Monthly,Mumbai,26-35,Credit Card,299,10,No,,
+C1855,2023-03-05,Standard,Monthly,Mumbai,18-25,Net Banking,499,1,Yes,2023-04-05,Technical issues
+C1856,2023-02-27,Standard,Annual,Bengaluru,26-35,Net Banking,499,34,No,,
+C1857,2025-09-19,Premium,Annual,Bengaluru,26-35,Debit Card,799,3,No,,
+C1858,2023-07-08,Basic,Annual,Ranchi,18-25,Debit Card,299,29,No,,
+C1859,2025-07-26,Standard,Annual,Hyderabad,26-35,UPI,499,5,No,,
+C1860,2024-12-11,Basic,Annual,Pune,18-25,UPI,299,12,No,,
+C1861,2024-10-03,Standard,Monthly,Hyderabad,26-35,Debit Card,499,14,No,,
+C1862,2025-02-12,Standard,Monthly,Mumbai,26-35,UPI,499,4,Yes,2025-06-12,Price too high
+C1863,2023-03-21,Basic,Monthly,Hyderabad,18-25,UPI,299,33,No,,
+C1864,2023-02-23,Premium,Annual,Delhi,18-25,Credit Card,799,34,No,,
+C1865,2023-03-31,Premium,Annual,Mumbai,26-35,UPI,799,33,No,,
+C1866,2023-01-22,Premium,Annual,Mumbai,18-25,Net Banking,799,35,No,,
+C1867,2025-09-19,Standard,Monthly,Mumbai,46+,Net Banking,499,3,No,,
+C1868,2024-04-21,Basic,Annual,Ranchi,46+,Debit Card,299,20,No,,
+C1869,2023-05-14,Standard,Monthly,Pune,36-45,Net Banking,499,7,Yes,2023-12-14,Poor customer service
+C1870,2023-12-03,Premium,Annual,Mumbai,26-35,Credit Card,799,24,No,,
+C1871,2023-06-05,Standard,Monthly,Bengaluru,36-45,Debit Card,499,30,No,,
+C1872,2025-08-21,Basic,Monthly,Hyderabad,36-45,Debit Card,299,4,No,,
+C1873,2025-04-16,Premium,Annual,Bengaluru,36-45,Net Banking,799,8,No,,
+C1874,2023-01-08,Standard,Monthly,Kolkata,36-45,Debit Card,499,4,Yes,2023-05-08,Technical issues
+C1875,2023-11-18,Basic,Monthly,Ranchi,26-35,Credit Card,299,25,No,,
+C1876,2024-11-30,Basic,Annual,Delhi,36-45,Net Banking,299,13,No,,
+C1877,2024-03-14,Premium,Monthly,Bengaluru,26-35,Net Banking,799,21,No,,
+C1878,2023-08-27,Standard,Monthly,Hyderabad,26-35,Credit Card,499,18,Yes,2025-02-27,Found better competitor offer
+C1879,2024-03-12,Standard,Annual,Pune,36-45,UPI,499,21,No,,
+C1880,2024-03-29,Standard,Monthly,Delhi,18-25,Debit Card,499,11,Yes,2025-02-28,Technical issues
+C1881,2025-01-15,Basic,Monthly,Chennai,46+,UPI,299,11,No,,
+C1882,2024-08-13,Standard,Annual,Chennai,36-45,UPI,499,16,No,,
+C1883,2024-05-18,Basic,Annual,Bengaluru,26-35,Debit Card,299,19,No,,
+C1884,2024-10-16,Basic,Monthly,Delhi,26-35,UPI,299,9,Yes,2025-07-16,Found better competitor offer
+C1885,2025-05-14,Standard,Annual,Mumbai,18-25,Net Banking,499,7,No,,
+C1886,2023-04-09,Standard,Monthly,Kolkata,46+,Net Banking,499,32,No,,
+C1887,2024-06-12,Basic,Annual,Chennai,26-35,UPI,299,18,No,,
+C1888,2025-03-16,Basic,Annual,Bengaluru,26-35,UPI,299,9,No,,
+C1889,2023-11-06,Premium,Annual,Mumbai,26-35,UPI,799,25,No,,
+C1890,2025-07-12,Standard,Annual,Delhi,26-35,UPI,499,2,Yes,2025-09-12,Price too high
+C1891,2023-07-27,Basic,Monthly,Ranchi,18-25,Credit Card,299,1,Yes,2023-08-27,Found better competitor offer
+C1892,2023-02-06,Standard,Annual,Chennai,26-35,Net Banking,499,34,No,,
+C1893,2025-03-15,Basic,Monthly,Pune,46+,UPI,299,9,No,,
+C1894,2025-03-24,Standard,Annual,Bengaluru,36-45,UPI,499,9,No,,
+C1895,2023-08-22,Premium,Annual,Delhi,46+,UPI,799,28,No,,
+C1896,2025-11-24,Basic,Annual,Chennai,26-35,Debit Card,299,1,No,,
+C1897,2024-10-10,Standard,Monthly,Mumbai,26-35,UPI,499,14,No,,
+C1898,2023-02-08,Standard,Monthly,Kolkata,26-35,Debit Card,499,15,Yes,2024-05-08,Price too high
+C1899,2024-10-02,Premium,Annual,Mumbai,36-45,Debit Card,799,14,No,,
+C1900,2024-01-07,Standard,Monthly,Pune,26-35,UPI,499,2,Yes,2024-03-07,Price too high
+C1901,2025-10-22,Standard,Annual,Chennai,46+,UPI,499,2,No,,
+C1902,2023-10-20,Premium,Annual,Kolkata,36-45,UPI,799,26,No,,
+C1903,2023-04-06,Basic,Monthly,Chennai,26-35,Debit Card,299,4,Yes,2023-08-06,Price too high
+C1904,2025-07-22,Standard,Monthly,Hyderabad,18-25,Credit Card,499,5,No,,
+C1905,2023-08-10,Standard,Annual,Hyderabad,26-35,Net Banking,499,28,No,,
+C1906,2023-12-16,Basic,Monthly,Bengaluru,26-35,Credit Card,299,24,No,,
+C1907,2024-12-05,Standard,Monthly,Bengaluru,36-45,UPI,499,1,Yes,2025-01-05,Price too high
+C1908,2023-12-16,Standard,Monthly,Mumbai,18-25,UPI,499,2,Yes,2024-02-16,Technical issues
+C1909,2023-12-19,Basic,Annual,Mumbai,46+,UPI,299,24,No,,
+C1910,2024-06-11,Basic,Monthly,Mumbai,26-35,Credit Card,299,9,Yes,2025-03-11,Not using the service
+C1911,2023-05-17,Basic,Monthly,Mumbai,36-45,Net Banking,299,8,Yes,2024-01-17,Poor customer service
+C1912,2024-07-31,Standard,Monthly,Mumbai,18-25,Debit Card,499,13,Yes,2025-08-31,Technical issues
+C1913,2025-08-11,Premium,Monthly,Bengaluru,18-25,Net Banking,799,4,No,,
+C1914,2025-11-23,Basic,Monthly,Hyderabad,26-35,UPI,299,1,No,,
+C1915,2025-02-18,Premium,Annual,Mumbai,18-25,UPI,799,10,No,,
+C1916,2024-09-24,Basic,Monthly,Delhi,46+,Credit Card,299,9,Yes,2025-06-24,Technical issues
+C1917,2023-08-26,Basic,Monthly,Chennai,26-35,UPI,299,28,No,,
+C1918,2025-07-18,Basic,Monthly,Bengaluru,46+,Credit Card,299,5,No,,
+C1919,2023-04-12,Standard,Monthly,Pune,36-45,Net Banking,499,32,No,,
+C1920,2025-01-26,Premium,Annual,Kolkata,26-35,Debit Card,799,11,No,,
+C1921,2025-06-16,Standard,Annual,Delhi,26-35,Debit Card,499,6,No,,
+C1922,2024-05-09,Basic,Monthly,Delhi,26-35,Debit Card,299,9,Yes,2025-02-09,Technical issues
+C1923,2024-08-30,Basic,Monthly,Mumbai,46+,Credit Card,299,16,No,,
+C1924,2025-05-14,Standard,Monthly,Bengaluru,36-45,UPI,499,3,Yes,2025-08-14,Poor customer service
+C1925,2025-09-17,Standard,Monthly,Hyderabad,36-45,Debit Card,499,3,No,,
+C1926,2023-02-05,Standard,Monthly,Bengaluru,26-35,UPI,499,34,No,,
+C1927,2024-07-04,Basic,Monthly,Ranchi,36-45,Credit Card,299,1,Yes,2024-08-04,Poor customer service
+C1928,2024-03-12,Standard,Monthly,Bengaluru,26-35,UPI,499,18,Yes,2025-09-12,Poor customer service
+C1929,2023-09-03,Basic,Monthly,Chennai,26-35,Credit Card,299,27,No,,
+C1930,2025-07-09,Basic,Monthly,Bengaluru,26-35,Credit Card,299,5,No,,
+C1931,2023-05-23,Basic,Annual,Kolkata,26-35,Credit Card,299,31,No,,
+C1932,2023-12-24,Standard,Annual,Bengaluru,26-35,UPI,499,24,No,,
+C1933,2024-03-21,Standard,Annual,Mumbai,26-35,Credit Card,499,21,No,,
+C1934,2023-08-30,Basic,Monthly,Bengaluru,18-25,UPI,299,28,No,,
+C1935,2024-12-29,Standard,Monthly,Delhi,26-35,Debit Card,499,4,Yes,2025-04-29,Found better competitor offer
+C1936,2024-11-12,Basic,Monthly,Chennai,26-35,Debit Card,299,13,No,,
+C1937,2023-01-05,Standard,Monthly,Mumbai,36-45,UPI,499,35,No,,
+C1938,2023-06-15,Standard,Monthly,Mumbai,26-35,Credit Card,499,4,Yes,2023-10-15,Poor customer service
+C1939,2024-02-26,Standard,Monthly,Delhi,36-45,UPI,499,1,Yes,2024-03-26,Found better competitor offer
+C1940,2025-07-26,Standard,Monthly,Chennai,36-45,UPI,499,5,No,,
+C1941,2024-03-06,Basic,Monthly,Hyderabad,18-25,UPI,299,3,Yes,2024-06-06,Found better competitor offer
+C1942,2024-03-29,Basic,Annual,Chennai,36-45,UPI,299,21,No,,
+C1943,2024-12-15,Standard,Monthly,Chennai,26-35,UPI,499,5,Yes,2025-05-15,Price too high
+C1944,2025-04-19,Basic,Annual,Pune,36-45,UPI,299,8,No,,
+C1945,2023-07-27,Standard,Annual,Delhi,26-35,UPI,499,29,No,,
+C1946,2024-12-14,Basic,Monthly,Delhi,18-25,UPI,299,1,Yes,2025-01-14,Poor customer service
+C1947,2025-07-22,Basic,Monthly,Hyderabad,26-35,UPI,299,5,No,,
+C1948,2025-08-05,Premium,Monthly,Delhi,26-35,Credit Card,799,4,No,,
+C1949,2023-12-13,Standard,Annual,Mumbai,26-35,Net Banking,499,14,Yes,2025-02-13,Not using the service
+C1950,2025-03-29,Basic,Monthly,Mumbai,18-25,Net Banking,299,1,Yes,2025-04-29,Price too high
+C1951,2025-05-30,Premium,Monthly,Bengaluru,18-25,Net Banking,799,6,Yes,2025-11-30,Technical issues
+C1952,2023-06-12,Premium,Annual,Kolkata,46+,Debit Card,799,30,No,,
+C1953,2025-05-31,Standard,Annual,Delhi,18-25,UPI,499,7,No,,
+C1954,2025-09-13,Basic,Monthly,Bengaluru,26-35,Net Banking,299,1,Yes,2025-10-13,Poor customer service
+C1955,2025-07-31,Basic,Monthly,Kolkata,26-35,UPI,299,5,No,,
+C1956,2025-07-17,Basic,Annual,Hyderabad,26-35,Net Banking,299,5,No,,
+C1957,2023-10-03,Standard,Annual,Ranchi,26-35,Net Banking,499,18,Yes,2025-04-03,Found better competitor offer
+C1958,2024-06-14,Basic,Monthly,Bengaluru,26-35,UPI,299,18,No,,
+C1959,2025-06-13,Standard,Monthly,Mumbai,26-35,Credit Card,499,6,No,,
+C1960,2023-04-05,Premium,Monthly,Mumbai,18-25,Net Banking,799,24,Yes,2025-04-05,Poor customer service
+C1961,2023-09-03,Standard,Annual,Mumbai,36-45,Debit Card,499,18,Yes,2025-03-03,Poor customer service
+C1962,2023-08-10,Basic,Monthly,Bengaluru,26-35,Credit Card,299,28,No,,
+C1963,2024-03-01,Basic,Monthly,Bengaluru,36-45,UPI,299,22,No,,
+C1964,2023-05-03,Basic,Monthly,Hyderabad,18-25,Debit Card,299,3,Yes,2023-08-03,Found better competitor offer
+C1965,2023-07-09,Standard,Annual,Bengaluru,26-35,UPI,499,29,No,,
+C1966,2025-11-15,Basic,Annual,Mumbai,26-35,Net Banking,299,1,No,,
+C1967,2024-05-30,Basic,Monthly,Delhi,46+,UPI,299,19,No,,
+C1968,2025-05-18,Basic,Monthly,Ranchi,36-45,UPI,299,7,No,,
+C1969,2023-03-22,Standard,Annual,Delhi,18-25,Net Banking,499,33,No,,
+C1970,2023-02-23,Standard,Monthly,Mumbai,36-45,Debit Card,499,6,Yes,2023-08-23,Not using the service
+C1971,2025-10-16,Standard,Annual,Mumbai,18-25,UPI,499,2,No,,
+C1972,2025-10-20,Basic,Monthly,Pune,26-35,UPI,299,2,No,,
+C1973,2023-01-14,Standard,Annual,Chennai,18-25,UPI,499,35,No,,
+C1974,2023-09-18,Premium,Annual,Delhi,26-35,UPI,799,27,No,,
+C1975,2024-06-12,Premium,Monthly,Hyderabad,18-25,UPI,799,18,No,,
+C1976,2024-11-14,Premium,Monthly,Delhi,18-25,UPI,799,13,No,,
+C1977,2025-06-11,Premium,Monthly,Ranchi,26-35,Debit Card,799,6,No,,
+C1978,2023-01-11,Standard,Annual,Ranchi,26-35,UPI,499,35,No,,
+C1979,2023-05-22,Basic,Monthly,Pune,26-35,Net Banking,299,15,Yes,2024-08-22,Found better competitor offer
+C1980,2023-01-24,Premium,Annual,Hyderabad,46+,UPI,799,35,No,,
+C1981,2024-09-27,Basic,Monthly,Bengaluru,26-35,UPI,299,15,No,,
+C1982,2024-07-29,Basic,Monthly,Hyderabad,18-25,Net Banking,299,17,No,,
+C1983,2024-07-19,Premium,Annual,Hyderabad,26-35,Debit Card,799,17,No,,
+C1984,2023-08-03,Premium,Annual,Mumbai,26-35,Credit Card,799,28,No,,
+C1985,2025-03-17,Basic,Monthly,Hyderabad,26-35,UPI,299,9,No,,
+C1986,2025-08-31,Premium,Monthly,Bengaluru,18-25,Net Banking,799,2,Yes,2025-10-31,Technical issues
+C1987,2025-01-14,Basic,Annual,Mumbai,36-45,UPI,299,11,No,,
+C1988,2025-11-14,Basic,Monthly,Bengaluru,18-25,Credit Card,299,1,No,,
+C1989,2025-05-28,Basic,Monthly,Delhi,26-35,UPI,299,7,No,,
+C1990,2023-03-31,Standard,Monthly,Bengaluru,18-25,Debit Card,499,33,No,,
+C1991,2025-04-24,Basic,Monthly,Bengaluru,36-45,UPI,299,8,No,,
+C1992,2024-10-20,Standard,Monthly,Chennai,36-45,Debit Card,499,14,No,,
+C1993,2024-09-12,Standard,Annual,Chennai,36-45,UPI,499,15,No,,
+C1994,2023-08-02,Basic,Monthly,Chennai,18-25,UPI,299,6,Yes,2024-02-02,Price too high
+C1995,2024-01-08,Standard,Annual,Hyderabad,18-25,UPI,499,20,Yes,2025-09-08,Poor customer service
+C1996,2024-01-15,Standard,Monthly,Mumbai,18-25,Net Banking,499,23,No,,
+C1997,2023-04-25,Basic,Monthly,Bengaluru,18-25,Credit Card,299,2,Yes,2023-06-25,Found better competitor offer
+C1998,2023-12-22,Basic,Monthly,Mumbai,18-25,Credit Card,299,24,No,,
+C1999,2023-06-24,Premium,Monthly,Kolkata,36-45,UPI,799,13,Yes,2024-07-24,Not using the service
+C2000,2024-04-29,Standard,Annual,Delhi,26-35,Net Banking,499,20,No,,
+C2001,2025-07-16,Premium,Monthly,Hyderabad,18-25,Debit Card,799,3,Yes,2025-10-16,Technical issues
+C2002,2025-03-02,Basic,Annual,Hyderabad,18-25,Credit Card,299,9,No,,
+C2003,2023-10-11,Premium,Monthly,Pune,26-35,Debit Card,799,1,Yes,2023-11-11,Poor customer service
+C2004,2024-09-12,Premium,Annual,Hyderabad,46+,UPI,799,15,No,,
+C2005,2025-08-10,Premium,Annual,Hyderabad,46+,Debit Card,799,4,No,,
+C2006,2025-10-08,Standard,Monthly,Delhi,18-25,Debit Card,499,2,No,,
+C2007,2023-11-22,Standard,Annual,Bengaluru,36-45,UPI,499,25,No,,
+C2008,2023-11-24,Standard,Annual,Hyderabad,36-45,Credit Card,499,25,No,,
+C2009,2023-03-02,Premium,Monthly,Hyderabad,36-45,Net Banking,799,34,No,,
+C2010,2025-03-27,Basic,Monthly,Pune,26-35,UPI,299,9,No,,
+C2011,2023-11-05,Standard,Annual,Hyderabad,46+,Net Banking,499,25,No,,
+C2012,2024-01-15,Basic,Annual,Delhi,26-35,Debit Card,299,23,No,,
+C2013,2024-02-14,Basic,Monthly,Delhi,46+,Debit Card,299,22,No,,
+C2014,2023-04-16,Standard,Monthly,Delhi,26-35,Net Banking,499,32,No,,
+C2015,2023-04-21,Basic,Monthly,Chennai,26-35,Debit Card,299,15,Yes,2024-07-21,Poor customer service
+C2016,2024-09-11,Basic,Monthly,Hyderabad,36-45,Debit Card,299,1,Yes,2024-10-11,Price too high
+C2017,2024-04-02,Standard,Annual,Delhi,36-45,Credit Card,499,20,No,,
+C2018,2023-12-17,Standard,Monthly,Mumbai,46+,Net Banking,499,9,Yes,2024-09-17,Price too high
+C2019,2025-04-29,Premium,Annual,Chennai,46+,UPI,799,8,No,,
+C2020,2023-08-18,Premium,Annual,Delhi,26-35,UPI,799,28,No,,
+C2021,2024-03-16,Basic,Monthly,Mumbai,26-35,UPI,299,21,No,,
+C2022,2023-12-03,Standard,Annual,Mumbai,36-45,Debit Card,499,24,No,,
+C2023,2024-06-09,Basic,Annual,Bengaluru,18-25,UPI,299,18,No,,
+C2024,2023-05-21,Standard,Annual,Bengaluru,26-35,Net Banking,499,31,No,,
+C2025,2025-11-29,Basic,Monthly,Pune,36-45,UPI,299,1,No,,
+C2026,2023-11-09,Basic,Annual,Chennai,46+,Credit Card,299,25,No,,
+C2027,2023-08-18,Premium,Annual,Mumbai,18-25,UPI,799,28,No,,
+C2028,2025-01-14,Standard,Monthly,Bengaluru,36-45,UPI,499,11,No,,
+C2029,2024-08-02,Basic,Monthly,Bengaluru,26-35,UPI,299,2,Yes,2024-10-02,Poor customer service
+C2030,2025-03-04,Standard,Monthly,Bengaluru,36-45,Debit Card,499,2,Yes,2025-05-04,Poor customer service
+C2031,2025-11-17,Basic,Monthly,Pune,18-25,UPI,299,1,No,,
+C2032,2025-01-12,Standard,Annual,Bengaluru,18-25,Debit Card,499,11,No,,
+C2033,2024-06-11,Standard,Monthly,Bengaluru,36-45,UPI,499,3,Yes,2024-09-11,Found better competitor offer
+C2034,2023-12-10,Basic,Monthly,Chennai,26-35,UPI,299,24,No,,
+C2035,2024-09-21,Basic,Monthly,Pune,18-25,UPI,299,3,Yes,2024-12-21,Found better competitor offer
+C2036,2025-08-28,Basic,Monthly,Pune,36-45,UPI,299,4,No,,
+C2037,2024-08-05,Standard,Annual,Ranchi,46+,Credit Card,499,16,No,,
+C2038,2024-08-11,Basic,Monthly,Hyderabad,36-45,Net Banking,299,13,Yes,2025-09-11,Poor customer service
+C2039,2023-05-03,Standard,Monthly,Hyderabad,18-25,Debit Card,499,8,Yes,2024-01-03,Poor customer service
+C2040,2024-04-12,Standard,Monthly,Kolkata,26-35,Credit Card,499,7,Yes,2024-11-12,Found better competitor offer
+C2041,2025-02-01,Basic,Monthly,Kolkata,36-45,Credit Card,299,10,No,,
+C2042,2025-05-24,Basic,Monthly,Bengaluru,18-25,UPI,299,7,No,,
+C2043,2025-08-29,Basic,Monthly,Chennai,46+,UPI,299,4,No,,
+C2044,2024-11-22,Standard,Monthly,Hyderabad,18-25,Debit Card,499,1,Yes,2024-12-22,Poor customer service
+C2045,2025-09-13,Standard,Monthly,Pune,36-45,UPI,499,3,No,,
+C2046,2023-03-08,Standard,Annual,Bengaluru,26-35,Net Banking,499,33,No,,
+C2047,2024-09-16,Standard,Annual,Chennai,46+,Net Banking,499,15,No,,
+C2048,2023-10-02,Premium,Annual,Pune,26-35,UPI,799,26,No,,
+C2049,2024-01-11,Premium,Annual,Bengaluru,36-45,UPI,799,23,No,,
+C2050,2025-10-04,Basic,Monthly,Mumbai,18-25,Debit Card,299,2,No,,
+C2051,2024-12-20,Standard,Monthly,Delhi,26-35,Debit Card,499,12,No,,
+C2052,2024-04-17,Standard,Monthly,Pune,26-35,Net Banking,499,20,No,,
+C2053,2025-10-03,Standard,Annual,Kolkata,36-45,Debit Card,499,2,No,,
+C2054,2024-02-27,Basic,Annual,Mumbai,26-35,Credit Card,299,22,No,,
+C2055,2025-11-07,Basic,Monthly,Kolkata,26-35,UPI,299,1,No,,
+C2056,2023-11-08,Standard,Monthly,Pune,26-35,UPI,499,25,No,,
+C2057,2023-10-29,Basic,Monthly,Mumbai,26-35,UPI,299,26,No,,
+C2058,2024-11-16,Standard,Monthly,Kolkata,36-45,Debit Card,499,13,No,,
+C2059,2025-09-23,Premium,Annual,Bengaluru,36-45,Net Banking,799,3,No,,
+C2060,2023-03-25,Standard,Annual,Mumbai,26-35,Credit Card,499,33,No,,
+C2061,2025-02-16,Basic,Annual,Hyderabad,46+,UPI,299,10,No,,
+C2062,2024-03-16,Premium,Annual,Bengaluru,46+,UPI,799,21,No,,
+C2063,2025-07-17,Standard,Annual,Delhi,36-45,Debit Card,499,5,No,,
+C2064,2025-04-10,Standard,Annual,Chennai,46+,UPI,499,8,No,,
+C2065,2023-06-28,Basic,Annual,Bengaluru,18-25,UPI,299,30,No,,
+C2066,2024-12-15,Premium,Annual,Hyderabad,46+,UPI,799,12,No,,
+C2067,2025-11-05,Standard,Annual,Pune,26-35,Credit Card,499,1,No,,
+C2068,2023-06-07,Basic,Annual,Kolkata,18-25,UPI,299,27,Yes,2025-09-07,Price too high
+C2069,2025-03-13,Basic,Monthly,Chennai,26-35,UPI,299,4,Yes,2025-07-13,Poor customer service
+C2070,2023-04-26,Basic,Annual,Hyderabad,36-45,Net Banking,299,32,No,,
+C2071,2023-06-27,Basic,Monthly,Chennai,26-35,Debit Card,299,1,Yes,2023-07-27,Found better competitor offer
+C2072,2023-10-05,Basic,Monthly,Bengaluru,46+,UPI,299,1,Yes,2023-11-05,Technical issues
+C2073,2024-07-29,Basic,Annual,Delhi,26-35,Net Banking,299,17,No,,
+C2074,2025-04-15,Premium,Monthly,Kolkata,36-45,UPI,799,8,No,,
+C2075,2023-04-29,Standard,Monthly,Kolkata,36-45,Net Banking,499,10,Yes,2024-02-29,Poor customer service
+C2076,2023-02-12,Standard,Monthly,Delhi,36-45,Debit Card,499,34,No,,
+C2077,2025-02-10,Standard,Annual,Hyderabad,26-35,UPI,499,10,No,,
+C2078,2023-12-11,Premium,Monthly,Delhi,26-35,UPI,799,24,No,,
+C2079,2024-09-25,Basic,Monthly,Delhi,46+,UPI,299,6,Yes,2025-03-25,Technical issues
+C2080,2024-03-27,Standard,Monthly,Mumbai,26-35,UPI,499,2,Yes,2024-05-27,Found better competitor offer
+C2081,2024-09-07,Basic,Annual,Mumbai,26-35,Net Banking,299,15,No,,
+C2082,2023-12-19,Basic,Annual,Delhi,18-25,Credit Card,299,24,No,,
+C2083,2025-06-21,Basic,Monthly,Bengaluru,18-25,UPI,299,6,No,,
+C2084,2023-05-04,Standard,Annual,Mumbai,18-25,Debit Card,499,31,No,,
+C2085,2025-03-30,Standard,Annual,Bengaluru,18-25,UPI,499,9,No,,
+C2086,2024-03-31,Standard,Annual,Delhi,26-35,Credit Card,499,21,No,,
+C2087,2023-04-08,Standard,Monthly,Delhi,36-45,Debit Card,499,32,No,,
+C2088,2025-08-17,Basic,Annual,Delhi,26-35,UPI,299,4,No,,
+C2089,2025-03-22,Standard,Monthly,Bengaluru,36-45,UPI,499,9,No,,
+C2090,2023-06-14,Premium,Monthly,Pune,36-45,Debit Card,799,30,No,,
+C2091,2024-07-30,Standard,Annual,Hyderabad,18-25,Credit Card,499,17,No,,
+C2092,2023-06-16,Standard,Monthly,Hyderabad,36-45,UPI,499,10,Yes,2024-04-16,Poor customer service
+C2093,2023-07-21,Standard,Monthly,Bengaluru,18-25,Debit Card,499,4,Yes,2023-11-21,Technical issues
+C2094,2023-11-12,Basic,Monthly,Chennai,26-35,UPI,299,3,Yes,2024-02-12,Poor customer service
+C2095,2024-01-05,Premium,Annual,Hyderabad,36-45,UPI,799,12,Yes,2025-01-05,Price too high
+C2096,2025-11-14,Basic,Annual,Delhi,26-35,UPI,299,1,No,,
+C2097,2024-06-26,Basic,Monthly,Hyderabad,26-35,Debit Card,299,18,No,,
+C2098,2024-03-22,Standard,Annual,Mumbai,26-35,UPI,499,21,No,,
+C2099,2025-07-03,Basic,Annual,Delhi,46+,UPI,299,5,No,,
+C2100,2023-02-10,Basic,Monthly,Mumbai,36-45,Credit Card,299,34,No,,
+C2101,2025-07-28,Standard,Annual,Delhi,36-45,UPI,499,5,No,,
+C2102,2023-02-09,Basic,Annual,Delhi,36-45,Credit Card,299,27,Yes,2025-05-09,Not using the service
+C2103,2023-04-19,Premium,Annual,Mumbai,36-45,UPI,799,12,Yes,2024-04-19,Poor customer service
+C2104,2023-02-05,Basic,Monthly,Mumbai,36-45,Debit Card,299,4,Yes,2023-06-05,Poor customer service
+C2105,2024-04-15,Standard,Monthly,Delhi,36-45,Debit Card,499,13,Yes,2025-05-15,Poor customer service
+C2106,2025-11-08,Standard,Annual,Chennai,26-35,Debit Card,499,1,No,,
+C2107,2025-06-17,Standard,Annual,Hyderabad,36-45,Debit Card,499,6,No,,
+C2108,2023-03-18,Premium,Monthly,Delhi,18-25,UPI,799,3,Yes,2023-06-18,Price too high
+C2109,2024-10-03,Standard,Monthly,Delhi,36-45,UPI,499,14,No,,
+C2110,2025-09-25,Standard,Monthly,Pune,18-25,Net Banking,499,2,Yes,2025-11-25,Price too high
+C2111,2025-06-29,Standard,Annual,Bengaluru,26-35,Credit Card,499,1,Yes,2025-07-29,Found better competitor offer
+C2112,2023-10-27,Standard,Monthly,Chennai,18-25,Debit Card,499,2,Yes,2023-12-27,Poor customer service
+C2113,2024-09-28,Basic,Monthly,Delhi,36-45,Credit Card,299,2,Yes,2024-11-28,Not using the service
+C2114,2024-01-11,Premium,Annual,Bengaluru,36-45,Debit Card,799,23,No,,
+C2115,2023-08-26,Basic,Monthly,Mumbai,46+,Credit Card,299,8,Yes,2024-04-26,Poor customer service
+C2116,2025-07-28,Basic,Monthly,Hyderabad,26-35,UPI,299,5,No,,
+C2117,2024-06-19,Basic,Monthly,Ranchi,26-35,UPI,299,1,Yes,2024-07-19,Price too high
+C2118,2024-05-21,Basic,Annual,Pune,26-35,Debit Card,299,6,Yes,2024-11-21,Price too high
+C2119,2024-07-02,Premium,Monthly,Chennai,26-35,UPI,799,17,No,,
+C2120,2023-08-14,Basic,Annual,Ranchi,26-35,Net Banking,299,28,No,,
+C2121,2025-08-10,Basic,Monthly,Delhi,46+,UPI,299,4,No,,
+C2122,2024-09-28,Premium,Monthly,Bengaluru,18-25,Credit Card,799,15,No,,
+C2123,2024-01-14,Premium,Monthly,Mumbai,26-35,Debit Card,799,23,No,,
+C2124,2024-09-29,Standard,Monthly,Chennai,18-25,UPI,499,15,No,,
+C2125,2023-09-08,Premium,Annual,Mumbai,26-35,UPI,799,27,No,,
+C2126,2024-06-02,Basic,Monthly,Chennai,18-25,Credit Card,299,5,Yes,2024-11-02,Price too high
+C2127,2025-03-08,Standard,Monthly,Mumbai,18-25,UPI,499,9,No,,
+C2128,2025-06-01,Basic,Monthly,Mumbai,46+,Credit Card,299,6,No,,
+C2129,2024-03-22,Basic,Monthly,Mumbai,18-25,UPI,299,21,No,,
+C2130,2025-02-01,Premium,Annual,Bengaluru,18-25,UPI,799,10,No,,
+C2131,2024-05-30,Premium,Monthly,Bengaluru,26-35,UPI,799,19,No,,
+C2132,2023-03-24,Standard,Annual,Delhi,46+,Net Banking,499,33,No,,
+C2133,2025-11-06,Standard,Monthly,Ranchi,26-35,UPI,499,1,No,,
+C2134,2025-07-14,Premium,Monthly,Kolkata,46+,UPI,799,5,No,,
+C2135,2024-12-19,Standard,Monthly,Chennai,26-35,UPI,499,12,No,,
+C2136,2023-02-24,Standard,Annual,Chennai,26-35,UPI,499,13,Yes,2024-03-24,Poor customer service
+C2137,2024-12-16,Basic,Annual,Hyderabad,36-45,Net Banking,299,12,No,,
+C2138,2023-09-11,Standard,Monthly,Chennai,26-35,Debit Card,499,27,No,,
+C2139,2025-09-21,Basic,Monthly,Mumbai,18-25,UPI,299,3,No,,
+C2140,2023-04-06,Basic,Monthly,Pune,26-35,UPI,299,11,Yes,2024-03-06,Technical issues
+C2141,2025-02-01,Basic,Monthly,Chennai,26-35,UPI,299,10,No,,
+C2142,2024-02-21,Standard,Annual,Chennai,18-25,UPI,499,22,No,,
+C2143,2025-10-13,Standard,Monthly,Delhi,18-25,Net Banking,499,2,No,,
+C2144,2025-04-13,Premium,Monthly,Mumbai,18-25,UPI,799,3,Yes,2025-07-13,Poor customer service
+C2145,2024-11-05,Premium,Monthly,Pune,26-35,UPI,799,9,Yes,2025-08-05,Found better competitor offer
+C2146,2024-07-08,Basic,Monthly,Kolkata,26-35,UPI,299,7,Yes,2025-02-08,Found better competitor offer
+C2147,2024-09-17,Premium,Monthly,Pune,36-45,UPI,799,1,Yes,2024-10-17,Technical issues
+C2148,2024-10-13,Premium,Annual,Delhi,46+,Debit Card,799,14,No,,
+C2149,2023-10-30,Basic,Monthly,Bengaluru,18-25,UPI,299,7,Yes,2024-05-30,Price too high
+C2150,2024-07-24,Standard,Monthly,Delhi,26-35,UPI,499,17,No,,
+C2151,2023-09-03,Basic,Monthly,Mumbai,26-35,Credit Card,299,27,No,,
+C2152,2023-10-20,Basic,Monthly,Pune,46+,Debit Card,299,26,No,,
+C2153,2024-07-20,Basic,Monthly,Kolkata,26-35,UPI,299,17,No,,
+C2154,2024-11-06,Standard,Monthly,Delhi,26-35,UPI,499,13,No,,
+C2155,2023-03-04,Basic,Monthly,Hyderabad,18-25,Credit Card,299,7,Yes,2023-10-04,Poor customer service
+C2156,2025-11-11,Premium,Annual,Bengaluru,46+,Credit Card,799,1,No,,
+C2157,2023-06-29,Premium,Annual,Mumbai,36-45,UPI,799,30,No,,
+C2158,2024-08-10,Basic,Monthly,Pune,26-35,Debit Card,299,16,No,,
+C2159,2025-01-24,Premium,Annual,Chennai,26-35,UPI,799,11,No,,
+C2160,2023-10-14,Standard,Monthly,Chennai,46+,UPI,499,26,No,,
+C2161,2024-12-24,Basic,Annual,Bengaluru,46+,Debit Card,299,12,No,,
+C2162,2024-06-24,Standard,Monthly,Bengaluru,36-45,Credit Card,499,2,Yes,2024-08-24,Poor customer service
+C2163,2023-01-31,Basic,Monthly,Hyderabad,26-35,UPI,299,20,Yes,2024-09-30,Poor customer service
+C2164,2025-07-14,Standard,Annual,Hyderabad,46+,UPI,499,5,No,,
+C2165,2023-06-23,Premium,Annual,Mumbai,46+,UPI,799,30,No,,
+C2166,2023-05-09,Basic,Annual,Mumbai,18-25,Debit Card,299,31,No,,
+C2167,2024-10-19,Basic,Monthly,Delhi,46+,UPI,299,14,No,,
+C2168,2023-07-22,Basic,Annual,Bengaluru,36-45,Net Banking,299,29,No,,
+C2169,2024-03-10,Basic,Monthly,Mumbai,36-45,Credit Card,299,7,Yes,2024-10-10,Not using the service
+C2170,2023-02-07,Basic,Monthly,Delhi,26-35,Debit Card,299,34,No,,
+C2171,2024-09-19,Standard,Monthly,Mumbai,46+,UPI,499,15,No,,
+C2172,2025-07-21,Basic,Annual,Bengaluru,36-45,UPI,299,5,No,,
+C2173,2023-05-18,Standard,Annual,Delhi,26-35,UPI,499,31,No,,
+C2174,2024-09-02,Basic,Monthly,Mumbai,36-45,Credit Card,299,12,Yes,2025-09-02,Technical issues
+C2175,2025-07-07,Standard,Monthly,Delhi,18-25,Net Banking,499,5,No,,
+C2176,2023-08-16,Standard,Monthly,Bengaluru,26-35,UPI,499,28,No,,
+C2177,2023-10-03,Premium,Monthly,Hyderabad,36-45,UPI,799,2,Yes,2023-12-03,Price too high
+C2178,2024-05-04,Standard,Monthly,Mumbai,18-25,UPI,499,3,Yes,2024-08-04,Poor customer service
+C2179,2024-02-03,Basic,Monthly,Bengaluru,26-35,Credit Card,299,22,No,,
+C2180,2023-03-31,Standard,Monthly,Ranchi,26-35,UPI,499,1,Yes,2023-04-30,Poor customer service
+C2181,2024-04-23,Basic,Monthly,Bengaluru,36-45,UPI,299,20,No,,
+C2182,2025-09-02,Basic,Monthly,Kolkata,36-45,UPI,299,3,No,,
+C2183,2024-09-23,Basic,Monthly,Delhi,36-45,UPI,299,15,No,,
+C2184,2023-12-05,Basic,Annual,Hyderabad,46+,UPI,299,24,No,,
+C2185,2025-11-10,Standard,Monthly,Pune,36-45,UPI,499,1,No,,
+C2186,2023-04-04,Standard,Monthly,Delhi,36-45,Credit Card,499,6,Yes,2023-10-04,Poor customer service
+C2187,2023-08-12,Premium,Annual,Delhi,26-35,Net Banking,799,28,No,,
+C2188,2025-11-17,Basic,Monthly,Bengaluru,46+,Debit Card,299,1,No,,
+C2189,2023-06-22,Standard,Annual,Ranchi,18-25,Credit Card,499,30,No,,
+C2190,2025-05-16,Standard,Annual,Bengaluru,36-45,UPI,499,7,No,,
+C2191,2023-06-04,Premium,Monthly,Kolkata,18-25,Debit Card,799,6,Yes,2023-12-04,Technical issues
+C2192,2023-08-27,Premium,Annual,Delhi,26-35,Credit Card,799,28,No,,
+C2193,2025-04-05,Standard,Annual,Chennai,36-45,UPI,499,8,No,,
+C2194,2024-11-26,Standard,Monthly,Hyderabad,46+,Debit Card,499,13,No,,
+C2195,2024-02-12,Premium,Annual,Hyderabad,26-35,Credit Card,799,14,Yes,2025-04-12,Poor customer service
+C2196,2023-10-13,Basic,Monthly,Chennai,36-45,Credit Card,299,26,No,,
+C2197,2025-09-14,Standard,Annual,Mumbai,18-25,UPI,499,3,No,,
+C2198,2024-05-08,Premium,Annual,Delhi,36-45,UPI,799,9,Yes,2025-02-08,Price too high
+C2199,2023-03-12,Premium,Monthly,Mumbai,46+,Net Banking,799,2,Yes,2023-05-12,Found better competitor offer
+C2200,2025-04-20,Basic,Annual,Bengaluru,46+,UPI,299,8,No,,
+C2201,2024-07-20,Standard,Annual,Mumbai,36-45,UPI,499,17,No,,
+C2202,2023-06-29,Standard,Monthly,Mumbai,26-35,Credit Card,499,11,Yes,2024-05-29,Found better competitor offer
+C2203,2025-03-17,Basic,Annual,Ranchi,26-35,Debit Card,299,9,No,,
+C2204,2024-07-02,Standard,Annual,Bengaluru,26-35,UPI,499,17,No,,
+C2205,2024-06-24,Standard,Monthly,Bengaluru,26-35,UPI,499,18,No,,
+C2206,2025-06-22,Standard,Annual,Pune,26-35,Net Banking,499,6,No,,
+C2207,2024-03-09,Basic,Monthly,Delhi,26-35,Credit Card,299,14,Yes,2025-05-09,Poor customer service
+C2208,2023-02-15,Basic,Monthly,Bengaluru,36-45,UPI,299,8,Yes,2023-10-15,Found better competitor offer
+C2209,2025-05-14,Premium,Annual,Mumbai,36-45,UPI,799,7,No,,
+C2210,2023-08-08,Premium,Annual,Ranchi,36-45,Debit Card,799,28,No,,
+C2211,2024-06-26,Basic,Monthly,Bengaluru,36-45,UPI,299,18,No,,
+C2212,2024-04-03,Standard,Annual,Mumbai,36-45,UPI,499,20,No,,
+C2213,2025-08-23,Basic,Monthly,Pune,26-35,UPI,299,4,No,,
+C2214,2023-01-23,Basic,Monthly,Ranchi,26-35,UPI,299,15,Yes,2024-04-23,Technical issues
+C2215,2023-09-12,Basic,Monthly,Ranchi,36-45,UPI,299,1,Yes,2023-10-12,Price too high
+C2216,2024-02-08,Standard,Monthly,Bengaluru,46+,UPI,499,22,No,,
+C2217,2024-09-29,Standard,Annual,Bengaluru,46+,Debit Card,499,15,No,,
+C2218,2023-08-20,Standard,Annual,Pune,26-35,UPI,499,28,No,,
+C2219,2024-11-06,Basic,Monthly,Chennai,36-45,UPI,299,13,No,,
+C2220,2023-07-08,Basic,Monthly,Mumbai,26-35,UPI,299,29,No,,
+C2221,2025-08-24,Basic,Monthly,Mumbai,26-35,Debit Card,299,4,No,,
+C2222,2025-09-23,Premium,Annual,Bengaluru,26-35,UPI,799,3,No,,
+C2223,2023-04-10,Basic,Monthly,Hyderabad,46+,Debit Card,299,32,No,,
+C2224,2024-10-11,Basic,Monthly,Delhi,46+,UPI,299,6,Yes,2025-04-11,Poor customer service
+C2225,2025-05-08,Premium,Monthly,Pune,18-25,Credit Card,799,7,No,,
+C2226,2024-01-11,Premium,Monthly,Mumbai,46+,Credit Card,799,23,No,,
+C2227,2024-12-28,Standard,Monthly,Delhi,46+,UPI,499,12,No,,
+C2228,2025-05-02,Basic,Monthly,Delhi,36-45,Debit Card,299,7,No,,
+C2229,2025-07-05,Basic,Monthly,Mumbai,26-35,Credit Card,299,4,Yes,2025-11-05,Not using the service
+C2230,2024-09-12,Standard,Monthly,Mumbai,36-45,Debit Card,499,2,Yes,2024-11-12,Not using the service
+C2231,2024-10-10,Basic,Monthly,Delhi,36-45,Credit Card,299,4,Yes,2025-02-10,Poor customer service
+C2232,2023-06-01,Basic,Monthly,Kolkata,26-35,Credit Card,299,2,Yes,2023-08-01,Price too high
+C2233,2024-04-28,Premium,Annual,Ranchi,18-25,Net Banking,799,20,No,,
+C2234,2025-02-10,Basic,Monthly,Mumbai,26-35,Net Banking,299,10,No,,
+C2235,2025-04-28,Basic,Monthly,Hyderabad,36-45,Net Banking,299,8,No,,
+C2236,2024-01-05,Basic,Monthly,Pune,26-35,UPI,299,4,Yes,2024-05-05,Not using the service
+C2237,2023-10-30,Basic,Annual,Bengaluru,18-25,Debit Card,299,26,No,,
+C2238,2025-01-29,Basic,Monthly,Delhi,18-25,Credit Card,299,11,No,,
+C2239,2023-03-01,Premium,Annual,Pune,36-45,UPI,799,34,No,,
+C2240,2023-08-16,Premium,Annual,Hyderabad,46+,UPI,799,28,No,,
+C2241,2025-03-09,Premium,Annual,Hyderabad,18-25,Credit Card,799,9,No,,
+C2242,2024-12-19,Basic,Annual,Delhi,26-35,UPI,299,12,No,,
+C2243,2025-05-15,Premium,Annual,Mumbai,26-35,UPI,799,7,No,,
+C2244,2025-04-05,Premium,Annual,Mumbai,26-35,UPI,799,8,No,,
+C2245,2025-06-01,Basic,Annual,Hyderabad,18-25,UPI,299,6,No,,
+C2246,2023-12-10,Standard,Monthly,Delhi,46+,Debit Card,499,24,No,,
+C2247,2024-04-21,Standard,Annual,Chennai,26-35,Credit Card,499,20,No,,
+C2248,2024-10-08,Basic,Monthly,Bengaluru,36-45,UPI,299,14,No,,
+C2249,2025-02-19,Standard,Monthly,Pune,46+,UPI,499,10,No,,
+C2250,2024-02-06,Standard,Monthly,Bengaluru,26-35,Net Banking,499,22,No,,
+C2251,2025-01-30,Basic,Annual,Bengaluru,18-25,UPI,299,11,No,,
+C2252,2023-07-11,Standard,Monthly,Delhi,46+,Net Banking,499,29,No,,
+C2253,2023-11-04,Standard,Monthly,Hyderabad,46+,Credit Card,499,25,No,,
+C2254,2024-12-14,Basic,Annual,Delhi,18-25,Credit Card,299,12,No,,
+C2255,2025-03-26,Standard,Annual,Bengaluru,26-35,Credit Card,499,9,No,,
+C2256,2023-03-22,Basic,Monthly,Delhi,36-45,Credit Card,299,33,No,,
+C2257,2025-10-23,Standard,Annual,Pune,18-25,Credit Card,499,2,No,,
+C2258,2025-04-21,Basic,Annual,Bengaluru,26-35,Net Banking,299,8,No,,
+C2259,2024-01-10,Basic,Annual,Mumbai,26-35,Credit Card,299,23,No,,
+C2260,2024-11-25,Basic,Monthly,Mumbai,26-35,Credit Card,299,2,Yes,2025-01-25,Poor customer service
+C2261,2023-10-19,Basic,Monthly,Bengaluru,36-45,UPI,299,26,No,,
+C2262,2023-05-01,Standard,Monthly,Hyderabad,26-35,UPI,499,1,Yes,2023-06-01,Price too high
+C2263,2024-09-13,Premium,Annual,Delhi,46+,UPI,799,10,Yes,2025-07-13,Poor customer service
+C2264,2025-08-11,Basic,Monthly,Delhi,36-45,UPI,299,4,No,,
+C2265,2025-07-23,Standard,Monthly,Delhi,26-35,Debit Card,499,5,No,,
+C2266,2023-03-26,Premium,Annual,Delhi,18-25,UPI,799,16,Yes,2024-07-26,Technical issues
+C2267,2024-10-09,Basic,Annual,Hyderabad,36-45,Debit Card,299,14,No,,
+C2268,2023-03-20,Standard,Monthly,Bengaluru,26-35,UPI,499,33,No,,
+C2269,2025-10-30,Standard,Monthly,Hyderabad,26-35,UPI,499,2,No,,
+C2270,2024-03-14,Standard,Monthly,Pune,18-25,UPI,499,2,Yes,2024-05-14,Poor customer service
+C2271,2025-09-09,Premium,Annual,Bengaluru,36-45,Debit Card,799,3,No,,
+C2272,2024-06-27,Basic,Monthly,Bengaluru,36-45,Debit Card,299,3,Yes,2024-09-27,Found better competitor offer
+C2273,2025-01-26,Basic,Annual,Bengaluru,46+,Credit Card,299,11,No,,
+C2274,2023-01-18,Premium,Monthly,Bengaluru,36-45,Net Banking,799,3,Yes,2023-04-18,Price too high
+C2275,2025-01-22,Standard,Annual,Mumbai,26-35,Debit Card,499,11,No,,
+C2276,2024-09-28,Basic,Monthly,Mumbai,46+,Net Banking,299,15,No,,
+C2277,2023-07-09,Premium,Annual,Mumbai,18-25,Net Banking,799,6,Yes,2024-01-09,Found better competitor offer
+C2278,2024-04-22,Premium,Annual,Bengaluru,26-35,Net Banking,799,20,No,,
+C2279,2023-12-30,Premium,Annual,Chennai,26-35,Credit Card,799,24,No,,
+C2280,2023-02-02,Basic,Monthly,Mumbai,26-35,UPI,299,34,No,,
+C2281,2025-05-12,Standard,Monthly,Hyderabad,26-35,Credit Card,499,4,Yes,2025-09-12,Poor customer service
+C2282,2024-12-20,Premium,Annual,Mumbai,26-35,Net Banking,799,12,No,,
+C2283,2024-03-02,Standard,Monthly,Mumbai,36-45,UPI,499,21,No,,
+C2284,2023-11-22,Standard,Monthly,Bengaluru,26-35,Credit Card,499,25,No,,
+C2285,2023-08-31,Premium,Monthly,Delhi,18-25,UPI,799,10,Yes,2024-06-30,Found better competitor offer
+C2286,2025-03-21,Standard,Annual,Delhi,18-25,UPI,499,9,No,,
+C2287,2023-03-09,Basic,Monthly,Mumbai,18-25,UPI,299,19,Yes,2024-10-09,Found better competitor offer
+C2288,2024-07-01,Standard,Monthly,Delhi,46+,Debit Card,499,12,Yes,2025-07-01,Price too high
+C2289,2023-08-26,Premium,Monthly,Bengaluru,26-35,Debit Card,799,28,No,,
+C2290,2023-03-24,Standard,Monthly,Hyderabad,46+,UPI,499,9,Yes,2023-12-24,Found better competitor offer
+C2291,2024-09-06,Basic,Annual,Bengaluru,26-35,Debit Card,299,15,No,,
+C2292,2023-10-25,Standard,Annual,Delhi,26-35,Net Banking,499,26,No,,
+C2293,2025-09-11,Basic,Annual,Mumbai,18-25,UPI,299,3,No,,
+C2294,2025-01-26,Basic,Monthly,Delhi,18-25,Debit Card,299,2,Yes,2025-03-26,Poor customer service
+C2295,2024-02-21,Basic,Annual,Bengaluru,26-35,Net Banking,299,22,No,,
+C2296,2025-11-15,Premium,Annual,Chennai,26-35,UPI,799,1,No,,
+C2297,2025-04-20,Standard,Monthly,Bengaluru,46+,UPI,499,8,No,,
+C2298,2024-06-14,Premium,Annual,Hyderabad,36-45,Credit Card,799,15,Yes,2025-09-14,Poor customer service
+C2299,2023-05-18,Basic,Annual,Mumbai,18-25,UPI,299,31,No,,
+C2300,2023-03-24,Basic,Monthly,Bengaluru,26-35,Net Banking,299,33,No,,
+C2301,2025-05-26,Premium,Monthly,Bengaluru,36-45,UPI,799,3,Yes,2025-08-26,Price too high
+C2302,2024-05-15,Standard,Annual,Mumbai,36-45,UPI,499,19,No,,
+C2303,2025-09-14,Premium,Annual,Hyderabad,36-45,UPI,799,3,No,,
+C2304,2024-05-28,Basic,Monthly,Delhi,46+,UPI,299,7,Yes,2024-12-28,Price too high
+C2305,2024-06-19,Basic,Monthly,Mumbai,18-25,Net Banking,299,18,No,,
+C2306,2025-05-29,Standard,Monthly,Chennai,46+,Debit Card,499,4,Yes,2025-09-29,Not using the service
+C2307,2024-04-29,Basic,Monthly,Bengaluru,26-35,Debit Card,299,1,Yes,2024-05-29,Poor customer service
+C2308,2024-07-07,Basic,Annual,Kolkata,36-45,Credit Card,299,5,Yes,2024-12-07,Poor customer service
+C2309,2025-08-25,Standard,Monthly,Bengaluru,18-25,Debit Card,499,4,No,,
+C2310,2023-09-12,Standard,Monthly,Hyderabad,18-25,Credit Card,499,1,Yes,2023-10-12,Poor customer service
+C2311,2023-08-31,Standard,Monthly,Hyderabad,36-45,UPI,499,3,Yes,2023-11-30,Found better competitor offer
+C2312,2025-09-17,Standard,Annual,Mumbai,36-45,Net Banking,499,3,No,,
+C2313,2025-09-07,Standard,Monthly,Chennai,26-35,UPI,499,3,No,,
+C2314,2025-11-12,Premium,Annual,Delhi,26-35,Debit Card,799,1,No,,
+C2315,2025-09-04,Premium,Monthly,Chennai,36-45,Credit Card,799,3,No,,
+C2316,2023-01-21,Standard,Monthly,Delhi,36-45,UPI,499,35,No,,
+C2317,2025-10-16,Standard,Monthly,Delhi,36-45,UPI,499,2,No,,
+C2318,2023-06-16,Basic,Annual,Hyderabad,46+,UPI,299,30,No,,
+C2319,2025-08-07,Standard,Monthly,Bengaluru,46+,UPI,499,4,No,,
+C2320,2025-01-04,Standard,Monthly,Bengaluru,26-35,Credit Card,499,11,No,,
+C2321,2024-07-13,Basic,Monthly,Bengaluru,36-45,UPI,299,17,No,,
+C2322,2024-04-28,Basic,Annual,Hyderabad,36-45,UPI,299,20,No,,
+C2323,2024-12-27,Basic,Monthly,Pune,26-35,UPI,299,4,Yes,2025-04-27,Price too high
+C2324,2024-11-25,Standard,Annual,Mumbai,18-25,Debit Card,499,13,No,,
+C2325,2024-07-21,Standard,Monthly,Hyderabad,36-45,Credit Card,499,6,Yes,2025-01-21,Technical issues
+C2326,2023-03-28,Basic,Annual,Mumbai,36-45,UPI,299,33,No,,
+C2327,2023-11-18,Premium,Monthly,Delhi,18-25,Debit Card,799,1,Yes,2023-12-18,Price too high
+C2328,2023-07-09,Basic,Monthly,Chennai,36-45,UPI,299,3,Yes,2023-10-09,Poor customer service
+C2329,2025-11-21,Basic,Monthly,Hyderabad,36-45,Net Banking,299,1,No,,
+C2330,2025-06-15,Standard,Annual,Pune,36-45,Net Banking,499,6,No,,
+C2331,2023-01-27,Standard,Monthly,Bengaluru,26-35,Debit Card,499,35,No,,
+C2332,2024-10-26,Premium,Annual,Delhi,46+,UPI,799,14,No,,
+C2333,2023-09-25,Premium,Monthly,Pune,18-25,Debit Card,799,4,Yes,2024-01-25,Not using the service
+C2334,2024-06-23,Premium,Annual,Mumbai,46+,Credit Card,799,18,No,,
+C2335,2025-09-16,Standard,Monthly,Pune,18-25,Net Banking,499,3,No,,
+C2336,2024-09-19,Standard,Monthly,Mumbai,26-35,Debit Card,499,1,Yes,2024-10-19,Price too high
+C2337,2025-10-11,Basic,Monthly,Delhi,18-25,Debit Card,299,2,No,,
+C2338,2023-12-12,Standard,Annual,Delhi,26-35,Credit Card,499,24,No,,
+C2339,2023-10-24,Basic,Monthly,Delhi,18-25,UPI,299,26,No,,
+C2340,2025-06-14,Basic,Monthly,Hyderabad,26-35,UPI,299,5,Yes,2025-11-14,Price too high
+C2341,2025-11-30,Standard,Annual,Bengaluru,26-35,Net Banking,499,1,No,,
+C2342,2024-11-28,Basic,Monthly,Bengaluru,26-35,Net Banking,299,2,Yes,2025-01-28,Found better competitor offer
+C2343,2025-05-15,Standard,Monthly,Chennai,36-45,UPI,499,5,Yes,2025-10-15,Found better competitor offer
+C2344,2024-03-02,Premium,Monthly,Bengaluru,18-25,Debit Card,799,21,No,,
+C2345,2025-04-07,Standard,Monthly,Delhi,46+,Credit Card,499,8,No,,
+C2346,2023-07-08,Standard,Annual,Hyderabad,26-35,Credit Card,499,29,No,,
+C2347,2024-09-01,Basic,Monthly,Pune,26-35,UPI,299,15,No,,
+C2348,2025-03-03,Basic,Monthly,Hyderabad,46+,UPI,299,9,No,,
+C2349,2024-02-24,Basic,Monthly,Delhi,26-35,Net Banking,299,8,Yes,2024-10-24,Price too high
+C2350,2023-10-21,Basic,Monthly,Kolkata,46+,Debit Card,299,1,Yes,2023-11-21,Price too high
+C2351,2023-01-10,Basic,Monthly,Mumbai,46+,UPI,299,35,No,,
+C2352,2024-05-05,Standard,Annual,Kolkata,36-45,UPI,499,19,No,,
+C2353,2024-01-25,Standard,Monthly,Mumbai,46+,UPI,499,1,Yes,2024-02-25,Poor customer service
+C2354,2024-12-03,Standard,Annual,Delhi,46+,Debit Card,499,12,No,,
+C2355,2024-02-04,Premium,Annual,Delhi,18-25,Credit Card,799,15,Yes,2025-05-04,Poor customer service
+C2356,2025-01-29,Premium,Monthly,Chennai,36-45,Debit Card,799,2,Yes,2025-03-29,Technical issues
+C2357,2023-03-28,Standard,Annual,Hyderabad,18-25,Debit Card,499,33,No,,
+C2358,2025-11-20,Standard,Monthly,Bengaluru,26-35,Net Banking,499,1,No,,
+C2359,2023-03-31,Standard,Monthly,Bengaluru,18-25,UPI,499,33,No,,
+C2360,2024-01-14,Basic,Monthly,Hyderabad,36-45,Net Banking,299,3,Yes,2024-04-14,Poor customer service
+C2361,2023-10-08,Standard,Monthly,Bengaluru,26-35,Net Banking,499,9,Yes,2024-07-08,Price too high
+C2362,2025-04-29,Standard,Annual,Bengaluru,26-35,UPI,499,8,No,,
+C2363,2024-06-10,Premium,Annual,Mumbai,18-25,Credit Card,799,18,No,,
+C2364,2025-03-09,Basic,Annual,Chennai,36-45,UPI,299,9,No,,
+C2365,2025-04-04,Premium,Monthly,Mumbai,26-35,Credit Card,799,8,No,,
+C2366,2024-11-20,Basic,Annual,Mumbai,36-45,UPI,299,13,No,,
+C2367,2024-09-19,Basic,Annual,Hyderabad,36-45,Debit Card,299,15,No,,
+C2368,2024-06-27,Standard,Annual,Pune,18-25,UPI,499,18,No,,
+C2369,2024-07-30,Basic,Annual,Pune,26-35,UPI,299,17,No,,
+C2370,2025-04-06,Standard,Annual,Hyderabad,36-45,Credit Card,499,8,No,,
+C2371,2025-04-28,Basic,Monthly,Pune,36-45,Credit Card,299,8,No,,
+C2372,2024-04-30,Basic,Monthly,Bengaluru,36-45,UPI,299,11,Yes,2025-03-30,Poor customer service
+C2373,2025-06-22,Premium,Annual,Mumbai,46+,Net Banking,799,6,No,,
+C2374,2023-01-22,Premium,Monthly,Delhi,36-45,UPI,799,4,Yes,2023-05-22,Poor customer service
+C2375,2024-04-13,Basic,Monthly,Bengaluru,36-45,Net Banking,299,20,No,,
+C2376,2025-01-01,Basic,Monthly,Delhi,26-35,UPI,299,11,No,,
+C2377,2024-10-08,Standard,Monthly,Ranchi,26-35,Net Banking,499,5,Yes,2025-03-08,Price too high
+C2378,2024-03-09,Standard,Monthly,Delhi,18-25,Net Banking,499,10,Yes,2025-01-09,Found better competitor offer
+C2379,2025-09-08,Standard,Annual,Bengaluru,26-35,Credit Card,499,3,No,,
+C2380,2023-03-12,Premium,Monthly,Chennai,18-25,Net Banking,799,2,Yes,2023-05-12,Poor customer service
+C2381,2023-03-26,Premium,Monthly,Delhi,26-35,UPI,799,33,No,,
+C2382,2024-05-12,Standard,Monthly,Delhi,18-25,Debit Card,499,1,Yes,2024-06-12,Poor customer service
+C2383,2024-10-10,Standard,Annual,Chennai,18-25,Credit Card,499,14,No,,
+C2384,2024-03-12,Basic,Monthly,Bengaluru,26-35,UPI,299,1,Yes,2024-04-12,Not using the service
+C2385,2025-04-06,Premium,Annual,Bengaluru,26-35,Credit Card,799,8,No,,
+C2386,2024-11-17,Basic,Monthly,Hyderabad,46+,UPI,299,13,No,,
+C2387,2024-03-31,Standard,Monthly,Mumbai,46+,Debit Card,499,7,Yes,2024-10-31,Price too high
+C2388,2023-11-03,Standard,Annual,Delhi,26-35,Debit Card,499,25,No,,
+C2389,2025-03-09,Basic,Monthly,Kolkata,36-45,UPI,299,9,No,,
+C2390,2024-06-06,Premium,Monthly,Bengaluru,36-45,Credit Card,799,9,Yes,2025-03-06,Price too high
+C2391,2025-06-13,Standard,Monthly,Chennai,36-45,Debit Card,499,6,No,,
+C2392,2023-08-06,Premium,Annual,Hyderabad,18-25,Credit Card,799,28,No,,
+C2393,2025-03-25,Basic,Monthly,Chennai,26-35,UPI,299,9,No,,
+C2394,2025-01-20,Standard,Annual,Bengaluru,36-45,Credit Card,499,11,No,,
+C2395,2024-07-25,Basic,Monthly,Bengaluru,26-35,Debit Card,299,6,Yes,2025-01-25,Poor customer service
+C2396,2025-10-10,Basic,Annual,Mumbai,26-35,UPI,299,2,No,,
+C2397,2025-02-10,Standard,Annual,Kolkata,46+,Credit Card,499,9,Yes,2025-11-10,Price too high
+C2398,2025-09-14,Premium,Monthly,Bengaluru,26-35,Net Banking,799,2,Yes,2025-11-14,Price too high
+C2399,2025-01-25,Standard,Annual,Bengaluru,18-25,UPI,499,11,No,,
+C2400,2023-11-06,Standard,Annual,Bengaluru,26-35,Debit Card,499,25,No,,
+C2401,2024-02-13,Premium,Annual,Mumbai,18-25,Debit Card,799,22,No,,
+C2402,2025-07-31,Basic,Monthly,Mumbai,18-25,UPI,299,5,No,,
+C2403,2023-01-23,Premium,Monthly,Hyderabad,36-45,Debit Card,799,35,No,,
+C2404,2025-08-31,Standard,Annual,Delhi,36-45,UPI,499,4,No,,
+C2405,2025-10-08,Standard,Monthly,Mumbai,26-35,UPI,499,2,No,,
+C2406,2025-06-13,Basic,Monthly,Bengaluru,36-45,Credit Card,299,6,No,,
+C2407,2024-05-13,Premium,Monthly,Bengaluru,46+,UPI,799,19,No,,
+C2408,2025-01-01,Premium,Monthly,Delhi,46+,Net Banking,799,11,No,,
+C2409,2023-11-14,Basic,Monthly,Bengaluru,26-35,Net Banking,299,9,Yes,2024-08-14,Found better competitor offer
+C2410,2023-07-12,Standard,Annual,Mumbai,26-35,UPI,499,29,No,,
+C2411,2023-09-24,Standard,Annual,Delhi,26-35,Credit Card,499,27,No,,
+C2412,2025-08-10,Standard,Annual,Delhi,26-35,Credit Card,499,4,No,,
+C2413,2024-03-01,Basic,Annual,Chennai,26-35,Debit Card,299,16,Yes,2025-07-01,Not using the service
+C2414,2025-02-01,Premium,Annual,Delhi,36-45,UPI,799,10,No,,
+C2415,2024-09-07,Standard,Annual,Hyderabad,36-45,Net Banking,499,15,No,,
+C2416,2025-11-18,Standard,Annual,Chennai,26-35,UPI,499,1,No,,
+C2417,2024-07-05,Standard,Monthly,Bengaluru,26-35,Debit Card,499,15,Yes,2025-10-05,Price too high
+C2418,2024-04-16,Standard,Monthly,Bengaluru,46+,UPI,499,20,No,,
+C2419,2024-02-12,Basic,Monthly,Delhi,18-25,Net Banking,299,2,Yes,2024-04-12,Poor customer service
+C2420,2024-12-18,Standard,Annual,Bengaluru,18-25,UPI,499,12,No,,
+C2421,2023-03-24,Basic,Annual,Bengaluru,26-35,Credit Card,299,33,No,,
+C2422,2025-10-24,Basic,Monthly,Bengaluru,36-45,UPI,299,2,No,,
+C2423,2025-11-10,Premium,Annual,Chennai,46+,Debit Card,799,1,No,,
+C2424,2023-04-18,Basic,Annual,Mumbai,36-45,UPI,299,32,No,,
+C2425,2023-01-17,Standard,Annual,Bengaluru,26-35,Net Banking,499,35,No,,
+C2426,2025-07-25,Standard,Monthly,Delhi,18-25,Net Banking,499,5,No,,
+C2427,2025-09-06,Standard,Annual,Mumbai,26-35,Net Banking,499,3,No,,
+C2428,2024-05-05,Basic,Annual,Mumbai,26-35,UPI,299,19,No,,
+C2429,2023-02-03,Premium,Annual,Hyderabad,46+,Debit Card,799,34,No,,
+C2430,2023-04-20,Basic,Annual,Delhi,46+,Credit Card,299,32,No,,
+C2431,2024-06-22,Basic,Monthly,Bengaluru,36-45,UPI,299,4,Yes,2024-10-22,Found better competitor offer
+C2432,2025-10-04,Basic,Annual,Mumbai,46+,UPI,299,2,No,,
+C2433,2025-04-16,Standard,Monthly,Mumbai,46+,UPI,499,7,Yes,2025-11-16,Poor customer service
+C2434,2023-02-01,Standard,Monthly,Chennai,36-45,UPI,499,6,Yes,2023-08-01,Technical issues
+C2435,2024-12-07,Standard,Annual,Bengaluru,26-35,UPI,499,12,No,,
+C2436,2025-05-12,Premium,Annual,Delhi,46+,Debit Card,799,7,No,,
+C2437,2025-01-21,Basic,Monthly,Bengaluru,26-35,UPI,299,9,Yes,2025-10-21,Price too high
+C2438,2024-04-09,Basic,Annual,Pune,18-25,Net Banking,299,13,Yes,2025-05-09,Price too high
+C2439,2023-04-14,Basic,Monthly,Bengaluru,26-35,Net Banking,299,32,No,,
+C2440,2025-02-19,Basic,Monthly,Chennai,36-45,Net Banking,299,10,No,,
+C2441,2025-07-09,Standard,Monthly,Hyderabad,26-35,UPI,499,5,No,,
+C2442,2024-08-05,Standard,Annual,Pune,36-45,Net Banking,499,16,No,,
+C2443,2024-11-23,Standard,Annual,Mumbai,46+,Credit Card,499,13,No,,
+C2444,2023-04-18,Basic,Monthly,Delhi,18-25,Net Banking,299,32,No,,
+C2445,2025-09-29,Standard,Monthly,Pune,18-25,Debit Card,499,3,No,,
+C2446,2024-01-16,Standard,Annual,Mumbai,26-35,UPI,499,23,No,,
+C2447,2025-11-25,Basic,Annual,Bengaluru,26-35,UPI,299,1,No,,
+C2448,2023-06-14,Standard,Annual,Hyderabad,26-35,Credit Card,499,30,No,,
+C2449,2025-03-14,Basic,Annual,Mumbai,26-35,UPI,299,9,No,,
+C2450,2025-03-11,Standard,Monthly,Mumbai,46+,Net Banking,499,8,Yes,2025-11-11,Poor customer service
+C2451,2025-05-07,Standard,Monthly,Delhi,46+,Credit Card,499,7,No,,
+C2452,2023-10-15,Standard,Monthly,Delhi,26-35,Net Banking,499,26,No,,
+C2453,2025-10-20,Standard,Monthly,Chennai,26-35,Debit Card,499,2,No,,
+C2454,2024-03-12,Basic,Monthly,Kolkata,26-35,Net Banking,299,21,No,,
+C2455,2025-02-05,Premium,Annual,Pune,18-25,Debit Card,799,10,No,,
+C2456,2023-03-29,Basic,Monthly,Mumbai,26-35,Net Banking,299,9,Yes,2023-12-29,Not using the service
+C2457,2024-10-13,Basic,Annual,Hyderabad,26-35,UPI,299,14,No,,
+C2458,2023-09-29,Basic,Monthly,Mumbai,46+,Credit Card,299,27,No,,
+C2459,2024-07-15,Basic,Monthly,Delhi,18-25,UPI,299,1,Yes,2024-08-15,Price too high
+C2460,2025-02-23,Standard,Annual,Bengaluru,36-45,UPI,499,10,No,,
+C2461,2024-07-10,Basic,Annual,Kolkata,18-25,UPI,299,17,No,,
+C2462,2023-03-16,Standard,Monthly,Mumbai,36-45,UPI,499,33,No,,
+C2463,2024-11-12,Standard,Monthly,Mumbai,36-45,Debit Card,499,13,No,,
+C2464,2024-01-19,Basic,Monthly,Pune,26-35,UPI,299,23,No,,
+C2465,2024-10-27,Basic,Monthly,Delhi,18-25,UPI,299,14,No,,
+C2466,2024-12-31,Standard,Monthly,Chennai,26-35,Net Banking,499,8,Yes,2025-08-31,Price too high
+C2467,2023-01-02,Basic,Annual,Pune,26-35,Debit Card,299,35,No,,
+C2468,2023-10-24,Basic,Monthly,Bengaluru,46+,UPI,299,1,Yes,2023-11-24,Poor customer service
+C2469,2023-06-08,Standard,Annual,Delhi,26-35,UPI,499,30,No,,
+C2470,2025-01-06,Basic,Monthly,Kolkata,26-35,Credit Card,299,7,Yes,2025-08-06,Technical issues
+C2471,2024-03-19,Standard,Annual,Bengaluru,46+,Debit Card,499,21,No,,
+C2472,2023-04-17,Basic,Annual,Delhi,36-45,UPI,299,32,No,,
+C2473,2023-11-03,Premium,Annual,Bengaluru,36-45,Credit Card,799,25,No,,
+C2474,2025-10-14,Premium,Annual,Delhi,18-25,Credit Card,799,2,No,,
+C2475,2024-12-19,Standard,Annual,Mumbai,26-35,Debit Card,499,12,No,,
+C2476,2024-02-25,Basic,Monthly,Mumbai,18-25,UPI,299,22,No,,
+C2477,2025-11-21,Standard,Annual,Mumbai,36-45,UPI,499,1,No,,
+C2478,2024-12-18,Standard,Annual,Delhi,46+,UPI,499,12,No,,
+C2479,2023-10-11,Basic,Annual,Mumbai,18-25,Credit Card,299,26,No,,
+C2480,2023-06-19,Standard,Annual,Mumbai,36-45,UPI,499,30,No,,
+C2481,2025-05-13,Basic,Monthly,Bengaluru,36-45,Credit Card,299,7,No,,
+C2482,2023-11-26,Standard,Annual,Bengaluru,18-25,Net Banking,499,25,No,,
+C2483,2024-01-31,Standard,Monthly,Hyderabad,46+,UPI,499,3,Yes,2024-04-30,Poor customer service
+C2484,2023-09-26,Basic,Monthly,Kolkata,46+,Net Banking,299,27,No,,
+C2485,2025-02-09,Basic,Monthly,Hyderabad,18-25,Credit Card,299,10,No,,
+C2486,2023-06-05,Basic,Monthly,Pune,26-35,Debit Card,299,30,No,,
+C2487,2023-04-05,Basic,Monthly,Bengaluru,26-35,UPI,299,8,Yes,2023-12-05,Price too high
+C2488,2024-09-15,Basic,Monthly,Hyderabad,46+,Debit Card,299,15,No,,
+C2489,2024-10-26,Basic,Monthly,Ranchi,36-45,UPI,299,3,Yes,2025-01-26,Technical issues
+C2490,2024-11-09,Premium,Annual,Kolkata,18-25,Net Banking,799,13,No,,
+C2491,2024-07-08,Basic,Monthly,Bengaluru,18-25,Debit Card,299,9,Yes,2025-04-08,Not using the service
+C2492,2023-09-22,Basic,Monthly,Bengaluru,46+,UPI,299,27,No,,
+C2493,2025-06-01,Premium,Annual,Mumbai,46+,Debit Card,799,6,No,,
+C2494,2025-11-09,Standard,Monthly,Bengaluru,36-45,Net Banking,499,1,No,,
+C2495,2023-05-07,Premium,Monthly,Ranchi,26-35,Debit Card,799,31,No,,
+C2496,2023-11-24,Basic,Monthly,Bengaluru,26-35,UPI,299,25,No,,
+C2497,2024-07-09,Premium,Annual,Delhi,18-25,Credit Card,799,17,No,,
+C2498,2024-03-20,Standard,Monthly,Ranchi,26-35,Net Banking,499,2,Yes,2024-05-20,Not using the service
+C2499,2025-07-08,Standard,Monthly,Kolkata,36-45,Debit Card,499,5,No,,
+C2500,2025-10-24,Basic,Annual,Delhi,26-35,Debit Card,299,2,No,,
+C2501,2025-01-09,Basic,Monthly,Mumbai,26-35,UPI,299,5,Yes,2025-06-09,Poor customer service
+C2502,2024-02-28,Basic,Monthly,Delhi,18-25,Credit Card,299,5,Yes,2024-07-28,Price too high
+C2503,2023-06-21,Basic,Annual,Mumbai,18-25,UPI,299,30,No,,
+C2504,2025-03-06,Standard,Annual,Bengaluru,18-25,Debit Card,499,9,No,,
+C2505,2025-06-27,Standard,Monthly,Hyderabad,36-45,UPI,499,3,Yes,2025-09-27,Price too high
+C2506,2025-10-22,Standard,Annual,Bengaluru,26-35,Net Banking,499,2,No,,
+C2507,2023-09-04,Basic,Monthly,Bengaluru,18-25,UPI,299,4,Yes,2024-01-04,Poor customer service
+C2508,2024-10-24,Basic,Annual,Kolkata,36-45,UPI,299,14,No,,
+C2509,2023-03-20,Standard,Annual,Bengaluru,36-45,Debit Card,499,33,No,,
+C2510,2025-10-11,Basic,Monthly,Chennai,18-25,UPI,299,2,No,,
+C2511,2023-04-01,Premium,Monthly,Mumbai,26-35,UPI,799,33,No,,
+C2512,2025-04-21,Standard,Monthly,Delhi,36-45,Credit Card,499,8,No,,
+C2513,2025-04-15,Standard,Monthly,Mumbai,18-25,UPI,499,8,No,,
+C2514,2024-05-04,Basic,Monthly,Delhi,18-25,Debit Card,299,6,Yes,2024-11-04,Price too high
+C2515,2025-06-13,Standard,Monthly,Delhi,26-35,Credit Card,499,2,Yes,2025-08-13,Poor customer service
+C2516,2023-03-07,Basic,Monthly,Pune,18-25,Net Banking,299,22,Yes,2025-01-07,Poor customer service
+C2517,2025-07-26,Premium,Annual,Bengaluru,36-45,UPI,799,5,No,,
+C2518,2024-01-18,Standard,Annual,Hyderabad,26-35,Credit Card,499,23,No,,
+C2519,2025-03-14,Standard,Monthly,Hyderabad,26-35,Net Banking,499,3,Yes,2025-06-14,Poor customer service
+C2520,2023-05-13,Basic,Monthly,Hyderabad,36-45,Credit Card,299,31,No,,
+C2521,2025-08-10,Standard,Monthly,Kolkata,26-35,Credit Card,499,1,Yes,2025-09-10,Poor customer service
+C2522,2023-06-13,Basic,Annual,Chennai,46+,UPI,299,30,No,,
+C2523,2025-09-14,Standard,Annual,Delhi,46+,Credit Card,499,3,No,,
+C2524,2023-11-12,Premium,Annual,Bengaluru,26-35,UPI,799,25,No,,
+C2525,2024-07-26,Standard,Annual,Delhi,26-35,Debit Card,499,17,No,,
+C2526,2025-01-02,Standard,Monthly,Kolkata,18-25,Debit Card,499,11,No,,
+C2527,2024-11-04,Basic,Monthly,Chennai,36-45,Net Banking,299,8,Yes,2025-07-04,Poor customer service
+C2528,2024-08-16,Basic,Monthly,Delhi,46+,Net Banking,299,1,Yes,2024-09-16,Price too high
+C2529,2025-10-12,Basic,Annual,Hyderabad,26-35,UPI,299,2,No,,
+C2530,2024-10-03,Basic,Monthly,Chennai,26-35,Debit Card,299,14,No,,
+C2531,2024-07-01,Basic,Monthly,Chennai,18-25,UPI,299,4,Yes,2024-11-01,Not using the service
+C2532,2023-03-20,Standard,Annual,Bengaluru,26-35,UPI,499,33,No,,
+C2533,2023-09-14,Standard,Monthly,Bengaluru,18-25,Debit Card,499,9,Yes,2024-06-14,Not using the service
+C2534,2024-05-03,Standard,Monthly,Hyderabad,18-25,UPI,499,19,No,,
+C2535,2025-09-26,Standard,Annual,Kolkata,18-25,Credit Card,499,3,No,,
+C2536,2024-07-10,Basic,Monthly,Bengaluru,46+,Credit Card,299,17,No,,
+C2537,2023-02-23,Premium,Annual,Delhi,36-45,UPI,799,34,No,,
+C2538,2023-08-10,Standard,Monthly,Kolkata,36-45,UPI,499,28,No,,
+C2539,2024-09-13,Premium,Annual,Delhi,26-35,UPI,799,15,No,,
+C2540,2023-06-01,Standard,Monthly,Bengaluru,36-45,UPI,499,31,No,,
+C2541,2025-09-16,Standard,Monthly,Delhi,26-35,Credit Card,499,3,No,,
+C2542,2023-08-06,Standard,Annual,Bengaluru,26-35,UPI,499,16,Yes,2024-12-06,Found better competitor offer
+C2543,2025-03-03,Premium,Monthly,Pune,18-25,Net Banking,799,9,No,,
+C2544,2025-03-13,Standard,Monthly,Delhi,36-45,UPI,499,9,No,,
+C2545,2024-10-06,Standard,Monthly,Hyderabad,26-35,Credit Card,499,1,Yes,2024-11-06,Price too high
+C2546,2024-09-09,Basic,Annual,Mumbai,26-35,Net Banking,299,15,No,,
+C2547,2024-06-02,Basic,Monthly,Chennai,46+,UPI,299,18,No,,
+C2548,2023-07-31,Standard,Annual,Mumbai,46+,UPI,499,29,No,,
+C2549,2023-10-18,Basic,Monthly,Hyderabad,26-35,UPI,299,10,Yes,2024-08-18,Poor customer service
+C2550,2024-04-25,Standard,Annual,Mumbai,26-35,Credit Card,499,20,No,,
+C2551,2024-08-22,Standard,Annual,Pune,26-35,UPI,499,16,No,,
+C2552,2025-07-07,Basic,Monthly,Hyderabad,26-35,Debit Card,299,5,No,,
+C2553,2025-02-25,Basic,Annual,Bengaluru,26-35,UPI,299,10,No,,
+C2554,2025-11-13,Standard,Annual,Chennai,18-25,UPI,499,1,No,,
+C2555,2024-08-20,Basic,Monthly,Mumbai,18-25,Debit Card,299,16,No,,
+C2556,2024-04-22,Basic,Monthly,Bengaluru,36-45,Credit Card,299,20,No,,
+C2557,2025-03-27,Premium,Annual,Delhi,26-35,Debit Card,799,9,No,,
+C2558,2024-05-31,Standard,Monthly,Delhi,26-35,UPI,499,19,No,,
+C2559,2025-10-26,Standard,Monthly,Mumbai,36-45,UPI,499,2,No,,
+C2560,2024-08-01,Standard,Monthly,Bengaluru,18-25,Credit Card,499,16,No,,
+C2561,2024-11-11,Basic,Monthly,Chennai,46+,UPI,299,13,No,,
+C2562,2025-09-23,Standard,Monthly,Bengaluru,18-25,Net Banking,499,2,Yes,2025-11-23,Found better competitor offer
+C2563,2025-01-23,Standard,Annual,Bengaluru,36-45,UPI,499,11,No,,
+C2564,2024-01-30,Basic,Monthly,Delhi,18-25,Net Banking,299,3,Yes,2024-04-30,Poor customer service
+C2565,2025-06-23,Basic,Monthly,Bengaluru,46+,UPI,299,6,No,,
+C2566,2025-09-15,Standard,Annual,Hyderabad,46+,UPI,499,3,No,,
+C2567,2024-08-12,Basic,Monthly,Mumbai,26-35,UPI,299,5,Yes,2025-01-12,Poor customer service
+C2568,2025-06-16,Standard,Monthly,Mumbai,26-35,UPI,499,6,No,,
+C2569,2023-11-04,Premium,Monthly,Bengaluru,46+,Net Banking,799,2,Yes,2024-01-04,Poor customer service
+C2570,2024-06-01,Premium,Annual,Pune,46+,Credit Card,799,18,No,,
+C2571,2025-04-25,Standard,Annual,Chennai,36-45,UPI,499,8,No,,
+C2572,2023-07-22,Basic,Monthly,Bengaluru,26-35,Net Banking,299,8,Yes,2024-03-22,Poor customer service
+C2573,2025-05-28,Basic,Annual,Kolkata,18-25,Debit Card,299,7,No,,
+C2574,2025-09-05,Standard,Monthly,Pune,36-45,Debit Card,499,3,No,,
+C2575,2025-11-09,Basic,Monthly,Bengaluru,36-45,UPI,299,1,No,,
+C2576,2023-06-09,Basic,Monthly,Pune,18-25,UPI,299,30,No,,
+C2577,2023-01-23,Standard,Annual,Hyderabad,26-35,Net Banking,499,14,Yes,2024-03-23,Found better competitor offer
+C2578,2024-01-22,Basic,Annual,Mumbai,26-35,UPI,299,23,No,,
+C2579,2024-06-23,Standard,Monthly,Delhi,26-35,UPI,499,16,Yes,2025-10-23,Price too high
+C2580,2024-07-06,Standard,Annual,Hyderabad,26-35,UPI,499,17,No,,
+C2581,2023-03-07,Basic,Monthly,Bengaluru,26-35,Net Banking,299,22,Yes,2025-01-07,Price too high
+C2582,2024-12-07,Standard,Annual,Mumbai,26-35,UPI,499,7,Yes,2025-07-07,Technical issues
+C2583,2024-06-12,Standard,Annual,Delhi,26-35,UPI,499,18,No,,
+C2584,2024-01-03,Standard,Monthly,Bengaluru,18-25,Debit Card,499,12,Yes,2025-01-03,Poor customer service
+C2585,2024-05-23,Basic,Monthly,Chennai,26-35,UPI,299,19,No,,
+C2586,2024-08-22,Basic,Monthly,Bengaluru,36-45,UPI,299,1,Yes,2024-09-22,Poor customer service
+C2587,2023-08-23,Premium,Monthly,Bengaluru,36-45,Net Banking,799,28,No,,
+C2588,2025-03-14,Standard,Monthly,Pune,36-45,Debit Card,499,5,Yes,2025-08-14,Not using the service
+C2589,2025-11-30,Basic,Monthly,Bengaluru,26-35,UPI,299,1,No,,
+C2590,2024-01-15,Basic,Annual,Chennai,26-35,Debit Card,299,23,No,,
+C2591,2025-03-02,Basic,Annual,Delhi,18-25,UPI,299,9,No,,
+C2592,2023-03-07,Premium,Monthly,Delhi,26-35,UPI,799,33,No,,
+C2593,2024-02-16,Basic,Monthly,Delhi,36-45,Debit Card,299,22,No,,
+C2594,2024-08-15,Standard,Annual,Pune,36-45,UPI,499,16,No,,
+C2595,2025-04-26,Premium,Monthly,Pune,26-35,Net Banking,799,8,No,,
+C2596,2023-11-27,Basic,Monthly,Delhi,26-35,Debit Card,299,4,Yes,2024-03-27,Poor customer service
+C2597,2023-09-20,Standard,Monthly,Pune,18-25,UPI,499,22,Yes,2025-07-20,Found better competitor offer
+C2598,2025-07-11,Basic,Annual,Kolkata,18-25,UPI,299,5,No,,
+C2599,2023-10-31,Basic,Monthly,Pune,18-25,Credit Card,299,9,Yes,2024-07-31,Price too high
+C2600,2023-08-10,Basic,Annual,Delhi,26-35,Credit Card,299,28,No,,
+C2601,2025-04-06,Standard,Annual,Bengaluru,18-25,Net Banking,499,8,No,,
+C2602,2023-04-05,Standard,Monthly,Mumbai,26-35,Net Banking,499,32,No,,
+C2603,2025-01-10,Premium,Monthly,Mumbai,26-35,Debit Card,799,2,Yes,2025-03-10,Found better competitor offer
+C2604,2024-05-12,Standard,Annual,Bengaluru,18-25,UPI,499,19,No,,
+C2605,2025-04-15,Standard,Annual,Delhi,26-35,UPI,499,8,No,,
+C2606,2025-06-28,Standard,Annual,Mumbai,26-35,UPI,499,6,No,,
+C2607,2024-02-19,Standard,Monthly,Mumbai,26-35,Net Banking,499,22,No,,
+C2608,2023-09-22,Standard,Annual,Bengaluru,36-45,UPI,499,27,No,,
+C2609,2023-07-16,Standard,Annual,Delhi,18-25,Credit Card,499,26,Yes,2025-09-16,Price too high
+C2610,2025-02-06,Basic,Monthly,Mumbai,18-25,UPI,299,10,No,,
+C2611,2024-04-07,Basic,Monthly,Delhi,36-45,Debit Card,299,20,No,,
+C2612,2025-05-05,Premium,Monthly,Bengaluru,46+,UPI,799,7,No,,
+C2613,2025-02-27,Basic,Annual,Kolkata,26-35,Net Banking,299,10,No,,
+C2614,2025-11-28,Basic,Monthly,Delhi,26-35,Net Banking,299,1,No,,
+C2615,2025-06-20,Basic,Monthly,Bengaluru,26-35,UPI,299,6,No,,
+C2616,2025-09-02,Basic,Monthly,Mumbai,18-25,UPI,299,3,No,,
+C2617,2025-08-18,Standard,Monthly,Bengaluru,26-35,UPI,499,4,No,,
+C2618,2025-08-27,Basic,Monthly,Delhi,46+,Debit Card,299,4,No,,
+C2619,2025-11-23,Standard,Annual,Bengaluru,36-45,UPI,499,1,No,,
+C2620,2024-02-07,Basic,Annual,Pune,26-35,UPI,299,22,No,,
+C2621,2023-11-30,Basic,Monthly,Bengaluru,18-25,Credit Card,299,6,Yes,2024-05-30,Found better competitor offer
+C2622,2024-09-27,Standard,Annual,Delhi,26-35,Debit Card,499,15,No,,
+C2623,2025-06-11,Standard,Monthly,Mumbai,36-45,Debit Card,499,6,No,,
+C2624,2023-07-12,Standard,Monthly,Mumbai,18-25,Debit Card,499,29,No,,
+C2625,2025-11-29,Basic,Monthly,Kolkata,36-45,Credit Card,299,1,No,,
+C2626,2023-11-18,Standard,Monthly,Bengaluru,26-35,UPI,499,25,No,,
+C2627,2023-10-25,Basic,Monthly,Pune,18-25,Credit Card,299,26,No,,
+C2628,2024-02-27,Basic,Monthly,Delhi,46+,Credit Card,299,22,No,,
+C2629,2023-01-06,Basic,Annual,Hyderabad,26-35,UPI,299,23,Yes,2024-12-06,Not using the service
+C2630,2024-02-26,Standard,Monthly,Bengaluru,26-35,Debit Card,499,22,No,,
+C2631,2023-06-01,Premium,Monthly,Hyderabad,26-35,Credit Card,799,5,Yes,2023-11-01,Found better competitor offer
+C2632,2025-05-03,Standard,Annual,Hyderabad,46+,UPI,499,7,No,,
+C2633,2025-04-08,Standard,Monthly,Mumbai,36-45,Debit Card,499,5,Yes,2025-09-08,Poor customer service
+C2634,2024-11-04,Basic,Monthly,Kolkata,18-25,Credit Card,299,6,Yes,2025-05-04,Price too high
+C2635,2025-05-06,Standard,Monthly,Chennai,18-25,Credit Card,499,7,No,,
+C2636,2023-06-25,Premium,Annual,Pune,26-35,UPI,799,30,No,,
+C2637,2023-10-04,Basic,Monthly,Bengaluru,36-45,UPI,299,26,No,,
+C2638,2025-07-28,Standard,Monthly,Hyderabad,36-45,UPI,499,1,Yes,2025-08-28,Poor customer service
+C2639,2025-09-28,Premium,Annual,Delhi,26-35,UPI,799,3,No,,
+C2640,2023-10-15,Standard,Annual,Mumbai,36-45,UPI,499,26,No,,
+C2641,2023-09-09,Standard,Monthly,Bengaluru,36-45,Net Banking,499,2,Yes,2023-11-09,Not using the service
+C2642,2023-05-04,Standard,Monthly,Mumbai,18-25,UPI,499,31,No,,
+C2643,2025-02-14,Basic,Monthly,Kolkata,18-25,UPI,299,10,No,,
+C2644,2024-12-04,Standard,Annual,Bengaluru,46+,Debit Card,499,12,No,,
+C2645,2023-07-16,Basic,Monthly,Bengaluru,36-45,Debit Card,299,29,No,,
+C2646,2024-10-17,Basic,Monthly,Bengaluru,18-25,UPI,299,14,No,,
+C2647,2025-03-17,Standard,Monthly,Mumbai,36-45,Net Banking,499,9,No,,
+C2648,2023-11-13,Standard,Monthly,Bengaluru,18-25,UPI,499,12,Yes,2024-11-13,Poor customer service
+C2649,2023-02-24,Standard,Annual,Bengaluru,18-25,UPI,499,34,No,,
+C2650,2023-08-23,Standard,Annual,Bengaluru,26-35,Net Banking,499,28,No,,
+C2651,2024-09-20,Basic,Annual,Delhi,26-35,Credit Card,299,15,No,,
+C2652,2024-07-04,Standard,Monthly,Pune,46+,Debit Card,499,14,Yes,2025-09-04,Poor customer service
+C2653,2024-01-07,Standard,Annual,Kolkata,18-25,UPI,499,11,Yes,2024-12-07,Poor customer service
+C2654,2024-08-14,Standard,Annual,Bengaluru,26-35,Net Banking,499,16,No,,
+C2655,2024-12-02,Standard,Annual,Delhi,18-25,UPI,499,12,No,,
+C2656,2025-10-09,Standard,Monthly,Chennai,26-35,Debit Card,499,1,Yes,2025-11-09,Poor customer service
+C2657,2025-08-02,Standard,Monthly,Bengaluru,18-25,UPI,499,4,No,,
+C2658,2024-12-27,Premium,Annual,Pune,18-25,UPI,799,12,No,,
+C2659,2023-12-10,Standard,Annual,Kolkata,46+,UPI,499,24,No,,
+C2660,2024-02-29,Standard,Monthly,Mumbai,26-35,UPI,499,10,Yes,2024-12-29,Poor customer service
+C2661,2025-10-09,Basic,Monthly,Kolkata,46+,Debit Card,299,2,No,,
+C2662,2023-12-18,Basic,Annual,Delhi,26-35,UPI,299,24,No,,
+C2663,2024-04-26,Basic,Monthly,Mumbai,26-35,Credit Card,299,20,No,,
+C2664,2025-11-20,Standard,Monthly,Bengaluru,26-35,Net Banking,499,1,No,,
+C2665,2024-03-01,Basic,Monthly,Chennai,46+,Credit Card,299,22,No,,
+C2666,2025-04-19,Basic,Monthly,Delhi,46+,UPI,299,1,Yes,2025-05-19,Price too high
+C2667,2023-08-06,Premium,Monthly,Mumbai,18-25,UPI,799,7,Yes,2024-03-06,Found better competitor offer
+C2668,2024-02-29,Basic,Monthly,Chennai,46+,UPI,299,22,No,,
+C2669,2023-03-01,Basic,Monthly,Hyderabad,26-35,Credit Card,299,14,Yes,2024-05-01,Poor customer service
+C2670,2025-06-16,Basic,Monthly,Chennai,26-35,Credit Card,299,6,No,,
+C2671,2023-03-07,Standard,Monthly,Mumbai,26-35,UPI,499,33,No,,
+C2672,2025-05-27,Standard,Monthly,Mumbai,26-35,UPI,499,7,No,,
+C2673,2025-06-24,Standard,Monthly,Bengaluru,18-25,UPI,499,6,No,,
+C2674,2023-06-22,Basic,Monthly,Pune,18-25,Debit Card,299,30,No,,
+C2675,2023-01-08,Premium,Annual,Chennai,18-25,UPI,799,20,Yes,2024-09-08,Not using the service
+C2676,2025-10-21,Basic,Monthly,Bengaluru,18-25,UPI,299,2,No,,
+C2677,2024-11-21,Basic,Monthly,Bengaluru,36-45,UPI,299,13,No,,
+C2678,2024-09-13,Standard,Annual,Mumbai,18-25,Debit Card,499,15,No,,
+C2679,2024-10-11,Premium,Annual,Bengaluru,36-45,UPI,799,14,No,,
+C2680,2025-03-15,Basic,Monthly,Mumbai,18-25,Net Banking,299,7,Yes,2025-10-15,Not using the service
+C2681,2024-09-17,Basic,Monthly,Delhi,26-35,UPI,299,15,No,,
+C2682,2025-03-19,Basic,Monthly,Mumbai,26-35,Credit Card,299,9,No,,
+C2683,2024-05-04,Premium,Annual,Mumbai,46+,Net Banking,799,2,Yes,2024-07-04,Not using the service
+C2684,2023-01-25,Standard,Monthly,Delhi,18-25,Credit Card,499,6,Yes,2023-07-25,Poor customer service
+C2685,2023-03-10,Standard,Annual,Chennai,46+,Net Banking,499,33,No,,
+C2686,2025-03-14,Premium,Monthly,Hyderabad,36-45,Debit Card,799,9,No,,
+C2687,2023-07-24,Standard,Monthly,Chennai,26-35,Credit Card,499,2,Yes,2023-09-24,Poor customer service
+C2688,2023-04-19,Standard,Monthly,Ranchi,26-35,UPI,499,32,No,,
+C2689,2025-01-09,Basic,Monthly,Chennai,26-35,UPI,299,4,Yes,2025-05-09,Poor customer service
+C2690,2023-06-19,Basic,Monthly,Mumbai,26-35,UPI,299,30,No,,
+C2691,2025-08-06,Basic,Monthly,Kolkata,18-25,Net Banking,299,4,No,,
+C2692,2023-11-29,Basic,Annual,Hyderabad,18-25,Net Banking,299,25,No,,
+C2693,2024-05-28,Premium,Annual,Chennai,26-35,UPI,799,19,No,,
+C2694,2024-04-06,Standard,Monthly,Pune,36-45,Credit Card,499,20,No,,
+C2695,2024-02-20,Standard,Annual,Kolkata,18-25,UPI,499,22,No,,
+C2696,2024-10-18,Standard,Annual,Mumbai,36-45,UPI,499,14,No,,
+C2697,2025-06-06,Standard,Annual,Bengaluru,18-25,Debit Card,499,6,No,,
+C2698,2023-09-17,Standard,Monthly,Hyderabad,26-35,Debit Card,499,27,No,,
+C2699,2023-02-12,Basic,Annual,Chennai,36-45,UPI,299,34,No,,
+C2700,2025-02-14,Premium,Annual,Mumbai,36-45,UPI,799,10,No,,
+C2701,2024-09-29,Basic,Monthly,Mumbai,26-35,UPI,299,12,Yes,2025-09-29,Price too high
+C2702,2024-04-23,Basic,Monthly,Bengaluru,36-45,UPI,299,3,Yes,2024-07-23,Not using the service
+C2703,2025-10-31,Standard,Annual,Delhi,26-35,UPI,499,2,No,,
+C2704,2023-12-25,Basic,Annual,Ranchi,36-45,UPI,299,24,No,,
+C2705,2024-04-02,Basic,Monthly,Bengaluru,26-35,Credit Card,299,20,No,,
+C2706,2025-07-05,Premium,Monthly,Pune,26-35,Debit Card,799,1,Yes,2025-08-05,Price too high
+C2707,2023-11-18,Standard,Annual,Hyderabad,26-35,UPI,499,25,No,,
+C2708,2025-11-22,Basic,Monthly,Mumbai,46+,UPI,299,1,No,,
+C2709,2024-02-01,Standard,Monthly,Chennai,26-35,Net Banking,499,13,Yes,2025-03-01,Found better competitor offer
+C2710,2025-02-20,Basic,Annual,Ranchi,26-35,Net Banking,299,10,No,,
+C2711,2024-09-03,Basic,Monthly,Kolkata,26-35,Net Banking,299,8,Yes,2025-05-03,Found better competitor offer
+C2712,2025-04-08,Premium,Monthly,Hyderabad,18-25,UPI,799,3,Yes,2025-07-08,Poor customer service
+C2713,2025-07-28,Basic,Monthly,Mumbai,18-25,Credit Card,299,4,Yes,2025-11-28,Price too high
+C2714,2023-06-15,Premium,Annual,Ranchi,18-25,UPI,799,30,No,,
+C2715,2025-02-15,Premium,Monthly,Hyderabad,36-45,Net Banking,799,10,No,,
+C2716,2024-03-21,Premium,Annual,Kolkata,26-35,Credit Card,799,21,No,,
+C2717,2023-12-31,Basic,Monthly,Bengaluru,26-35,Net Banking,299,18,Yes,2025-06-30,Technical issues
+C2718,2025-03-25,Basic,Annual,Hyderabad,46+,Credit Card,299,9,No,,
+C2719,2024-02-12,Basic,Monthly,Ranchi,26-35,Credit Card,299,22,No,,
+C2720,2023-06-25,Standard,Monthly,Bengaluru,36-45,Debit Card,499,30,No,,
+C2721,2024-11-07,Standard,Monthly,Delhi,26-35,UPI,499,13,No,,
+C2722,2025-10-05,Premium,Annual,Bengaluru,26-35,UPI,799,2,No,,
+C2723,2024-10-30,Basic,Monthly,Mumbai,26-35,Credit Card,299,14,No,,
+C2724,2023-12-02,Standard,Monthly,Mumbai,36-45,Credit Card,499,2,Yes,2024-02-02,Poor customer service
+C2725,2023-05-02,Standard,Monthly,Hyderabad,26-35,Credit Card,499,31,No,,
+C2726,2023-10-07,Standard,Annual,Delhi,36-45,UPI,499,26,No,,
+C2727,2024-09-06,Basic,Monthly,Hyderabad,18-25,Net Banking,299,4,Yes,2025-01-06,Poor customer service
+C2728,2023-10-14,Basic,Monthly,Mumbai,18-25,Credit Card,299,12,Yes,2024-10-14,Poor customer service
+C2729,2025-03-06,Standard,Monthly,Delhi,46+,UPI,499,9,No,,
+C2730,2024-02-02,Basic,Monthly,Mumbai,46+,Debit Card,299,1,Yes,2024-03-02,Not using the service
+C2731,2023-05-16,Basic,Monthly,Delhi,26-35,UPI,299,5,Yes,2023-10-16,Price too high
+C2732,2024-11-20,Premium,Annual,Kolkata,46+,UPI,799,13,No,,
+C2733,2025-04-06,Basic,Monthly,Delhi,26-35,Credit Card,299,5,Yes,2025-09-06,Found better competitor offer
+C2734,2025-08-05,Premium,Monthly,Ranchi,46+,UPI,799,4,No,,
+C2735,2023-06-08,Basic,Monthly,Chennai,36-45,Net Banking,299,3,Yes,2023-09-08,Poor customer service
+C2736,2025-05-10,Basic,Monthly,Kolkata,46+,UPI,299,1,Yes,2025-06-10,Found better competitor offer
+C2737,2023-04-03,Basic,Monthly,Hyderabad,26-35,Credit Card,299,32,No,,
+C2738,2025-09-19,Basic,Monthly,Pune,46+,Net Banking,299,3,No,,
+C2739,2024-08-16,Standard,Annual,Delhi,26-35,Debit Card,499,16,No,,
+C2740,2023-06-22,Standard,Monthly,Delhi,36-45,Credit Card,499,30,No,,
+C2741,2025-04-11,Premium,Annual,Mumbai,26-35,UPI,799,8,No,,
+C2742,2025-05-12,Standard,Monthly,Pune,46+,UPI,499,7,No,,
+C2743,2024-10-18,Basic,Monthly,Mumbai,36-45,Net Banking,299,14,No,,
+C2744,2024-04-23,Standard,Annual,Pune,26-35,Credit Card,499,20,No,,
+C2745,2024-10-08,Basic,Monthly,Pune,36-45,UPI,299,14,No,,
+C2746,2025-03-22,Standard,Monthly,Chennai,26-35,UPI,499,1,Yes,2025-04-22,Technical issues
+C2747,2023-04-09,Standard,Monthly,Mumbai,18-25,Credit Card,499,10,Yes,2024-02-09,Poor customer service
+C2748,2023-01-13,Standard,Monthly,Kolkata,46+,UPI,499,27,Yes,2025-04-13,Poor customer service
+C2749,2024-09-08,Basic,Annual,Delhi,46+,Net Banking,299,1,Yes,2024-10-08,Found better competitor offer
+C2750,2025-06-09,Premium,Annual,Delhi,18-25,Debit Card,799,6,No,,
+C2751,2024-07-02,Premium,Monthly,Chennai,18-25,Debit Card,799,7,Yes,2025-02-02,Not using the service
+C2752,2023-01-21,Standard,Monthly,Bengaluru,18-25,Debit Card,499,2,Yes,2023-03-21,Not using the service
+C2753,2023-01-16,Basic,Annual,Delhi,36-45,Credit Card,299,35,No,,
+C2754,2024-10-07,Basic,Monthly,Delhi,26-35,Credit Card,299,14,No,,
+C2755,2025-03-26,Basic,Monthly,Bengaluru,26-35,Debit Card,299,9,No,,
+C2756,2024-07-23,Standard,Monthly,Pune,18-25,UPI,499,2,Yes,2024-09-23,Price too high
+C2757,2023-08-22,Basic,Monthly,Mumbai,26-35,Net Banking,299,28,No,,
+C2758,2023-10-06,Basic,Monthly,Bengaluru,46+,UPI,299,26,No,,
+C2759,2024-05-08,Standard,Monthly,Mumbai,26-35,Credit Card,499,2,Yes,2024-07-08,Price too high
+C2760,2023-05-28,Premium,Monthly,Kolkata,36-45,UPI,799,31,No,,
+C2761,2024-05-01,Premium,Monthly,Mumbai,36-45,UPI,799,10,Yes,2025-03-01,Found better competitor offer
+C2762,2023-06-17,Standard,Annual,Delhi,46+,UPI,499,30,No,,
+C2763,2024-12-25,Basic,Annual,Bengaluru,18-25,Debit Card,299,12,No,,
+C2764,2025-02-16,Standard,Annual,Bengaluru,18-25,UPI,499,10,No,,
+C2765,2025-07-07,Premium,Monthly,Chennai,36-45,UPI,799,5,No,,
+C2766,2023-08-05,Basic,Monthly,Hyderabad,18-25,UPI,299,7,Yes,2024-03-05,Price too high
+C2767,2025-04-10,Basic,Monthly,Hyderabad,18-25,Credit Card,299,2,Yes,2025-06-10,Not using the service
+C2768,2025-05-27,Basic,Monthly,Ranchi,26-35,Credit Card,299,1,Yes,2025-06-27,Found better competitor offer
+C2769,2023-08-14,Standard,Annual,Chennai,26-35,Debit Card,499,28,No,,
+C2770,2025-08-03,Premium,Annual,Bengaluru,26-35,Net Banking,799,4,No,,
+C2771,2023-09-01,Premium,Annual,Delhi,36-45,UPI,799,27,No,,
+C2772,2023-11-01,Basic,Annual,Hyderabad,36-45,Credit Card,299,25,No,,
+C2773,2024-04-01,Standard,Monthly,Delhi,18-25,UPI,499,20,No,,
+C2774,2025-05-18,Basic,Annual,Ranchi,36-45,UPI,299,7,No,,
+C2775,2024-01-25,Standard,Monthly,Kolkata,36-45,UPI,499,23,No,,
+C2776,2025-05-08,Premium,Annual,Delhi,36-45,Debit Card,799,7,No,,
+C2777,2025-02-04,Standard,Annual,Mumbai,36-45,Debit Card,499,10,No,,
+C2778,2024-09-12,Standard,Annual,Hyderabad,18-25,UPI,499,15,No,,
+C2779,2024-08-06,Basic,Monthly,Delhi,46+,UPI,299,1,Yes,2024-09-06,Poor customer service
+C2780,2024-06-10,Premium,Annual,Mumbai,46+,Net Banking,799,18,No,,
+C2781,2024-04-24,Premium,Annual,Delhi,26-35,UPI,799,20,No,,
+C2782,2023-11-22,Standard,Monthly,Chennai,26-35,UPI,499,5,Yes,2024-04-22,Price too high
+C2783,2024-10-05,Premium,Monthly,Hyderabad,36-45,UPI,799,10,Yes,2025-08-05,Poor customer service
+C2784,2023-02-28,Basic,Monthly,Hyderabad,36-45,UPI,299,1,Yes,2023-03-28,Poor customer service
+C2785,2024-02-10,Basic,Monthly,Bengaluru,36-45,Credit Card,299,22,No,,
+C2786,2024-04-20,Premium,Monthly,Pune,26-35,UPI,799,20,No,,
+C2787,2025-07-02,Basic,Annual,Mumbai,18-25,Debit Card,299,5,No,,
+C2788,2025-08-06,Standard,Monthly,Mumbai,46+,UPI,499,4,No,,
+C2789,2025-03-07,Basic,Annual,Chennai,26-35,UPI,299,9,No,,
+C2790,2023-07-10,Basic,Monthly,Chennai,26-35,Credit Card,299,29,No,,
+C2791,2025-04-27,Standard,Monthly,Bengaluru,26-35,UPI,499,6,Yes,2025-10-27,Technical issues
+C2792,2025-04-20,Standard,Annual,Chennai,26-35,UPI,499,8,No,,
+C2793,2025-11-21,Standard,Monthly,Hyderabad,36-45,UPI,499,1,No,,
+C2794,2024-10-07,Basic,Monthly,Mumbai,18-25,UPI,299,14,No,,
+C2795,2025-01-01,Basic,Annual,Bengaluru,36-45,UPI,299,11,No,,
+C2796,2023-12-03,Premium,Annual,Bengaluru,36-45,Debit Card,799,24,No,,
+C2797,2024-11-25,Premium,Annual,Delhi,26-35,UPI,799,13,No,,
+C2798,2024-06-16,Basic,Monthly,Mumbai,26-35,UPI,299,5,Yes,2024-11-16,Technical issues
+C2799,2025-03-27,Premium,Annual,Bengaluru,46+,Credit Card,799,9,No,,
+C2800,2023-03-05,Standard,Monthly,Delhi,26-35,Debit Card,499,33,No,,
+C2801,2024-11-04,Basic,Monthly,Mumbai,26-35,Debit Card,299,13,No,,
+C2802,2024-09-19,Standard,Monthly,Chennai,26-35,Net Banking,499,15,No,,
+C2803,2025-10-14,Basic,Monthly,Pune,36-45,Net Banking,299,2,No,,
+C2804,2025-11-21,Basic,Annual,Chennai,18-25,UPI,299,1,No,,
+C2805,2024-03-09,Basic,Monthly,Bengaluru,26-35,Net Banking,299,2,Yes,2024-05-09,Poor customer service
+C2806,2024-07-13,Standard,Monthly,Bengaluru,36-45,Debit Card,499,17,No,,
+C2807,2024-01-29,Standard,Annual,Delhi,36-45,UPI,499,23,No,,
+C2808,2023-02-21,Premium,Monthly,Mumbai,18-25,Credit Card,799,2,Yes,2023-04-21,Poor customer service
+C2809,2023-04-02,Premium,Monthly,Hyderabad,18-25,Net Banking,799,12,Yes,2024-04-02,Poor customer service
+C2810,2023-04-10,Basic,Annual,Delhi,26-35,UPI,299,32,No,,
+C2811,2025-10-01,Premium,Annual,Delhi,26-35,UPI,799,2,No,,
+C2812,2024-03-16,Basic,Monthly,Mumbai,18-25,Net Banking,299,5,Yes,2024-08-16,Price too high
+C2813,2023-03-29,Basic,Monthly,Bengaluru,26-35,UPI,299,17,Yes,2024-08-29,Technical issues
+C2814,2023-10-19,Basic,Annual,Mumbai,26-35,Credit Card,299,26,No,,
+C2815,2025-08-27,Basic,Monthly,Bengaluru,26-35,Credit Card,299,4,No,,
+C2816,2025-03-06,Premium,Annual,Chennai,18-25,Net Banking,799,9,No,,
+C2817,2024-01-13,Basic,Monthly,Bengaluru,36-45,UPI,299,23,No,,
+C2818,2024-01-07,Basic,Monthly,Mumbai,18-25,Net Banking,299,23,No,,
+C2819,2025-11-21,Standard,Monthly,Mumbai,36-45,UPI,499,1,No,,
+C2820,2024-03-21,Premium,Annual,Bengaluru,18-25,UPI,799,21,No,,
+C2821,2023-05-20,Basic,Monthly,Mumbai,18-25,Net Banking,299,2,Yes,2023-07-20,Not using the service
+C2822,2024-12-16,Premium,Annual,Hyderabad,46+,Debit Card,799,12,No,,
+C2823,2023-09-15,Standard,Annual,Delhi,36-45,Debit Card,499,27,No,,
+C2824,2024-11-08,Standard,Monthly,Mumbai,26-35,Debit Card,499,13,No,,
+C2825,2025-04-21,Standard,Monthly,Pune,26-35,UPI,499,1,Yes,2025-05-21,Found better competitor offer
+C2826,2024-08-27,Standard,Annual,Delhi,26-35,Credit Card,499,16,No,,
+C2827,2024-02-19,Standard,Monthly,Bengaluru,26-35,UPI,499,4,Yes,2024-06-19,Technical issues
+C2828,2024-10-12,Basic,Annual,Delhi,36-45,Net Banking,299,14,No,,
+C2829,2024-04-14,Standard,Annual,Kolkata,26-35,Debit Card,499,20,No,,
+C2830,2024-10-06,Basic,Annual,Delhi,26-35,Credit Card,299,14,No,,
+C2831,2023-08-03,Basic,Monthly,Bengaluru,36-45,UPI,299,28,No,,
+C2832,2025-03-21,Premium,Monthly,Chennai,26-35,UPI,799,2,Yes,2025-05-21,Poor customer service
+C2833,2023-06-16,Standard,Monthly,Delhi,36-45,UPI,499,3,Yes,2023-09-16,Found better competitor offer
+C2834,2023-11-01,Standard,Annual,Bengaluru,26-35,UPI,499,11,Yes,2024-10-01,Price too high
+C2835,2025-07-03,Basic,Monthly,Hyderabad,18-25,UPI,299,5,No,,
+C2836,2024-07-18,Standard,Monthly,Hyderabad,18-25,UPI,499,9,Yes,2025-04-18,Price too high
+C2837,2024-09-22,Basic,Monthly,Pune,46+,UPI,299,15,No,,
+C2838,2025-01-04,Basic,Annual,Delhi,26-35,Debit Card,299,11,No,,
+C2839,2025-04-17,Premium,Monthly,Kolkata,26-35,UPI,799,3,Yes,2025-07-17,Not using the service
+C2840,2023-03-28,Standard,Monthly,Delhi,36-45,UPI,499,33,No,,
+C2841,2024-01-26,Standard,Annual,Chennai,36-45,Credit Card,499,23,No,,
+C2842,2025-02-21,Standard,Annual,Pune,36-45,Debit Card,499,10,No,,
+C2843,2024-06-02,Basic,Monthly,Kolkata,26-35,UPI,299,1,Yes,2024-07-02,Technical issues
+C2844,2024-05-02,Standard,Monthly,Chennai,36-45,Debit Card,499,4,Yes,2024-09-02,Poor customer service
+C2845,2025-09-02,Basic,Monthly,Kolkata,36-45,Debit Card,299,3,No,,
+C2846,2025-10-25,Premium,Annual,Bengaluru,36-45,Net Banking,799,2,No,,
+C2847,2025-08-22,Premium,Annual,Mumbai,26-35,Debit Card,799,4,No,,
+C2848,2023-02-25,Standard,Annual,Delhi,36-45,UPI,499,34,No,,
+C2849,2024-09-26,Basic,Monthly,Chennai,26-35,Net Banking,299,15,No,,
+C2850,2023-05-23,Standard,Annual,Mumbai,26-35,UPI,499,31,No,,
+C2851,2024-12-26,Basic,Monthly,Chennai,36-45,Debit Card,299,12,No,,
+C2852,2023-09-23,Basic,Monthly,Bengaluru,26-35,Net Banking,299,9,Yes,2024-06-23,Poor customer service
+C2853,2023-03-21,Basic,Annual,Hyderabad,36-45,Credit Card,299,33,No,,
+C2854,2024-11-23,Standard,Annual,Bengaluru,26-35,UPI,499,13,No,,
+C2855,2024-01-02,Basic,Monthly,Delhi,26-35,Debit Card,299,1,Yes,2024-02-02,Not using the service
+C2856,2025-09-16,Basic,Monthly,Ranchi,26-35,UPI,299,3,No,,
+C2857,2024-08-27,Premium,Annual,Mumbai,46+,Debit Card,799,16,No,,
+C2858,2023-04-18,Basic,Monthly,Delhi,18-25,UPI,299,6,Yes,2023-10-18,Price too high
+C2859,2024-04-15,Premium,Monthly,Ranchi,26-35,UPI,799,20,No,,
+C2860,2025-06-08,Basic,Monthly,Hyderabad,36-45,UPI,299,6,No,,
+C2861,2023-11-24,Standard,Annual,Bengaluru,36-45,Net Banking,499,19,Yes,2025-06-24,Found better competitor offer
+C2862,2024-12-13,Standard,Annual,Mumbai,36-45,UPI,499,12,No,,
+C2863,2025-01-18,Standard,Monthly,Pune,26-35,Net Banking,499,10,Yes,2025-11-18,Not using the service
+C2864,2023-11-09,Premium,Annual,Bengaluru,36-45,UPI,799,25,No,,
+C2865,2023-09-08,Basic,Monthly,Bengaluru,18-25,Net Banking,299,27,No,,
+C2866,2025-03-01,Standard,Annual,Pune,36-45,UPI,499,10,No,,
+C2867,2025-08-27,Basic,Monthly,Kolkata,26-35,Credit Card,299,4,No,,
+C2868,2024-03-03,Basic,Annual,Mumbai,36-45,Credit Card,299,21,No,,
+C2869,2023-08-09,Basic,Monthly,Bengaluru,18-25,Credit Card,299,28,No,,
+C2870,2024-07-08,Basic,Monthly,Bengaluru,26-35,Credit Card,299,17,No,,
+C2871,2025-02-03,Basic,Monthly,Chennai,36-45,Net Banking,299,7,Yes,2025-09-03,Poor customer service
+C2872,2024-09-25,Standard,Annual,Mumbai,18-25,Debit Card,499,15,No,,
+C2873,2024-06-10,Standard,Monthly,Bengaluru,36-45,Net Banking,499,7,Yes,2025-01-10,Poor customer service
+C2874,2023-07-30,Basic,Monthly,Mumbai,26-35,UPI,299,2,Yes,2023-09-30,Price too high
+C2875,2025-02-19,Basic,Monthly,Mumbai,46+,Credit Card,299,10,No,,
+C2876,2024-08-21,Basic,Monthly,Kolkata,36-45,Net Banking,299,16,No,,
+C2877,2024-03-07,Premium,Annual,Pune,36-45,Credit Card,799,16,Yes,2025-07-07,Found better competitor offer
+C2878,2024-12-06,Basic,Annual,Delhi,18-25,Credit Card,299,12,No,,
+C2879,2024-01-12,Basic,Monthly,Hyderabad,26-35,UPI,299,14,Yes,2025-03-12,Poor customer service
+C2880,2023-06-29,Basic,Annual,Kolkata,36-45,UPI,299,30,No,,
+C2881,2024-11-17,Standard,Monthly,Delhi,18-25,UPI,499,13,No,,
+C2882,2023-10-15,Basic,Annual,Delhi,46+,UPI,299,18,Yes,2025-04-15,Price too high
+C2883,2025-10-22,Standard,Monthly,Mumbai,46+,UPI,499,2,No,,
+C2884,2023-12-12,Standard,Annual,Bengaluru,18-25,Net Banking,499,24,No,,
+C2885,2025-01-03,Basic,Monthly,Bengaluru,36-45,Debit Card,299,1,Yes,2025-02-03,Found better competitor offer
+C2886,2023-07-28,Premium,Monthly,Delhi,46+,Credit Card,799,29,No,,
+C2887,2023-01-18,Premium,Annual,Chennai,18-25,Debit Card,799,35,No,,
+C2888,2025-11-14,Basic,Monthly,Delhi,26-35,UPI,299,1,No,,
+C2889,2023-02-02,Basic,Annual,Hyderabad,36-45,Credit Card,299,34,No,,
+C2890,2023-01-07,Standard,Monthly,Pune,36-45,Debit Card,499,7,Yes,2023-08-07,Price too high
+C2891,2023-08-16,Basic,Monthly,Hyderabad,36-45,UPI,299,4,Yes,2023-12-16,Price too high
+C2892,2023-03-25,Premium,Annual,Kolkata,26-35,Credit Card,799,33,No,,
+C2893,2024-01-12,Premium,Monthly,Delhi,26-35,Credit Card,799,23,No,,
+C2894,2025-03-17,Standard,Monthly,Delhi,46+,Net Banking,499,9,No,,
+C2895,2023-06-19,Standard,Monthly,Bengaluru,18-25,Credit Card,499,30,No,,
+C2896,2025-11-28,Basic,Annual,Hyderabad,26-35,UPI,299,1,No,,
+C2897,2025-10-12,Standard,Monthly,Ranchi,26-35,UPI,499,2,No,,
+C2898,2024-02-25,Basic,Monthly,Bengaluru,36-45,UPI,299,22,No,,
+C2899,2023-10-11,Standard,Annual,Bengaluru,46+,Debit Card,499,26,No,,
+C2900,2023-04-18,Premium,Annual,Delhi,36-45,UPI,799,32,No,,
+C2901,2024-05-03,Basic,Monthly,Pune,46+,Debit Card,299,8,Yes,2025-01-03,Price too high
+C2902,2024-08-22,Premium,Monthly,Kolkata,36-45,UPI,799,8,Yes,2025-04-22,Price too high
+C2903,2023-05-30,Basic,Annual,Pune,26-35,Credit Card,299,31,No,,
+C2904,2025-10-28,Premium,Annual,Bengaluru,26-35,Debit Card,799,2,No,,
+C2905,2023-11-21,Basic,Monthly,Delhi,46+,UPI,299,25,No,,
+C2906,2024-10-04,Basic,Monthly,Bengaluru,36-45,UPI,299,5,Yes,2025-03-04,Poor customer service
+C2907,2024-08-04,Basic,Monthly,Kolkata,18-25,UPI,299,16,No,,
+C2908,2025-01-03,Standard,Annual,Delhi,26-35,Debit Card,499,11,No,,
+C2909,2024-03-21,Basic,Monthly,Bengaluru,36-45,Credit Card,299,17,Yes,2025-08-21,Price too high
+C2910,2025-07-03,Basic,Monthly,Pune,26-35,UPI,299,5,No,,
+C2911,2023-04-05,Standard,Monthly,Delhi,26-35,Credit Card,499,32,No,,
+C2912,2024-11-20,Standard,Monthly,Chennai,36-45,Credit Card,499,10,Yes,2025-09-20,Technical issues
+C2913,2025-03-07,Basic,Monthly,Chennai,26-35,UPI,299,8,Yes,2025-11-07,Poor customer service
+C2914,2025-04-09,Standard,Annual,Bengaluru,26-35,Net Banking,499,8,No,,
+C2915,2025-10-29,Standard,Annual,Delhi,18-25,UPI,499,2,No,,
+C2916,2025-09-04,Premium,Monthly,Mumbai,26-35,UPI,799,3,No,,
+C2917,2023-09-08,Premium,Annual,Bengaluru,36-45,Credit Card,799,27,No,,
+C2918,2024-02-02,Standard,Monthly,Mumbai,36-45,UPI,499,10,Yes,2024-12-02,Found better competitor offer
+C2919,2023-08-24,Standard,Monthly,Chennai,36-45,UPI,499,11,Yes,2024-07-24,Technical issues
+C2920,2023-04-21,Standard,Monthly,Kolkata,18-25,UPI,499,32,No,,
+C2921,2025-03-15,Basic,Annual,Kolkata,26-35,UPI,299,9,No,,
+C2922,2025-09-08,Standard,Monthly,Chennai,18-25,Credit Card,499,3,No,,
+C2923,2024-04-28,Standard,Monthly,Hyderabad,18-25,UPI,499,20,No,,
+C2924,2025-08-16,Basic,Monthly,Bengaluru,26-35,UPI,299,4,No,,
+C2925,2023-02-12,Premium,Monthly,Delhi,18-25,Net Banking,799,1,Yes,2023-03-12,Price too high
+C2926,2025-03-19,Premium,Annual,Delhi,18-25,Net Banking,799,9,No,,
+C2927,2023-02-21,Standard,Annual,Hyderabad,26-35,Credit Card,499,34,No,,
+C2928,2024-11-07,Basic,Annual,Delhi,26-35,Credit Card,299,13,No,,
+C2929,2025-11-11,Basic,Annual,Bengaluru,36-45,Credit Card,299,1,No,,
+C2930,2024-02-24,Standard,Monthly,Delhi,26-35,Credit Card,499,22,No,,
+C2931,2025-02-09,Basic,Monthly,Bengaluru,26-35,UPI,299,4,Yes,2025-06-09,Poor customer service
+C2932,2025-04-10,Premium,Monthly,Bengaluru,36-45,UPI,799,7,Yes,2025-11-10,Poor customer service
+C2933,2024-07-02,Basic,Annual,Mumbai,46+,UPI,299,17,No,,
+C2934,2024-03-22,Basic,Monthly,Kolkata,36-45,Debit Card,299,21,No,,
+C2935,2023-06-18,Premium,Monthly,Bengaluru,46+,UPI,799,4,Yes,2023-10-18,Price too high
+C2936,2025-01-19,Premium,Annual,Ranchi,36-45,UPI,799,11,No,,
+C2937,2025-08-27,Basic,Annual,Pune,26-35,UPI,299,4,No,,
+C2938,2024-02-05,Basic,Monthly,Kolkata,26-35,UPI,299,9,Yes,2024-11-05,Poor customer service
+C2939,2024-02-04,Standard,Monthly,Chennai,26-35,UPI,499,12,Yes,2025-02-04,Poor customer service
+C2940,2023-07-10,Standard,Monthly,Delhi,26-35,Credit Card,499,29,No,,
+C2941,2023-12-16,Premium,Monthly,Chennai,18-25,Net Banking,799,12,Yes,2024-12-16,Price too high
+C2942,2024-10-28,Standard,Monthly,Ranchi,26-35,Net Banking,499,3,Yes,2025-01-28,Price too high
+C2943,2025-04-21,Standard,Monthly,Chennai,18-25,UPI,499,8,No,,
+C2944,2025-09-22,Standard,Annual,Bengaluru,26-35,Credit Card,499,3,No,,
+C2945,2025-05-21,Basic,Annual,Delhi,18-25,UPI,299,7,No,,
+C2946,2024-06-24,Basic,Monthly,Kolkata,18-25,UPI,299,18,No,,
+C2947,2023-01-21,Basic,Annual,Mumbai,18-25,Net Banking,299,35,No,,
+C2948,2023-07-24,Standard,Monthly,Bengaluru,36-45,Credit Card,499,4,Yes,2023-11-24,Poor customer service
+C2949,2024-08-08,Premium,Annual,Delhi,18-25,Credit Card,799,16,No,,
+C2950,2024-10-29,Premium,Annual,Bengaluru,46+,Credit Card,799,14,No,,
+C2951,2024-01-09,Basic,Annual,Delhi,46+,Debit Card,299,23,No,,
+C2952,2024-09-13,Standard,Annual,Mumbai,26-35,UPI,499,15,No,,
+C2953,2025-10-30,Basic,Monthly,Delhi,26-35,UPI,299,2,No,,
+C2954,2025-03-01,Premium,Annual,Mumbai,26-35,UPI,799,10,No,,
+C2955,2023-12-01,Basic,Monthly,Delhi,26-35,UPI,299,1,Yes,2024-01-01,Technical issues
+C2956,2025-11-11,Standard,Annual,Chennai,26-35,Credit Card,499,1,No,,
+C2957,2023-11-17,Basic,Monthly,Bengaluru,46+,Debit Card,299,6,Yes,2024-05-17,Poor customer service
+C2958,2023-06-01,Standard,Annual,Mumbai,26-35,UPI,499,31,No,,
+C2959,2024-12-02,Premium,Monthly,Bengaluru,46+,Credit Card,799,12,No,,
+C2960,2025-02-19,Premium,Annual,Ranchi,26-35,UPI,799,10,No,,
+C2961,2025-08-20,Basic,Annual,Bengaluru,46+,UPI,299,4,No,,
+C2962,2023-04-07,Basic,Annual,Kolkata,36-45,UPI,299,32,No,,
+C2963,2024-11-14,Standard,Annual,Bengaluru,46+,UPI,499,13,No,,
+C2964,2025-10-23,Standard,Annual,Delhi,18-25,Credit Card,499,1,Yes,2025-11-23,Not using the service
+C2965,2024-08-19,Premium,Annual,Hyderabad,26-35,UPI,799,16,No,,
+C2966,2025-07-08,Standard,Annual,Bengaluru,26-35,Debit Card,499,5,No,,
+C2967,2023-05-09,Premium,Annual,Bengaluru,46+,UPI,799,18,Yes,2024-11-09,Not using the service
+C2968,2023-01-13,Standard,Annual,Hyderabad,36-45,Debit Card,499,35,No,,
+C2969,2023-10-01,Basic,Monthly,Mumbai,36-45,UPI,299,27,No,,
+C2970,2025-08-28,Premium,Monthly,Bengaluru,46+,UPI,799,4,No,,
+C2971,2025-04-30,Basic,Monthly,Hyderabad,36-45,Debit Card,299,2,Yes,2025-06-30,Not using the service
+C2972,2025-02-20,Standard,Monthly,Bengaluru,18-25,Credit Card,499,10,No,,
+C2973,2023-05-25,Standard,Monthly,Mumbai,36-45,Net Banking,499,5,Yes,2023-10-25,Poor customer service
+C2974,2025-09-26,Standard,Annual,Bengaluru,18-25,UPI,499,3,No,,
+C2975,2025-09-28,Standard,Annual,Delhi,26-35,Debit Card,499,3,No,,
+C2976,2024-02-05,Standard,Monthly,Pune,36-45,Credit Card,499,5,Yes,2024-07-05,Price too high
+C2977,2025-10-05,Basic,Annual,Mumbai,36-45,UPI,299,2,No,,
+C2978,2023-09-22,Premium,Annual,Mumbai,36-45,Net Banking,799,25,Yes,2025-10-22,Poor customer service
+C2979,2024-11-11,Standard,Annual,Mumbai,36-45,Debit Card,499,13,No,,
+C2980,2024-06-24,Basic,Annual,Mumbai,46+,Debit Card,299,11,Yes,2025-05-24,Poor customer service
+C2981,2023-11-18,Standard,Annual,Delhi,26-35,UPI,499,25,No,,
+C2982,2023-08-05,Basic,Monthly,Kolkata,36-45,Debit Card,299,9,Yes,2024-05-05,Price too high
+C2983,2025-09-11,Standard,Annual,Chennai,46+,UPI,499,3,No,,
+C2984,2025-06-19,Standard,Annual,Pune,26-35,Credit Card,499,6,No,,
+C2985,2025-04-29,Basic,Monthly,Hyderabad,26-35,UPI,299,6,Yes,2025-10-29,Technical issues
+C2986,2024-01-12,Standard,Monthly,Mumbai,26-35,Debit Card,499,23,No,,
+C2987,2025-02-23,Basic,Monthly,Pune,36-45,Credit Card,299,5,Yes,2025-07-23,Not using the service
+C2988,2025-10-12,Standard,Monthly,Mumbai,18-25,UPI,499,2,No,,
+C2989,2023-05-31,Basic,Monthly,Kolkata,36-45,Debit Card,299,20,Yes,2025-01-31,Price too high
+C2990,2025-04-07,Basic,Annual,Bengaluru,26-35,Debit Card,299,8,No,,
+C2991,2024-10-12,Basic,Monthly,Kolkata,46+,UPI,299,14,No,,
+C2992,2024-05-25,Standard,Annual,Bengaluru,26-35,UPI,499,19,No,,
+C2993,2025-05-20,Premium,Annual,Chennai,18-25,UPI,799,7,No,,
+C2994,2024-10-02,Standard,Monthly,Kolkata,26-35,UPI,499,14,No,,
+C2995,2023-09-04,Premium,Monthly,Delhi,36-45,Credit Card,799,2,Yes,2023-11-04,Found better competitor offer
+C2996,2024-12-22,Standard,Monthly,Hyderabad,26-35,UPI,499,3,Yes,2025-03-22,Poor customer service
+C2997,2023-10-03,Premium,Annual,Bengaluru,26-35,Credit Card,799,26,No,,
+C2998,2024-01-25,Standard,Annual,Mumbai,18-25,Debit Card,499,23,No,,
+C2999,2024-04-21,Premium,Annual,Delhi,36-45,Credit Card,799,20,No,,

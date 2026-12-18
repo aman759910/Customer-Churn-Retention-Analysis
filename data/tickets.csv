@@ -1,0 +1,2720 @@
+ticket_id,customer_id,ticket_date,category,status
+T5001,C1001,2025-08-07,Service Quality,Resolved
+T5002,C1001,2025-08-26,Technical,Resolved
+T5003,C1003,2025-10-18,Service Quality,Resolved
+T5004,C1003,2025-03-22,Billing,Resolved
+T5005,C1004,2025-11-11,Technical,Resolved
+T5006,C1004,2024-06-05,Billing,Resolved
+T5007,C1004,2025-01-22,Other,Resolved
+T5008,C1006,2025-12-30,Technical,Resolved
+T5009,C1006,2025-02-16,Account,Resolved
+T5010,C1010,2025-10-19,Service Quality,Resolved
+T5011,C1013,2025-12-21,Account,Resolved
+T5012,C1013,2025-09-07,Account,Resolved
+T5013,C1013,2025-12-25,Technical,Resolved
+T5014,C1014,2025-06-02,Account,Resolved
+T5015,C1015,2024-10-01,Billing,Resolved
+T5016,C1016,2025-07-13,Account,Resolved
+T5017,C1017,2024-12-17,Service Quality,Resolved
+T5018,C1018,2023-04-24,Billing,Resolved
+T5019,C1019,2025-08-07,Billing,Resolved
+T5020,C1020,2025-08-27,Technical,Resolved
+T5021,C1020,2025-12-14,Account,Resolved
+T5022,C1020,2024-01-29,Technical,Resolved
+T5023,C1021,2025-12-17,Technical,Resolved
+T5024,C1024,2023-12-05,Technical,Resolved
+T5025,C1024,2024-01-23,Technical,Resolved
+T5026,C1025,2025-06-15,Technical,Resolved
+T5027,C1027,2025-09-03,Service Quality,Resolved
+T5028,C1027,2025-04-15,Technical,Resolved
+T5029,C1030,2025-11-28,Technical,Resolved
+T5030,C1031,2025-12-21,Service Quality,Resolved
+T5031,C1031,2025-09-23,Other,Resolved
+T5032,C1032,2025-06-21,Other,Resolved
+T5033,C1032,2025-08-09,Service Quality,Resolved
+T5034,C1032,2025-08-19,Service Quality,Resolved
+T5035,C1032,2024-12-11,Service Quality,Resolved
+T5036,C1035,2025-01-12,Billing,Resolved
+T5037,C1036,2024-10-31,Account,Resolved
+T5038,C1036,2023-07-23,Service Quality,Resolved
+T5039,C1037,2024-07-27,Technical,Resolved
+T5040,C1038,2025-05-25,Service Quality,Resolved
+T5041,C1039,2025-06-11,Service Quality,Resolved
+T5042,C1039,2024-04-19,Technical,Resolved
+T5043,C1039,2024-03-05,Service Quality,Resolved
+T5044,C1040,2025-10-08,Billing,Resolved
+T5045,C1042,2023-06-24,Billing,Resolved
+T5046,C1042,2023-09-08,Service Quality,Resolved
+T5047,C1042,2023-06-24,Billing,Resolved
+T5048,C1043,2025-04-15,Technical,Resolved
+T5049,C1044,2024-11-11,Technical,Resolved
+T5050,C1044,2025-03-31,Other,Resolved
+T5051,C1045,2024-12-18,Service Quality,Resolved
+T5052,C1046,2025-06-22,Billing,Open
+T5053,C1046,2025-07-02,Service Quality,Resolved
+T5054,C1047,2024-09-02,Technical,Resolved
+T5055,C1047,2025-01-30,Billing,Resolved
+T5056,C1047,2023-10-18,Technical,Resolved
+T5057,C1048,2024-11-09,Billing,Resolved
+T5058,C1048,2025-07-14,Account,Resolved
+T5059,C1051,2025-07-01,Billing,Resolved
+T5060,C1051,2025-07-13,Technical,Resolved
+T5061,C1051,2024-08-25,Service Quality,Resolved
+T5062,C1052,2024-06-28,Technical,Resolved
+T5063,C1054,2024-10-02,Service Quality,Resolved
+T5064,C1054,2024-07-19,Technical,Resolved
+T5065,C1055,2025-08-19,Billing,Resolved
+T5066,C1057,2025-07-08,Technical,Resolved
+T5067,C1058,2025-06-26,Technical,Resolved
+T5068,C1058,2025-01-18,Service Quality,Resolved
+T5069,C1058,2025-02-06,Technical,Resolved
+T5070,C1058,2025-01-04,Technical,Resolved
+T5071,C1058,2025-05-16,Billing,Resolved
+T5072,C1059,2024-11-19,Technical,Resolved
+T5073,C1061,2023-09-05,Service Quality,Resolved
+T5074,C1061,2024-11-27,Technical,Resolved
+T5075,C1063,2025-07-30,Service Quality,Resolved
+T5076,C1065,2025-04-29,Billing,Resolved
+T5077,C1065,2025-11-03,Billing,Open
+T5078,C1065,2025-08-23,Technical,Resolved
+T5079,C1066,2024-07-29,Account,Open
+T5080,C1066,2024-07-24,Service Quality,Resolved
+T5081,C1067,2024-10-11,Technical,Resolved
+T5082,C1068,2023-12-25,Technical,Open
+T5083,C1068,2024-07-01,Technical,Resolved
+T5084,C1070,2025-01-26,Technical,Resolved
+T5085,C1070,2025-05-25,Billing,Resolved
+T5086,C1070,2025-06-21,Technical,Resolved
+T5087,C1070,2025-06-23,Technical,Resolved
+T5088,C1071,2025-12-29,Other,Resolved
+T5089,C1071,2025-10-15,Technical,Resolved
+T5090,C1071,2025-12-01,Billing,Open
+T5091,C1071,2025-12-16,Billing,Open
+T5092,C1073,2024-10-06,Billing,Resolved
+T5093,C1074,2025-02-18,Billing,Resolved
+T5094,C1074,2025-08-21,Billing,Resolved
+T5095,C1075,2025-02-27,Technical,Resolved
+T5096,C1075,2024-08-13,Billing,Resolved
+T5097,C1075,2025-01-05,Technical,Resolved
+T5098,C1076,2024-03-27,Technical,Resolved
+T5099,C1076,2024-04-07,Billing,Resolved
+T5100,C1077,2025-11-11,Billing,Resolved
+T5101,C1077,2025-10-19,Technical,Resolved
+T5102,C1078,2023-02-09,Technical,Resolved
+T5103,C1079,2024-07-02,Service Quality,Resolved
+T5104,C1080,2024-06-04,Other,Resolved
+T5105,C1080,2025-04-09,Account,Resolved
+T5106,C1080,2025-01-09,Billing,Resolved
+T5107,C1080,2024-12-10,Technical,Resolved
+T5108,C1080,2024-04-12,Billing,Open
+T5109,C1083,2024-04-16,Technical,Resolved
+T5110,C1083,2024-02-08,Technical,Resolved
+T5111,C1083,2024-04-01,Billing,Resolved
+T5112,C1083,2024-07-11,Technical,Resolved
+T5113,C1083,2024-07-15,Service Quality,Resolved
+T5114,C1084,2023-07-02,Technical,Resolved
+T5115,C1084,2023-10-28,Service Quality,Resolved
+T5116,C1087,2025-02-03,Technical,Resolved
+T5117,C1088,2024-07-25,Technical,Resolved
+T5118,C1088,2024-06-12,Technical,Resolved
+T5119,C1088,2024-07-04,Account,Resolved
+T5120,C1089,2024-10-20,Technical,Resolved
+T5121,C1089,2025-03-03,Account,Resolved
+T5122,C1089,2025-02-14,Service Quality,Resolved
+T5123,C1090,2024-10-10,Technical,Resolved
+T5124,C1091,2024-06-20,Account,Resolved
+T5125,C1097,2025-04-19,Service Quality,Resolved
+T5126,C1097,2025-07-23,Billing,Resolved
+T5127,C1098,2025-11-20,Billing,Resolved
+T5128,C1099,2025-10-04,Account,Resolved
+T5129,C1100,2024-10-04,Technical,Resolved
+T5130,C1103,2024-04-07,Technical,Resolved
+T5131,C1104,2024-08-28,Account,Resolved
+T5132,C1106,2025-03-30,Account,Resolved
+T5133,C1107,2025-08-26,Account,Resolved
+T5134,C1107,2024-09-19,Technical,Resolved
+T5135,C1108,2025-11-29,Billing,Resolved
+T5136,C1108,2025-12-25,Technical,Resolved
+T5137,C1109,2024-06-07,Service Quality,Resolved
+T5138,C1110,2024-05-26,Service Quality,Open
+T5139,C1111,2025-07-22,Account,Resolved
+T5140,C1111,2025-11-20,Service Quality,Resolved
+T5141,C1111,2025-03-21,Billing,Open
+T5142,C1113,2024-10-02,Account,Resolved
+T5143,C1113,2025-05-29,Technical,Resolved
+T5144,C1113,2025-06-09,Service Quality,Resolved
+T5145,C1114,2025-10-24,Billing,Resolved
+T5146,C1115,2024-11-21,Account,Resolved
+T5147,C1119,2025-06-20,Service Quality,Resolved
+T5148,C1119,2025-06-15,Account,Resolved
+T5149,C1119,2025-09-02,Other,Resolved
+T5150,C1122,2025-03-16,Technical,Resolved
+T5151,C1122,2025-04-09,Technical,Resolved
+T5152,C1124,2025-04-25,Billing,Resolved
+T5153,C1124,2025-10-19,Technical,Resolved
+T5154,C1124,2025-09-26,Billing,Resolved
+T5155,C1126,2024-06-25,Billing,Resolved
+T5156,C1126,2024-11-05,Technical,Resolved
+T5157,C1126,2024-06-22,Technical,Resolved
+T5158,C1127,2024-01-23,Service Quality,Resolved
+T5159,C1127,2023-11-17,Other,Resolved
+T5160,C1128,2025-05-03,Billing,Resolved
+T5161,C1128,2023-11-08,Billing,Resolved
+T5162,C1130,2024-08-06,Technical,Open
+T5163,C1131,2025-11-24,Service Quality,Resolved
+T5164,C1131,2025-11-30,Other,Resolved
+T5165,C1132,2025-07-01,Service Quality,Resolved
+T5166,C1132,2025-12-27,Technical,Resolved
+T5167,C1132,2024-12-26,Technical,Resolved
+T5168,C1133,2023-07-10,Billing,Resolved
+T5169,C1133,2023-04-18,Account,Resolved
+T5170,C1133,2023-07-01,Technical,Resolved
+T5171,C1134,2023-10-25,Technical,Resolved
+T5172,C1135,2024-04-13,Technical,Resolved
+T5173,C1137,2025-04-18,Technical,Resolved
+T5174,C1138,2025-08-14,Technical,Resolved
+T5175,C1138,2025-12-28,Service Quality,Open
+T5176,C1139,2024-07-25,Technical,Resolved
+T5177,C1139,2024-11-22,Billing,Resolved
+T5178,C1140,2024-11-16,Billing,Resolved
+T5179,C1140,2024-10-06,Other,Resolved
+T5180,C1140,2024-04-11,Service Quality,Resolved
+T5181,C1141,2024-10-10,Billing,Resolved
+T5182,C1143,2024-09-03,Billing,Resolved
+T5183,C1143,2024-08-08,Technical,Resolved
+T5184,C1144,2023-08-15,Technical,Resolved
+T5185,C1144,2023-07-23,Billing,Resolved
+T5186,C1144,2023-08-05,Billing,Resolved
+T5187,C1146,2024-10-02,Technical,Resolved
+T5188,C1146,2024-08-22,Technical,Open
+T5189,C1146,2024-10-02,Account,Resolved
+T5190,C1149,2025-11-05,Account,Resolved
+T5191,C1150,2025-11-24,Technical,Resolved
+T5192,C1153,2025-09-16,Technical,Resolved
+T5193,C1153,2024-04-09,Technical,Resolved
+T5194,C1157,2025-09-28,Service Quality,Resolved
+T5195,C1159,2025-02-07,Billing,Resolved
+T5196,C1159,2023-12-25,Service Quality,Resolved
+T5197,C1160,2025-11-16,Account,Resolved
+T5198,C1160,2025-12-10,Other,Resolved
+T5199,C1160,2025-11-11,Technical,Resolved
+T5200,C1160,2025-12-16,Technical,Resolved
+T5201,C1160,2025-11-25,Account,Resolved
+T5202,C1160,2025-12-21,Billing,Resolved
+T5203,C1161,2024-02-19,Technical,Resolved
+T5204,C1162,2024-09-17,Billing,Resolved
+T5205,C1163,2025-09-13,Other,Resolved
+T5206,C1163,2024-12-24,Billing,Resolved
+T5207,C1164,2023-07-06,Billing,Resolved
+T5208,C1165,2024-06-25,Billing,Resolved
+T5209,C1167,2023-06-22,Billing,Resolved
+T5210,C1168,2024-06-27,Account,Resolved
+T5211,C1169,2024-07-16,Other,Resolved
+T5212,C1169,2024-04-15,Billing,Resolved
+T5213,C1169,2025-11-28,Service Quality,Resolved
+T5214,C1171,2025-04-29,Technical,Resolved
+T5215,C1172,2025-12-24,Account,Resolved
+T5216,C1172,2025-11-06,Billing,Open
+T5217,C1173,2024-10-31,Service Quality,Resolved
+T5218,C1174,2024-08-27,Technical,Resolved
+T5219,C1174,2024-09-22,Technical,Resolved
+T5220,C1175,2024-12-17,Technical,Resolved
+T5221,C1175,2025-01-18,Service Quality,Resolved
+T5222,C1175,2024-12-16,Technical,Resolved
+T5223,C1175,2024-10-07,Billing,Resolved
+T5224,C1175,2024-11-17,Billing,Resolved
+T5225,C1175,2025-01-19,Billing,Resolved
+T5226,C1175,2025-01-22,Service Quality,Open
+T5227,C1176,2025-02-19,Technical,Resolved
+T5228,C1176,2025-02-16,Service Quality,Resolved
+T5229,C1176,2025-09-23,Billing,Resolved
+T5230,C1176,2024-12-14,Technical,Resolved
+T5231,C1177,2025-07-22,Technical,Resolved
+T5232,C1177,2025-08-08,Other,Resolved
+T5233,C1177,2024-12-24,Service Quality,Resolved
+T5234,C1178,2025-05-22,Technical,Resolved
+T5235,C1178,2024-10-03,Billing,Resolved
+T5236,C1178,2025-03-01,Billing,Resolved
+T5237,C1178,2025-04-25,Service Quality,Resolved
+T5238,C1178,2025-06-08,Service Quality,Resolved
+T5239,C1178,2025-04-08,Service Quality,Resolved
+T5240,C1179,2025-09-14,Service Quality,Resolved
+T5241,C1181,2025-09-21,Service Quality,Resolved
+T5242,C1183,2023-08-09,Technical,Resolved
+T5243,C1185,2025-12-22,Technical,Resolved
+T5244,C1186,2024-09-19,Technical,Resolved
+T5245,C1187,2025-06-04,Service Quality,Resolved
+T5246,C1188,2025-09-23,Account,Resolved
+T5247,C1188,2024-11-25,Account,Resolved
+T5248,C1188,2025-12-14,Technical,Resolved
+T5249,C1189,2025-07-30,Account,Resolved
+T5250,C1190,2025-07-29,Billing,Open
+T5251,C1190,2023-11-19,Billing,Resolved
+T5252,C1191,2025-11-29,Technical,Resolved
+T5253,C1192,2023-06-21,Account,Resolved
+T5254,C1193,2024-10-15,Billing,Resolved
+T5255,C1194,2025-06-17,Account,Resolved
+T5256,C1194,2025-05-31,Technical,Resolved
+T5257,C1194,2025-06-06,Billing,Resolved
+T5258,C1196,2025-12-01,Service Quality,Resolved
+T5259,C1197,2023-11-30,Technical,Resolved
+T5260,C1198,2025-05-24,Billing,Resolved
+T5261,C1199,2025-10-08,Technical,Resolved
+T5262,C1199,2025-01-23,Other,Resolved
+T5263,C1199,2025-05-26,Other,Resolved
+T5264,C1202,2024-07-16,Technical,Resolved
+T5265,C1202,2024-05-24,Billing,Resolved
+T5266,C1202,2024-10-02,Billing,Resolved
+T5267,C1202,2024-09-16,Technical,Resolved
+T5268,C1202,2025-02-18,Account,Resolved
+T5269,C1203,2023-09-15,Technical,Resolved
+T5270,C1203,2025-12-07,Technical,Resolved
+T5271,C1206,2023-06-11,Technical,Resolved
+T5272,C1207,2024-04-28,Billing,Resolved
+T5273,C1209,2025-12-09,Other,Resolved
+T5274,C1210,2025-11-13,Service Quality,Resolved
+T5275,C1211,2025-09-12,Service Quality,Resolved
+T5276,C1212,2025-01-03,Service Quality,Resolved
+T5277,C1214,2025-12-12,Billing,Resolved
+T5278,C1215,2025-09-09,Technical,Resolved
+T5279,C1217,2024-11-18,Billing,Open
+T5280,C1217,2024-11-27,Technical,Resolved
+T5281,C1217,2024-11-02,Billing,Resolved
+T5282,C1218,2025-11-22,Other,Resolved
+T5283,C1219,2024-02-06,Service Quality,Resolved
+T5284,C1219,2024-11-04,Billing,Resolved
+T5285,C1219,2024-01-27,Account,Resolved
+T5286,C1219,2024-05-31,Service Quality,Resolved
+T5287,C1221,2025-11-17,Technical,Resolved
+T5288,C1221,2025-05-03,Billing,Resolved
+T5289,C1221,2025-02-07,Billing,Resolved
+T5290,C1221,2025-06-26,Account,Resolved
+T5291,C1222,2024-11-30,Billing,Resolved
+T5292,C1222,2025-05-20,Technical,Resolved
+T5293,C1223,2025-09-14,Billing,Resolved
+T5294,C1224,2025-12-01,Account,Resolved
+T5295,C1226,2025-06-12,Service Quality,Resolved
+T5296,C1229,2023-12-18,Account,Resolved
+T5297,C1229,2023-11-25,Technical,Resolved
+T5298,C1229,2023-12-03,Billing,Resolved
+T5299,C1229,2023-12-17,Other,Open
+T5300,C1229,2023-11-14,Billing,Resolved
+T5301,C1230,2024-06-27,Billing,Resolved
+T5302,C1234,2025-10-07,Service Quality,Resolved
+T5303,C1236,2024-04-05,Billing,Resolved
+T5304,C1236,2024-05-05,Service Quality,Resolved
+T5305,C1236,2024-03-30,Service Quality,Resolved
+T5306,C1237,2023-12-05,Technical,Resolved
+T5307,C1237,2023-11-25,Account,Resolved
+T5308,C1238,2025-12-17,Billing,Resolved
+T5309,C1238,2025-10-05,Billing,Resolved
+T5310,C1239,2025-06-09,Technical,Resolved
+T5311,C1240,2025-12-17,Billing,Resolved
+T5312,C1240,2025-12-08,Technical,Resolved
+T5313,C1240,2025-12-19,Billing,Resolved
+T5314,C1241,2025-01-13,Technical,Resolved
+T5315,C1241,2025-03-07,Account,Resolved
+T5316,C1241,2025-01-13,Service Quality,Resolved
+T5317,C1242,2025-12-09,Service Quality,Resolved
+T5318,C1244,2025-05-07,Technical,Resolved
+T5319,C1245,2024-12-06,Billing,Resolved
+T5320,C1245,2024-09-20,Billing,Resolved
+T5321,C1245,2024-10-31,Technical,Resolved
+T5322,C1246,2025-08-18,Account,Resolved
+T5323,C1248,2025-08-23,Billing,Resolved
+T5324,C1248,2025-07-11,Other,Resolved
+T5325,C1251,2023-11-08,Billing,Resolved
+T5326,C1252,2024-09-16,Account,Resolved
+T5327,C1253,2025-02-26,Technical,Resolved
+T5328,C1255,2025-08-18,Account,Resolved
+T5329,C1256,2024-06-25,Technical,Resolved
+T5330,C1259,2025-04-24,Billing,Resolved
+T5331,C1260,2024-01-01,Billing,Resolved
+T5332,C1260,2024-04-01,Service Quality,Resolved
+T5333,C1261,2025-11-11,Billing,Resolved
+T5334,C1261,2025-11-05,Billing,Resolved
+T5335,C1264,2024-08-29,Technical,Resolved
+T5336,C1264,2024-08-02,Technical,Open
+T5337,C1264,2024-10-15,Technical,Resolved
+T5338,C1265,2025-03-08,Account,Resolved
+T5339,C1265,2025-10-02,Service Quality,Resolved
+T5340,C1266,2025-02-20,Technical,Resolved
+T5341,C1266,2024-12-30,Account,Resolved
+T5342,C1267,2025-10-03,Billing,Resolved
+T5343,C1268,2024-02-28,Billing,Resolved
+T5344,C1271,2025-07-14,Technical,Resolved
+T5345,C1271,2024-12-15,Billing,Resolved
+T5346,C1273,2025-09-02,Technical,Resolved
+T5347,C1274,2025-10-16,Other,Resolved
+T5348,C1275,2025-09-14,Technical,Resolved
+T5349,C1276,2025-10-01,Billing,Resolved
+T5350,C1276,2025-10-15,Technical,Open
+T5351,C1276,2025-10-22,Technical,Resolved
+T5352,C1277,2024-03-19,Service Quality,Resolved
+T5353,C1277,2024-02-29,Billing,Resolved
+T5354,C1278,2025-04-01,Billing,Resolved
+T5355,C1279,2025-06-23,Billing,Resolved
+T5356,C1279,2025-09-12,Technical,Resolved
+T5357,C1280,2025-01-29,Billing,Resolved
+T5358,C1280,2025-10-04,Billing,Resolved
+T5359,C1283,2024-11-26,Billing,Resolved
+T5360,C1284,2025-02-22,Service Quality,Resolved
+T5361,C1284,2025-12-25,Billing,Resolved
+T5362,C1285,2024-01-18,Service Quality,Resolved
+T5363,C1285,2024-02-09,Service Quality,Resolved
+T5364,C1285,2025-02-22,Technical,Resolved
+T5365,C1285,2025-11-13,Billing,Resolved
+T5366,C1286,2023-07-17,Billing,Resolved
+T5367,C1286,2023-05-27,Other,Resolved
+T5368,C1286,2023-06-17,Billing,Resolved
+T5369,C1287,2024-07-20,Technical,Resolved
+T5370,C1288,2024-03-03,Technical,Resolved
+T5371,C1288,2024-11-13,Technical,Resolved
+T5372,C1288,2024-02-11,Billing,Resolved
+T5373,C1289,2025-12-23,Service Quality,Resolved
+T5374,C1289,2025-11-11,Service Quality,Open
+T5375,C1289,2025-11-09,Technical,Resolved
+T5376,C1290,2023-10-14,Technical,Resolved
+T5377,C1290,2024-12-17,Service Quality,Resolved
+T5378,C1290,2024-01-11,Billing,Resolved
+T5379,C1290,2025-10-09,Technical,Resolved
+T5380,C1290,2024-09-25,Billing,Resolved
+T5381,C1290,2025-10-26,Billing,Open
+T5382,C1291,2025-09-04,Technical,Resolved
+T5383,C1291,2025-05-27,Account,Resolved
+T5384,C1292,2025-05-29,Technical,Resolved
+T5385,C1293,2025-06-22,Billing,Resolved
+T5386,C1293,2025-06-16,Technical,Resolved
+T5387,C1293,2023-07-10,Technical,Resolved
+T5388,C1293,2025-01-24,Other,Resolved
+T5389,C1293,2023-07-17,Technical,Resolved
+T5390,C1295,2024-10-06,Account,Resolved
+T5391,C1296,2025-02-24,Account,Resolved
+T5392,C1296,2025-02-10,Technical,Resolved
+T5393,C1297,2023-09-13,Service Quality,Resolved
+T5394,C1297,2023-04-24,Billing,Resolved
+T5395,C1299,2025-08-30,Billing,Resolved
+T5396,C1300,2023-04-25,Other,Resolved
+T5397,C1300,2023-03-08,Technical,Resolved
+T5398,C1300,2023-03-22,Other,Resolved
+T5399,C1301,2025-12-11,Billing,Resolved
+T5400,C1301,2025-12-14,Technical,Resolved
+T5401,C1301,2025-12-28,Billing,Resolved
+T5402,C1301,2025-11-24,Billing,Resolved
+T5403,C1301,2025-10-01,Technical,Resolved
+T5404,C1301,2025-11-20,Technical,Resolved
+T5405,C1303,2025-03-29,Technical,Open
+T5406,C1303,2024-08-03,Service Quality,Resolved
+T5407,C1304,2024-04-17,Account,Resolved
+T5408,C1305,2025-01-24,Technical,Resolved
+T5409,C1305,2025-11-19,Billing,Resolved
+T5410,C1307,2025-12-13,Billing,Resolved
+T5411,C1308,2025-09-13,Service Quality,Resolved
+T5412,C1309,2025-11-27,Technical,Resolved
+T5413,C1310,2023-09-04,Billing,Resolved
+T5414,C1310,2023-08-27,Service Quality,Resolved
+T5415,C1311,2023-05-28,Technical,Resolved
+T5416,C1311,2023-06-14,Service Quality,Resolved
+T5417,C1312,2024-11-16,Technical,Resolved
+T5418,C1312,2025-01-01,Account,Resolved
+T5419,C1313,2025-07-15,Account,Resolved
+T5420,C1313,2025-10-24,Technical,Open
+T5421,C1314,2024-07-14,Technical,Resolved
+T5422,C1314,2024-02-27,Billing,Resolved
+T5423,C1314,2024-02-11,Account,Resolved
+T5424,C1314,2024-05-23,Technical,Resolved
+T5425,C1316,2025-02-27,Billing,Resolved
+T5426,C1317,2025-03-26,Service Quality,Resolved
+T5427,C1318,2025-02-12,Billing,Resolved
+T5428,C1318,2025-06-15,Billing,Resolved
+T5429,C1318,2025-07-12,Account,Resolved
+T5430,C1318,2025-11-23,Technical,Resolved
+T5431,C1318,2025-10-23,Technical,Open
+T5432,C1318,2025-07-25,Technical,Open
+T5433,C1318,2025-05-08,Technical,Open
+T5434,C1320,2025-08-25,Technical,Resolved
+T5435,C1321,2025-09-01,Service Quality,Open
+T5436,C1321,2025-12-08,Billing,Resolved
+T5437,C1322,2024-02-24,Billing,Open
+T5438,C1323,2024-06-11,Technical,Resolved
+T5439,C1323,2024-06-01,Technical,Resolved
+T5440,C1323,2025-03-08,Account,Resolved
+T5441,C1323,2025-01-01,Billing,Resolved
+T5442,C1324,2025-04-12,Billing,Resolved
+T5443,C1325,2025-10-17,Account,Resolved
+T5444,C1326,2024-08-14,Technical,Resolved
+T5445,C1327,2025-05-11,Service Quality,Resolved
+T5446,C1328,2025-06-03,Service Quality,Resolved
+T5447,C1329,2025-04-11,Billing,Resolved
+T5448,C1329,2024-08-18,Billing,Resolved
+T5449,C1330,2023-12-10,Service Quality,Open
+T5450,C1330,2023-08-21,Technical,Open
+T5451,C1330,2023-10-19,Service Quality,Resolved
+T5452,C1331,2025-03-02,Billing,Resolved
+T5453,C1332,2025-07-03,Other,Resolved
+T5454,C1332,2025-04-19,Account,Resolved
+T5455,C1332,2025-06-25,Billing,Open
+T5456,C1332,2025-08-12,Other,Resolved
+T5457,C1333,2025-10-28,Other,Resolved
+T5458,C1334,2025-05-16,Technical,Resolved
+T5459,C1334,2025-04-24,Technical,Resolved
+T5460,C1335,2023-08-21,Billing,Resolved
+T5461,C1335,2025-10-28,Technical,Resolved
+T5462,C1337,2023-07-12,Technical,Open
+T5463,C1337,2023-05-09,Service Quality,Resolved
+T5464,C1337,2023-06-02,Service Quality,Resolved
+T5465,C1337,2023-06-10,Service Quality,Resolved
+T5466,C1337,2023-05-28,Billing,Resolved
+T5467,C1338,2025-04-14,Account,Resolved
+T5468,C1338,2025-02-06,Billing,Resolved
+T5469,C1339,2025-08-30,Billing,Resolved
+T5470,C1339,2025-07-04,Technical,Resolved
+T5471,C1340,2024-06-25,Technical,Resolved
+T5472,C1341,2024-04-07,Technical,Resolved
+T5473,C1342,2023-08-04,Billing,Resolved
+T5474,C1343,2024-01-06,Technical,Resolved
+T5475,C1343,2024-01-18,Account,Resolved
+T5476,C1343,2024-01-05,Account,Resolved
+T5477,C1343,2024-01-19,Billing,Resolved
+T5478,C1343,2024-01-04,Billing,Resolved
+T5479,C1344,2024-10-06,Service Quality,Resolved
+T5480,C1344,2024-09-01,Technical,Resolved
+T5481,C1346,2025-08-05,Billing,Resolved
+T5482,C1346,2025-07-30,Billing,Resolved
+T5483,C1346,2025-12-06,Technical,Resolved
+T5484,C1347,2025-11-06,Service Quality,Resolved
+T5485,C1347,2025-12-24,Service Quality,Resolved
+T5486,C1348,2024-07-19,Technical,Resolved
+T5487,C1349,2025-10-16,Account,Resolved
+T5488,C1350,2024-10-25,Service Quality,Resolved
+T5489,C1350,2025-04-02,Billing,Resolved
+T5490,C1353,2025-11-16,Technical,Resolved
+T5491,C1354,2024-03-23,Service Quality,Resolved
+T5492,C1354,2024-03-02,Billing,Resolved
+T5493,C1355,2024-03-30,Technical,Resolved
+T5494,C1355,2025-10-17,Billing,Resolved
+T5495,C1356,2025-04-02,Billing,Resolved
+T5496,C1356,2024-12-15,Billing,Resolved
+T5497,C1357,2025-10-07,Service Quality,Resolved
+T5498,C1360,2024-06-08,Service Quality,Resolved
+T5499,C1360,2024-07-10,Other,Resolved
+T5500,C1360,2024-05-24,Technical,Resolved
+T5501,C1360,2024-06-17,Technical,Resolved
+T5502,C1362,2023-11-09,Technical,Resolved
+T5503,C1362,2025-08-02,Billing,Resolved
+T5504,C1362,2024-07-06,Technical,Open
+T5505,C1362,2025-02-10,Account,Resolved
+T5506,C1362,2025-07-01,Technical,Resolved
+T5507,C1362,2024-05-10,Technical,Resolved
+T5508,C1362,2025-05-04,Account,Resolved
+T5509,C1363,2025-06-01,Billing,Resolved
+T5510,C1363,2025-05-05,Billing,Open
+T5511,C1364,2023-11-03,Other,Resolved
+T5512,C1364,2023-12-24,Other,Resolved
+T5513,C1366,2024-01-21,Other,Resolved
+T5514,C1367,2025-11-11,Billing,Resolved
+T5515,C1367,2025-11-21,Account,Resolved
+T5516,C1367,2025-12-06,Service Quality,Resolved
+T5517,C1367,2025-12-04,Technical,Resolved
+T5518,C1368,2025-04-13,Service Quality,Resolved
+T5519,C1369,2024-01-18,Billing,Resolved
+T5520,C1369,2023-11-26,Billing,Resolved
+T5521,C1372,2024-09-14,Technical,Resolved
+T5522,C1373,2025-10-28,Billing,Resolved
+T5523,C1374,2025-01-06,Billing,Resolved
+T5524,C1374,2025-11-19,Technical,Resolved
+T5525,C1376,2023-12-14,Technical,Resolved
+T5526,C1376,2024-03-21,Service Quality,Open
+T5527,C1377,2025-01-02,Service Quality,Resolved
+T5528,C1378,2024-03-21,Other,Resolved
+T5529,C1378,2024-07-03,Account,Open
+T5530,C1379,2025-02-25,Technical,Resolved
+T5531,C1379,2024-10-04,Account,Resolved
+T5532,C1379,2025-08-12,Billing,Resolved
+T5533,C1379,2025-10-31,Billing,Resolved
+T5534,C1380,2024-08-07,Technical,Resolved
+T5535,C1382,2025-11-13,Technical,Resolved
+T5536,C1384,2023-04-12,Other,Resolved
+T5537,C1385,2025-12-05,Billing,Resolved
+T5538,C1387,2025-07-04,Other,Resolved
+T5539,C1389,2025-04-19,Account,Resolved
+T5540,C1389,2025-06-17,Account,Resolved
+T5541,C1390,2023-03-04,Technical,Resolved
+T5542,C1390,2023-02-27,Account,Resolved
+T5543,C1392,2024-11-18,Account,Resolved
+T5544,C1392,2024-07-08,Service Quality,Resolved
+T5545,C1392,2025-01-13,Technical,Resolved
+T5546,C1394,2025-11-22,Technical,Resolved
+T5547,C1394,2024-10-07,Billing,Resolved
+T5548,C1396,2025-11-06,Technical,Resolved
+T5549,C1397,2024-10-22,Other,Open
+T5550,C1398,2025-12-16,Billing,Resolved
+T5551,C1399,2024-02-20,Technical,Resolved
+T5552,C1399,2025-08-01,Billing,Resolved
+T5553,C1400,2025-09-01,Technical,Resolved
+T5554,C1400,2025-12-07,Technical,Resolved
+T5555,C1402,2025-05-12,Service Quality,Resolved
+T5556,C1402,2025-06-16,Billing,Resolved
+T5557,C1402,2025-09-13,Billing,Resolved
+T5558,C1403,2025-10-02,Technical,Resolved
+T5559,C1403,2025-05-06,Service Quality,Open
+T5560,C1403,2025-11-17,Billing,Resolved
+T5561,C1404,2025-08-03,Billing,Open
+T5562,C1405,2023-10-10,Billing,Resolved
+T5563,C1405,2024-06-30,Technical,Resolved
+T5564,C1406,2025-10-08,Service Quality,Open
+T5565,C1406,2025-11-13,Billing,Resolved
+T5566,C1407,2025-10-05,Technical,Resolved
+T5567,C1407,2025-06-30,Account,Resolved
+T5568,C1407,2025-09-23,Billing,Resolved
+T5569,C1408,2025-06-24,Technical,Resolved
+T5570,C1408,2025-05-20,Service Quality,Resolved
+T5571,C1409,2025-04-15,Billing,Resolved
+T5572,C1409,2025-08-13,Billing,Open
+T5573,C1411,2025-05-13,Other,Resolved
+T5574,C1411,2025-08-08,Technical,Resolved
+T5575,C1413,2023-12-20,Service Quality,Resolved
+T5576,C1415,2024-03-24,Account,Resolved
+T5577,C1415,2024-05-22,Technical,Resolved
+T5578,C1415,2023-09-06,Service Quality,Resolved
+T5579,C1416,2025-08-11,Billing,Resolved
+T5580,C1419,2025-08-31,Service Quality,Resolved
+T5581,C1422,2024-11-27,Account,Resolved
+T5582,C1423,2025-11-23,Technical,Resolved
+T5583,C1423,2025-10-09,Account,Resolved
+T5584,C1424,2024-04-03,Service Quality,Resolved
+T5585,C1424,2023-12-31,Other,Resolved
+T5586,C1424,2024-09-19,Technical,Resolved
+T5587,C1425,2024-07-15,Service Quality,Resolved
+T5588,C1425,2024-05-02,Other,Open
+T5589,C1425,2025-02-15,Billing,Resolved
+T5590,C1427,2024-05-15,Billing,Resolved
+T5591,C1428,2025-02-23,Service Quality,Resolved
+T5592,C1428,2025-03-02,Technical,Resolved
+T5593,C1428,2025-01-29,Technical,Resolved
+T5594,C1428,2025-02-23,Technical,Resolved
+T5595,C1428,2025-02-18,Technical,Resolved
+T5596,C1429,2025-07-10,Billing,Resolved
+T5597,C1429,2025-05-11,Billing,Resolved
+T5598,C1430,2025-03-09,Account,Resolved
+T5599,C1432,2024-02-21,Billing,Resolved
+T5600,C1434,2024-05-21,Service Quality,Resolved
+T5601,C1434,2024-12-11,Service Quality,Resolved
+T5602,C1434,2025-11-01,Service Quality,Resolved
+T5603,C1435,2025-10-11,Technical,Resolved
+T5604,C1436,2024-05-14,Account,Open
+T5605,C1436,2024-05-24,Other,Resolved
+T5606,C1436,2024-05-31,Technical,Resolved
+T5607,C1437,2024-09-23,Service Quality,Resolved
+T5608,C1440,2023-06-03,Technical,Resolved
+T5609,C1440,2023-06-30,Technical,Resolved
+T5610,C1441,2024-06-22,Service Quality,Resolved
+T5611,C1442,2025-04-29,Technical,Resolved
+T5612,C1443,2024-12-29,Technical,Resolved
+T5613,C1444,2024-03-01,Billing,Resolved
+T5614,C1444,2024-03-22,Billing,Resolved
+T5615,C1447,2024-12-28,Billing,Resolved
+T5616,C1448,2025-08-31,Technical,Resolved
+T5617,C1449,2025-03-07,Account,Resolved
+T5618,C1449,2024-04-06,Account,Open
+T5619,C1450,2025-05-15,Service Quality,Resolved
+T5620,C1450,2025-07-28,Service Quality,Resolved
+T5621,C1450,2024-07-12,Technical,Resolved
+T5622,C1452,2024-11-05,Service Quality,Resolved
+T5623,C1454,2024-01-01,Billing,Resolved
+T5624,C1454,2023-11-10,Technical,Resolved
+T5625,C1454,2025-05-08,Service Quality,Resolved
+T5626,C1454,2023-10-26,Billing,Resolved
+T5627,C1454,2024-06-03,Account,Open
+T5628,C1455,2025-11-27,Technical,Resolved
+T5629,C1456,2023-10-06,Service Quality,Resolved
+T5630,C1458,2024-07-10,Account,Resolved
+T5631,C1458,2025-03-13,Technical,Resolved
+T5632,C1458,2025-12-23,Billing,Resolved
+T5633,C1458,2024-03-13,Other,Resolved
+T5634,C1459,2025-10-27,Technical,Resolved
+T5635,C1461,2023-04-22,Technical,Resolved
+T5636,C1463,2023-12-15,Account,Resolved
+T5637,C1464,2025-07-13,Service Quality,Resolved
+T5638,C1464,2025-10-29,Service Quality,Resolved
+T5639,C1465,2025-11-11,Technical,Resolved
+T5640,C1466,2024-08-17,Service Quality,Resolved
+T5641,C1466,2024-09-02,Billing,Resolved
+T5642,C1468,2025-12-30,Technical,Resolved
+T5643,C1468,2025-10-04,Billing,Resolved
+T5644,C1468,2025-04-28,Service Quality,Resolved
+T5645,C1468,2025-04-19,Service Quality,Resolved
+T5646,C1468,2025-04-07,Account,Resolved
+T5647,C1468,2025-02-16,Billing,Resolved
+T5648,C1468,2025-07-08,Service Quality,Resolved
+T5649,C1468,2025-08-10,Technical,Resolved
+T5650,C1470,2024-09-10,Billing,Resolved
+T5651,C1471,2024-02-14,Service Quality,Resolved
+T5652,C1471,2024-02-23,Billing,Resolved
+T5653,C1471,2024-01-29,Other,Resolved
+T5654,C1472,2024-07-18,Account,Resolved
+T5655,C1474,2025-07-04,Technical,Resolved
+T5656,C1474,2025-12-17,Account,Resolved
+T5657,C1474,2025-11-01,Technical,Resolved
+T5658,C1475,2025-10-21,Billing,Resolved
+T5659,C1476,2025-07-10,Technical,Resolved
+T5660,C1477,2024-06-10,Service Quality,Resolved
+T5661,C1477,2024-07-23,Billing,Open
+T5662,C1477,2024-12-19,Technical,Resolved
+T5663,C1477,2024-12-12,Service Quality,Resolved
+T5664,C1479,2024-06-01,Billing,Resolved
+T5665,C1480,2025-02-25,Billing,Resolved
+T5666,C1480,2025-03-27,Billing,Resolved
+T5667,C1480,2024-12-27,Technical,Resolved
+T5668,C1482,2025-12-27,Billing,Resolved
+T5669,C1482,2023-11-13,Billing,Open
+T5670,C1482,2024-10-15,Account,Resolved
+T5671,C1483,2025-12-23,Service Quality,Resolved
+T5672,C1484,2025-11-30,Service Quality,Resolved
+T5673,C1486,2023-11-07,Service Quality,Open
+T5674,C1486,2024-07-17,Technical,Resolved
+T5675,C1487,2024-06-02,Account,Resolved
+T5676,C1488,2024-09-18,Account,Resolved
+T5677,C1488,2025-07-29,Billing,Resolved
+T5678,C1488,2024-11-04,Account,Resolved
+T5679,C1488,2024-08-29,Billing,Resolved
+T5680,C1489,2023-09-13,Billing,Open
+T5681,C1489,2023-06-05,Technical,Resolved
+T5682,C1489,2023-06-19,Other,Resolved
+T5683,C1490,2024-07-30,Technical,Resolved
+T5684,C1491,2024-06-02,Account,Resolved
+T5685,C1491,2025-10-27,Service Quality,Resolved
+T5686,C1491,2023-07-15,Technical,Resolved
+T5687,C1491,2024-01-22,Account,Resolved
+T5688,C1493,2024-09-24,Technical,Resolved
+T5689,C1493,2025-05-24,Billing,Resolved
+T5690,C1493,2024-09-11,Billing,Resolved
+T5691,C1494,2024-02-28,Technical,Resolved
+T5692,C1494,2025-03-28,Technical,Open
+T5693,C1495,2024-02-12,Technical,Resolved
+T5694,C1495,2025-09-23,Technical,Resolved
+T5695,C1497,2023-05-10,Billing,Resolved
+T5696,C1498,2023-09-20,Billing,Resolved
+T5697,C1499,2023-10-02,Billing,Resolved
+T5698,C1500,2025-07-26,Billing,Resolved
+T5699,C1500,2025-07-20,Technical,Resolved
+T5700,C1503,2023-07-21,Billing,Resolved
+T5701,C1503,2024-02-15,Billing,Resolved
+T5702,C1503,2024-02-11,Other,Resolved
+T5703,C1503,2024-06-05,Service Quality,Resolved
+T5704,C1504,2025-02-18,Billing,Resolved
+T5705,C1505,2023-06-10,Other,Resolved
+T5706,C1505,2023-04-30,Account,Open
+T5707,C1505,2023-06-07,Billing,Resolved
+T5708,C1506,2024-06-22,Billing,Resolved
+T5709,C1510,2025-08-22,Technical,Resolved
+T5710,C1511,2025-06-15,Technical,Resolved
+T5711,C1512,2025-01-18,Service Quality,Resolved
+T5712,C1513,2024-02-11,Technical,Resolved
+T5713,C1513,2024-01-18,Technical,Resolved
+T5714,C1515,2025-11-23,Billing,Resolved
+T5715,C1515,2025-12-30,Service Quality,Resolved
+T5716,C1516,2025-12-06,Billing,Resolved
+T5717,C1517,2025-11-17,Account,Resolved
+T5718,C1517,2025-12-04,Service Quality,Resolved
+T5719,C1517,2025-11-29,Technical,Resolved
+T5720,C1517,2025-12-01,Billing,Resolved
+T5721,C1517,2025-12-09,Billing,Resolved
+T5722,C1517,2025-11-08,Technical,Resolved
+T5723,C1517,2025-11-15,Service Quality,Resolved
+T5724,C1518,2024-05-25,Technical,Resolved
+T5725,C1519,2024-11-02,Billing,Resolved
+T5726,C1519,2024-08-21,Account,Resolved
+T5727,C1519,2024-10-05,Account,Resolved
+T5728,C1519,2024-12-02,Service Quality,Resolved
+T5729,C1519,2024-11-21,Technical,Resolved
+T5730,C1519,2024-11-02,Billing,Resolved
+T5731,C1519,2024-11-22,Billing,Resolved
+T5732,C1519,2024-09-30,Billing,Resolved
+T5733,C1520,2023-09-24,Billing,Resolved
+T5734,C1521,2025-12-14,Service Quality,Open
+T5735,C1521,2025-12-29,Technical,Resolved
+T5736,C1521,2025-11-28,Billing,Resolved
+T5737,C1521,2025-12-07,Account,Resolved
+T5738,C1521,2025-11-26,Billing,Resolved
+T5739,C1522,2025-08-22,Technical,Resolved
+T5740,C1523,2024-09-14,Technical,Resolved
+T5741,C1524,2024-02-22,Service Quality,Resolved
+T5742,C1524,2024-11-27,Service Quality,Resolved
+T5743,C1524,2025-11-08,Service Quality,Resolved
+T5744,C1524,2025-01-12,Technical,Resolved
+T5745,C1528,2025-10-25,Service Quality,Resolved
+T5746,C1529,2025-10-18,Account,Resolved
+T5747,C1529,2025-02-15,Technical,Resolved
+T5748,C1530,2025-09-29,Billing,Resolved
+T5749,C1530,2025-06-04,Service Quality,Resolved
+T5750,C1531,2024-12-07,Other,Resolved
+T5751,C1531,2024-07-13,Billing,Resolved
+T5752,C1531,2024-06-24,Service Quality,Resolved
+T5753,C1531,2025-02-12,Billing,Resolved
+T5754,C1532,2025-10-08,Billing,Resolved
+T5755,C1533,2025-06-17,Technical,Resolved
+T5756,C1534,2023-10-17,Technical,Resolved
+T5757,C1535,2023-03-27,Billing,Resolved
+T5758,C1536,2025-10-14,Billing,Resolved
+T5759,C1540,2023-07-17,Account,Resolved
+T5760,C1541,2023-04-21,Technical,Resolved
+T5761,C1542,2024-12-13,Technical,Resolved
+T5762,C1543,2025-09-25,Billing,Resolved
+T5763,C1545,2025-12-11,Technical,Resolved
+T5764,C1545,2025-12-03,Billing,Resolved
+T5765,C1546,2025-10-15,Service Quality,Resolved
+T5766,C1546,2025-08-16,Billing,Resolved
+T5767,C1546,2025-05-14,Technical,Resolved
+T5768,C1547,2025-08-24,Other,Resolved
+T5769,C1548,2025-04-04,Billing,Resolved
+T5770,C1550,2025-10-06,Service Quality,Resolved
+T5771,C1550,2025-03-29,Billing,Resolved
+T5772,C1550,2024-08-27,Technical,Resolved
+T5773,C1551,2025-07-07,Technical,Resolved
+T5774,C1551,2025-02-22,Technical,Resolved
+T5775,C1551,2025-07-30,Service Quality,Resolved
+T5776,C1551,2025-06-07,Account,Resolved
+T5777,C1551,2025-06-26,Service Quality,Resolved
+T5778,C1552,2024-11-30,Billing,Open
+T5779,C1552,2024-01-27,Technical,Resolved
+T5780,C1553,2023-10-18,Billing,Open
+T5781,C1553,2025-03-19,Service Quality,Resolved
+T5782,C1554,2024-10-24,Billing,Resolved
+T5783,C1555,2023-08-05,Technical,Resolved
+T5784,C1555,2024-04-28,Technical,Resolved
+T5785,C1557,2024-08-30,Billing,Resolved
+T5786,C1559,2024-11-11,Service Quality,Resolved
+T5787,C1560,2025-03-18,Billing,Resolved
+T5788,C1560,2024-11-04,Billing,Open
+T5789,C1560,2025-07-28,Billing,Resolved
+T5790,C1561,2025-08-03,Billing,Resolved
+T5791,C1561,2025-05-04,Service Quality,Resolved
+T5792,C1562,2025-09-04,Technical,Resolved
+T5793,C1565,2024-05-07,Account,Resolved
+T5794,C1565,2024-10-04,Service Quality,Resolved
+T5795,C1567,2025-07-25,Billing,Resolved
+T5796,C1567,2025-02-15,Technical,Resolved
+T5797,C1567,2025-08-25,Billing,Resolved
+T5798,C1567,2025-08-03,Service Quality,Resolved
+T5799,C1567,2025-06-12,Technical,Resolved
+T5800,C1568,2023-10-24,Billing,Resolved
+T5801,C1568,2023-12-17,Billing,Resolved
+T5802,C1570,2025-11-29,Account,Resolved
+T5803,C1572,2025-06-01,Service Quality,Resolved
+T5804,C1575,2025-12-05,Billing,Resolved
+T5805,C1575,2025-12-12,Technical,Resolved
+T5806,C1576,2025-05-13,Service Quality,Resolved
+T5807,C1576,2025-07-21,Technical,Resolved
+T5808,C1578,2025-07-29,Service Quality,Resolved
+T5809,C1578,2025-10-28,Service Quality,Resolved
+T5810,C1578,2025-02-03,Billing,Resolved
+T5811,C1579,2025-05-20,Service Quality,Resolved
+T5812,C1579,2025-04-04,Billing,Resolved
+T5813,C1579,2025-06-05,Other,Resolved
+T5814,C1579,2025-07-15,Service Quality,Resolved
+T5815,C1579,2025-06-18,Technical,Resolved
+T5816,C1580,2024-07-05,Technical,Resolved
+T5817,C1582,2024-11-10,Account,Resolved
+T5818,C1582,2024-09-14,Technical,Resolved
+T5819,C1582,2024-11-04,Account,Resolved
+T5820,C1583,2025-02-11,Technical,Resolved
+T5821,C1584,2024-03-15,Billing,Resolved
+T5822,C1584,2023-12-22,Other,Resolved
+T5823,C1584,2024-02-02,Technical,Resolved
+T5824,C1584,2024-01-12,Technical,Resolved
+T5825,C1585,2025-09-18,Billing,Resolved
+T5826,C1585,2025-10-02,Technical,Resolved
+T5827,C1585,2025-09-07,Billing,Open
+T5828,C1586,2023-09-24,Service Quality,Resolved
+T5829,C1588,2023-06-28,Technical,Resolved
+T5830,C1590,2025-05-12,Billing,Resolved
+T5831,C1591,2024-09-23,Technical,Resolved
+T5832,C1591,2025-09-09,Billing,Resolved
+T5833,C1591,2025-12-19,Billing,Resolved
+T5834,C1593,2024-01-18,Billing,Resolved
+T5835,C1594,2024-10-05,Service Quality,Resolved
+T5836,C1594,2024-04-23,Billing,Resolved
+T5837,C1594,2024-03-31,Billing,Resolved
+T5838,C1596,2023-12-08,Service Quality,Resolved
+T5839,C1597,2024-07-21,Billing,Resolved
+T5840,C1597,2025-07-20,Technical,Resolved
+T5841,C1597,2025-12-28,Billing,Resolved
+T5842,C1597,2025-03-25,Service Quality,Resolved
+T5843,C1597,2025-04-07,Technical,Resolved
+T5844,C1599,2025-04-03,Service Quality,Resolved
+T5845,C1601,2025-12-09,Account,Resolved
+T5846,C1601,2025-09-21,Other,Resolved
+T5847,C1601,2025-05-22,Billing,Resolved
+T5848,C1601,2025-07-08,Technical,Resolved
+T5849,C1601,2025-08-09,Billing,Resolved
+T5850,C1603,2025-03-30,Technical,Resolved
+T5851,C1604,2025-10-26,Technical,Resolved
+T5852,C1604,2025-12-01,Service Quality,Resolved
+T5853,C1605,2023-02-09,Service Quality,Resolved
+T5854,C1606,2025-03-26,Service Quality,Resolved
+T5855,C1607,2025-02-08,Technical,Resolved
+T5856,C1610,2024-08-13,Technical,Resolved
+T5857,C1610,2024-12-14,Technical,Resolved
+T5858,C1610,2024-09-19,Technical,Resolved
+T5859,C1610,2023-12-31,Technical,Resolved
+T5860,C1610,2024-02-08,Technical,Resolved
+T5861,C1611,2025-07-07,Billing,Open
+T5862,C1611,2025-10-11,Technical,Resolved
+T5863,C1612,2025-06-04,Other,Resolved
+T5864,C1613,2025-09-11,Service Quality,Resolved
+T5865,C1613,2025-06-23,Other,Open
+T5866,C1614,2024-09-29,Service Quality,Resolved
+T5867,C1615,2025-08-03,Technical,Resolved
+T5868,C1616,2025-09-05,Technical,Resolved
+T5869,C1618,2023-05-05,Account,Open
+T5870,C1619,2023-03-21,Account,Resolved
+T5871,C1619,2023-04-14,Other,Open
+T5872,C1619,2023-03-11,Technical,Resolved
+T5873,C1619,2023-02-23,Technical,Resolved
+T5874,C1619,2023-03-12,Billing,Resolved
+T5875,C1619,2023-03-19,Technical,Resolved
+T5876,C1621,2024-12-04,Technical,Resolved
+T5877,C1621,2023-10-03,Service Quality,Resolved
+T5878,C1622,2025-11-22,Technical,Resolved
+T5879,C1622,2025-11-02,Service Quality,Resolved
+T5880,C1624,2025-12-21,Billing,Open
+T5881,C1627,2025-10-03,Billing,Resolved
+T5882,C1628,2025-07-02,Other,Resolved
+T5883,C1628,2025-06-09,Technical,Resolved
+T5884,C1629,2025-08-23,Technical,Resolved
+T5885,C1629,2025-10-10,Other,Resolved
+T5886,C1630,2024-02-16,Billing,Resolved
+T5887,C1630,2024-02-05,Service Quality,Resolved
+T5888,C1631,2023-09-11,Service Quality,Resolved
+T5889,C1633,2024-12-28,Technical,Resolved
+T5890,C1633,2024-03-20,Service Quality,Resolved
+T5891,C1633,2025-01-04,Technical,Open
+T5892,C1634,2025-07-30,Other,Resolved
+T5893,C1635,2025-06-30,Service Quality,Resolved
+T5894,C1636,2025-03-30,Technical,Resolved
+T5895,C1637,2025-09-21,Service Quality,Resolved
+T5896,C1638,2023-07-09,Account,Resolved
+T5897,C1641,2025-08-01,Account,Resolved
+T5898,C1641,2025-07-08,Service Quality,Resolved
+T5899,C1643,2025-10-03,Billing,Resolved
+T5900,C1643,2025-06-06,Technical,Resolved
+T5901,C1643,2025-07-12,Account,Resolved
+T5902,C1644,2025-04-14,Service Quality,Resolved
+T5903,C1645,2025-07-07,Other,Resolved
+T5904,C1645,2024-10-02,Account,Resolved
+T5905,C1646,2025-11-04,Service Quality,Resolved
+T5906,C1646,2025-11-03,Billing,Resolved
+T5907,C1646,2025-12-10,Technical,Resolved
+T5908,C1646,2025-10-25,Billing,Resolved
+T5909,C1646,2025-12-28,Billing,Resolved
+T5910,C1646,2025-11-02,Technical,Resolved
+T5911,C1649,2024-12-02,Account,Resolved
+T5912,C1650,2024-02-23,Technical,Resolved
+T5913,C1650,2024-03-14,Billing,Resolved
+T5914,C1654,2025-07-02,Other,Resolved
+T5915,C1654,2025-08-06,Other,Resolved
+T5916,C1656,2023-12-21,Service Quality,Resolved
+T5917,C1656,2024-01-10,Billing,Resolved
+T5918,C1657,2025-11-14,Billing,Resolved
+T5919,C1658,2025-03-31,Billing,Resolved
+T5920,C1659,2025-06-20,Other,Open
+T5921,C1659,2025-08-29,Billing,Resolved
+T5922,C1659,2025-05-19,Account,Resolved
+T5923,C1661,2024-05-27,Service Quality,Resolved
+T5924,C1661,2024-07-16,Technical,Resolved
+T5925,C1661,2025-06-29,Service Quality,Resolved
+T5926,C1661,2025-09-14,Billing,Resolved
+T5927,C1664,2023-12-11,Account,Resolved
+T5928,C1664,2024-01-31,Account,Resolved
+T5929,C1664,2024-01-31,Account,Resolved
+T5930,C1665,2024-03-30,Service Quality,Resolved
+T5931,C1665,2024-04-10,Technical,Open
+T5932,C1666,2024-11-12,Technical,Resolved
+T5933,C1668,2025-10-13,Technical,Resolved
+T5934,C1668,2025-04-22,Technical,Resolved
+T5935,C1668,2025-09-24,Billing,Resolved
+T5936,C1668,2025-08-21,Technical,Resolved
+T5937,C1669,2025-08-15,Service Quality,Resolved
+T5938,C1669,2025-09-25,Account,Resolved
+T5939,C1669,2025-11-12,Technical,Resolved
+T5940,C1669,2025-10-25,Billing,Resolved
+T5941,C1669,2025-12-08,Technical,Open
+T5942,C1671,2024-04-13,Billing,Resolved
+T5943,C1672,2025-10-28,Technical,Resolved
+T5944,C1672,2025-09-18,Billing,Resolved
+T5945,C1674,2025-12-21,Technical,Resolved
+T5946,C1674,2025-12-14,Technical,Resolved
+T5947,C1674,2025-11-07,Technical,Resolved
+T5948,C1675,2024-07-06,Other,Resolved
+T5949,C1676,2025-10-22,Service Quality,Resolved
+T5950,C1676,2025-07-17,Billing,Resolved
+T5951,C1676,2025-09-05,Service Quality,Resolved
+T5952,C1677,2025-12-10,Account,Resolved
+T5953,C1678,2025-10-04,Billing,Resolved
+T5954,C1678,2025-10-04,Billing,Resolved
+T5955,C1679,2025-11-22,Other,Resolved
+T5956,C1679,2025-11-01,Billing,Resolved
+T5957,C1681,2025-12-01,Account,Resolved
+T5958,C1681,2025-12-18,Technical,Resolved
+T5959,C1682,2025-04-03,Billing,Open
+T5960,C1682,2025-04-13,Billing,Resolved
+T5961,C1682,2025-01-08,Technical,Resolved
+T5962,C1682,2024-12-04,Service Quality,Resolved
+T5963,C1683,2025-10-28,Technical,Resolved
+T5964,C1684,2025-06-14,Billing,Resolved
+T5965,C1685,2024-03-18,Technical,Resolved
+T5966,C1685,2024-04-30,Billing,Resolved
+T5967,C1685,2023-10-11,Technical,Resolved
+T5968,C1685,2024-05-21,Technical,Resolved
+T5969,C1685,2024-03-05,Technical,Resolved
+T5970,C1687,2025-01-25,Billing,Resolved
+T5971,C1688,2024-03-22,Service Quality,Open
+T5972,C1688,2023-09-27,Service Quality,Resolved
+T5973,C1689,2025-11-30,Billing,Resolved
+T5974,C1690,2025-05-14,Technical,Resolved
+T5975,C1692,2025-06-27,Technical,Resolved
+T5976,C1692,2025-06-16,Billing,Resolved
+T5977,C1693,2025-03-06,Service Quality,Resolved
+T5978,C1693,2024-10-04,Account,Resolved
+T5979,C1693,2025-01-20,Technical,Resolved
+T5980,C1695,2024-07-21,Billing,Resolved
+T5981,C1696,2025-01-12,Technical,Resolved
+T5982,C1696,2025-12-03,Technical,Resolved
+T5983,C1696,2025-08-16,Account,Resolved
+T5984,C1697,2023-07-19,Technical,Resolved
+T5985,C1697,2024-02-03,Technical,Resolved
+T5986,C1697,2024-01-21,Billing,Resolved
+T5987,C1697,2023-11-24,Service Quality,Resolved
+T5988,C1697,2024-02-05,Technical,Resolved
+T5989,C1698,2025-10-29,Billing,Resolved
+T5990,C1698,2025-05-08,Billing,Resolved
+T5991,C1700,2025-11-08,Billing,Resolved
+T5992,C1701,2025-03-08,Billing,Resolved
+T5993,C1702,2025-09-23,Other,Resolved
+T5994,C1702,2025-09-17,Billing,Resolved
+T5995,C1702,2025-08-11,Service Quality,Resolved
+T5996,C1702,2025-04-23,Technical,Resolved
+T5997,C1703,2025-10-23,Other,Resolved
+T5998,C1703,2025-03-06,Billing,Resolved
+T5999,C1706,2025-06-17,Service Quality,Resolved
+T6000,C1706,2025-06-15,Service Quality,Resolved
+T6001,C1707,2024-07-13,Technical,Resolved
+T6002,C1708,2024-06-19,Billing,Resolved
+T6003,C1712,2025-10-13,Billing,Resolved
+T6004,C1713,2024-04-14,Billing,Resolved
+T6005,C1714,2024-01-04,Billing,Resolved
+T6006,C1715,2024-07-28,Technical,Resolved
+T6007,C1715,2024-08-16,Billing,Resolved
+T6008,C1717,2023-11-22,Account,Resolved
+T6009,C1717,2023-11-29,Service Quality,Resolved
+T6010,C1718,2025-10-24,Billing,Resolved
+T6011,C1719,2025-10-13,Technical,Resolved
+T6012,C1720,2024-09-13,Account,Resolved
+T6013,C1721,2025-06-07,Service Quality,Open
+T6014,C1722,2025-05-10,Billing,Resolved
+T6015,C1722,2024-06-11,Billing,Resolved
+T6016,C1722,2025-09-10,Billing,Open
+T6017,C1723,2024-01-10,Account,Resolved
+T6018,C1723,2023-09-08,Billing,Resolved
+T6019,C1723,2023-08-12,Account,Resolved
+T6020,C1724,2024-01-11,Service Quality,Resolved
+T6021,C1725,2025-05-20,Technical,Resolved
+T6022,C1725,2025-07-22,Technical,Open
+T6023,C1725,2025-07-10,Other,Resolved
+T6024,C1726,2025-07-08,Service Quality,Resolved
+T6025,C1726,2025-08-20,Billing,Resolved
+T6026,C1726,2025-09-03,Technical,Resolved
+T6027,C1727,2025-11-28,Billing,Resolved
+T6028,C1728,2024-04-15,Technical,Resolved
+T6029,C1730,2024-09-10,Other,Open
+T6030,C1732,2025-10-28,Billing,Resolved
+T6031,C1733,2025-11-18,Billing,Resolved
+T6032,C1734,2024-05-16,Account,Open
+T6033,C1734,2024-07-25,Service Quality,Resolved
+T6034,C1734,2024-11-15,Other,Resolved
+T6035,C1735,2024-02-08,Technical,Resolved
+T6036,C1736,2023-11-27,Technical,Resolved
+T6037,C1736,2024-08-20,Technical,Resolved
+T6038,C1737,2025-11-28,Billing,Resolved
+T6039,C1737,2025-12-06,Account,Resolved
+T6040,C1738,2024-07-25,Service Quality,Resolved
+T6041,C1740,2025-11-08,Technical,Resolved
+T6042,C1742,2025-11-09,Technical,Open
+T6043,C1742,2024-01-31,Technical,Resolved
+T6044,C1748,2025-02-13,Account,Resolved
+T6045,C1749,2025-10-30,Billing,Open
+T6046,C1751,2023-12-21,Billing,Resolved
+T6047,C1751,2024-01-24,Technical,Resolved
+T6048,C1751,2024-03-15,Account,Resolved
+T6049,C1751,2024-04-28,Billing,Resolved
+T6050,C1751,2024-02-03,Billing,Resolved
+T6051,C1751,2023-07-13,Technical,Resolved
+T6052,C1751,2024-10-03,Billing,Resolved
+T6053,C1752,2025-08-02,Billing,Resolved
+T6054,C1752,2025-08-07,Billing,Resolved
+T6055,C1753,2025-10-18,Billing,Resolved
+T6056,C1754,2024-01-04,Account,Resolved
+T6057,C1754,2025-07-18,Technical,Resolved
+T6058,C1754,2025-12-17,Service Quality,Resolved
+T6059,C1755,2024-10-02,Billing,Resolved
+T6060,C1756,2025-11-28,Billing,Resolved
+T6061,C1756,2025-05-15,Service Quality,Resolved
+T6062,C1758,2025-10-16,Billing,Open
+T6063,C1758,2025-08-20,Billing,Resolved
+T6064,C1759,2025-03-21,Technical,Resolved
+T6065,C1759,2025-10-08,Technical,Resolved
+T6066,C1760,2025-01-01,Service Quality,Resolved
+T6067,C1760,2023-07-17,Billing,Resolved
+T6068,C1761,2025-01-26,Technical,Resolved
+T6069,C1768,2025-06-18,Technical,Resolved
+T6070,C1769,2025-04-19,Account,Resolved
+T6071,C1770,2024-10-17,Technical,Resolved
+T6072,C1771,2025-12-04,Billing,Open
+T6073,C1771,2025-05-22,Service Quality,Open
+T6074,C1771,2025-10-08,Billing,Resolved
+T6075,C1773,2025-06-15,Account,Resolved
+T6076,C1773,2025-08-12,Billing,Open
+T6077,C1775,2025-12-12,Account,Resolved
+T6078,C1775,2025-09-17,Service Quality,Resolved
+T6079,C1777,2024-10-29,Technical,Resolved
+T6080,C1779,2023-07-28,Billing,Resolved
+T6081,C1779,2023-07-08,Service Quality,Open
+T6082,C1780,2025-10-31,Technical,Resolved
+T6083,C1781,2025-08-13,Technical,Resolved
+T6084,C1782,2023-02-25,Billing,Resolved
+T6085,C1784,2024-04-26,Technical,Resolved
+T6086,C1785,2024-10-06,Account,Resolved
+T6087,C1786,2025-08-24,Technical,Resolved
+T6088,C1786,2025-09-13,Technical,Resolved
+T6089,C1787,2024-02-12,Technical,Resolved
+T6090,C1787,2024-12-27,Technical,Resolved
+T6091,C1788,2023-05-11,Service Quality,Resolved
+T6092,C1788,2023-06-02,Account,Resolved
+T6093,C1790,2024-01-16,Technical,Resolved
+T6094,C1790,2023-12-07,Other,Resolved
+T6095,C1793,2024-03-27,Billing,Resolved
+T6096,C1794,2024-12-11,Service Quality,Resolved
+T6097,C1794,2024-05-11,Technical,Resolved
+T6098,C1794,2025-07-07,Service Quality,Resolved
+T6099,C1797,2025-12-04,Service Quality,Resolved
+T6100,C1798,2025-03-31,Other,Open
+T6101,C1799,2025-05-14,Billing,Resolved
+T6102,C1799,2025-11-22,Technical,Resolved
+T6103,C1799,2025-07-14,Billing,Resolved
+T6104,C1800,2025-08-30,Service Quality,Resolved
+T6105,C1803,2025-01-28,Technical,Open
+T6106,C1804,2024-11-11,Technical,Open
+T6107,C1805,2025-07-06,Technical,Resolved
+T6108,C1805,2024-09-15,Billing,Resolved
+T6109,C1807,2025-01-05,Billing,Resolved
+T6110,C1810,2024-04-02,Technical,Resolved
+T6111,C1810,2024-05-05,Technical,Resolved
+T6112,C1812,2024-07-04,Service Quality,Resolved
+T6113,C1812,2025-01-11,Account,Resolved
+T6114,C1812,2024-11-28,Billing,Open
+T6115,C1812,2025-05-27,Technical,Resolved
+T6116,C1814,2025-04-13,Account,Resolved
+T6117,C1814,2025-04-02,Other,Resolved
+T6118,C1814,2025-06-11,Technical,Resolved
+T6119,C1814,2024-12-24,Account,Resolved
+T6120,C1814,2025-02-02,Service Quality,Resolved
+T6121,C1815,2025-10-09,Technical,Resolved
+T6122,C1815,2025-05-12,Technical,Resolved
+T6123,C1816,2025-03-12,Billing,Resolved
+T6124,C1816,2025-02-06,Service Quality,Resolved
+T6125,C1817,2025-10-25,Billing,Resolved
+T6126,C1817,2025-04-21,Technical,Resolved
+T6127,C1824,2023-11-07,Billing,Resolved
+T6128,C1827,2025-02-05,Other,Resolved
+T6129,C1830,2024-08-17,Other,Resolved
+T6130,C1833,2025-03-22,Service Quality,Resolved
+T6131,C1833,2025-04-14,Billing,Resolved
+T6132,C1833,2025-04-16,Account,Resolved
+T6133,C1833,2025-04-19,Technical,Resolved
+T6134,C1833,2025-04-08,Technical,Resolved
+T6135,C1833,2025-03-30,Technical,Resolved
+T6136,C1833,2025-03-24,Billing,Resolved
+T6137,C1835,2024-11-12,Technical,Resolved
+T6138,C1835,2025-04-17,Account,Resolved
+T6139,C1835,2025-07-04,Technical,Resolved
+T6140,C1835,2025-01-21,Technical,Resolved
+T6141,C1838,2024-04-07,Technical,Resolved
+T6142,C1838,2024-02-03,Technical,Resolved
+T6143,C1838,2024-02-08,Account,Resolved
+T6144,C1840,2024-06-18,Billing,Resolved
+T6145,C1845,2025-10-07,Technical,Open
+T6146,C1847,2025-05-05,Technical,Resolved
+T6147,C1847,2025-06-23,Billing,Open
+T6148,C1848,2025-11-08,Service Quality,Resolved
+T6149,C1848,2025-12-18,Billing,Resolved
+T6150,C1849,2023-12-30,Technical,Resolved
+T6151,C1849,2024-02-04,Billing,Resolved
+T6152,C1849,2023-12-25,Billing,Resolved
+T6153,C1849,2023-11-11,Billing,Resolved
+T6154,C1850,2025-11-16,Service Quality,Resolved
+T6155,C1852,2025-11-04,Technical,Resolved
+T6156,C1855,2023-04-02,Billing,Open
+T6157,C1856,2025-03-25,Technical,Resolved
+T6158,C1856,2023-06-06,Billing,Resolved
+T6159,C1857,2025-12-20,Billing,Resolved
+T6160,C1857,2025-10-24,Service Quality,Resolved
+T6161,C1857,2025-12-26,Billing,Resolved
+T6162,C1858,2024-01-12,Account,Resolved
+T6163,C1858,2024-12-11,Billing,Resolved
+T6164,C1858,2025-01-10,Service Quality,Resolved
+T6165,C1858,2025-12-09,Billing,Resolved
+T6166,C1858,2024-05-24,Other,Resolved
+T6167,C1858,2025-01-28,Account,Resolved
+T6168,C1859,2025-11-06,Billing,Resolved
+T6169,C1859,2025-09-15,Billing,Open
+T6170,C1860,2025-06-05,Account,Resolved
+T6171,C1860,2025-04-01,Billing,Resolved
+T6172,C1862,2025-02-14,Service Quality,Resolved
+T6173,C1862,2025-05-07,Technical,Resolved
+T6174,C1863,2023-10-01,Service Quality,Resolved
+T6175,C1863,2024-10-25,Technical,Resolved
+T6176,C1863,2025-03-08,Billing,Open
+T6177,C1864,2024-05-11,Billing,Resolved
+T6178,C1865,2023-09-08,Technical,Resolved
+T6179,C1865,2024-05-25,Technical,Resolved
+T6180,C1866,2023-12-17,Billing,Resolved
+T6181,C1866,2023-08-22,Other,Resolved
+T6182,C1866,2025-09-16,Service Quality,Resolved
+T6183,C1867,2025-11-14,Technical,Resolved
+T6184,C1870,2024-09-27,Service Quality,Resolved
+T6185,C1871,2025-03-11,Account,Resolved
+T6186,C1871,2024-11-30,Technical,Resolved
+T6187,C1872,2025-08-21,Billing,Resolved
+T6188,C1872,2025-10-03,Billing,Resolved
+T6189,C1872,2025-11-01,Technical,Resolved
+T6190,C1873,2025-04-28,Technical,Resolved
+T6191,C1874,2023-03-13,Technical,Resolved
+T6192,C1875,2024-02-09,Billing,Resolved
+T6193,C1875,2024-07-05,Other,Resolved
+T6194,C1876,2025-11-25,Billing,Open
+T6195,C1877,2024-05-08,Technical,Resolved
+T6196,C1879,2025-09-26,Technical,Resolved
+T6197,C1879,2024-03-24,Other,Resolved
+T6198,C1881,2025-04-23,Billing,Resolved
+T6199,C1882,2025-04-08,Service Quality,Resolved
+T6200,C1882,2025-04-11,Billing,Open
+T6201,C1883,2024-10-05,Service Quality,Resolved
+T6202,C1883,2025-05-21,Technical,Resolved
+T6203,C1885,2025-07-25,Service Quality,Resolved
+T6204,C1887,2024-07-07,Technical,Resolved
+T6205,C1888,2025-06-10,Technical,Resolved
+T6206,C1890,2025-09-01,Other,Resolved
+T6207,C1891,2023-08-12,Service Quality,Resolved
+T6208,C1891,2023-08-13,Billing,Resolved
+T6209,C1891,2023-08-13,Service Quality,Resolved
+T6210,C1892,2025-04-09,Billing,Resolved
+T6211,C1892,2023-04-09,Technical,Open
+T6212,C1893,2025-11-22,Billing,Resolved
+T6213,C1893,2025-05-09,Technical,Resolved
+T6214,C1894,2025-10-11,Service Quality,Resolved
+T6215,C1896,2025-12-11,Technical,Resolved
+T6216,C1897,2025-01-21,Account,Resolved
+T6217,C1897,2025-10-12,Other,Resolved
+T6218,C1897,2024-10-24,Billing,Resolved
+T6219,C1901,2025-12-21,Billing,Resolved
+T6220,C1901,2025-10-29,Other,Open
+T6221,C1903,2023-05-17,Account,Resolved
+T6222,C1903,2023-07-29,Service Quality,Resolved
+T6223,C1906,2025-09-24,Billing,Resolved
+T6224,C1907,2024-12-18,Account,Resolved
+T6225,C1907,2024-12-28,Billing,Resolved
+T6226,C1908,2024-01-17,Billing,Resolved
+T6227,C1909,2024-09-25,Technical,Resolved
+T6228,C1909,2023-12-29,Service Quality,Resolved
+T6229,C1909,2024-05-01,Billing,Resolved
+T6230,C1909,2025-08-19,Technical,Resolved
+T6231,C1909,2025-04-24,Service Quality,Resolved
+T6232,C1911,2023-12-07,Technical,Resolved
+T6233,C1911,2023-08-11,Billing,Resolved
+T6234,C1911,2023-11-16,Service Quality,Resolved
+T6235,C1912,2024-09-23,Service Quality,Resolved
+T6236,C1914,2025-12-21,Billing,Resolved
+T6237,C1914,2025-11-24,Billing,Resolved
+T6238,C1915,2025-12-15,Service Quality,Resolved
+T6239,C1915,2025-05-13,Account,Resolved
+T6240,C1915,2025-11-19,Billing,Resolved
+T6241,C1916,2025-02-08,Technical,Resolved
+T6242,C1918,2025-12-07,Technical,Resolved
+T6243,C1919,2024-05-28,Account,Resolved
+T6244,C1920,2025-06-04,Technical,Resolved
+T6245,C1920,2025-04-29,Billing,Resolved
+T6246,C1922,2024-07-25,Service Quality,Resolved
+T6247,C1924,2025-06-12,Technical,Resolved
+T6248,C1925,2025-11-19,Billing,Resolved
+T6249,C1925,2025-10-26,Service Quality,Open
+T6250,C1925,2025-10-05,Billing,Resolved
+T6251,C1925,2025-10-23,Technical,Resolved
+T6252,C1925,2025-10-20,Billing,Resolved
+T6253,C1927,2024-07-10,Technical,Resolved
+T6254,C1927,2024-07-08,Technical,Resolved
+T6255,C1927,2024-07-18,Service Quality,Resolved
+T6256,C1927,2024-07-20,Billing,Resolved
+T6257,C1929,2025-09-01,Service Quality,Resolved
+T6258,C1930,2025-10-24,Technical,Resolved
+T6259,C1931,2023-11-06,Technical,Resolved
+T6260,C1931,2024-07-09,Other,Resolved
+T6261,C1931,2025-10-21,Technical,Resolved
+T6262,C1932,2025-11-03,Service Quality,Resolved
+T6263,C1933,2024-05-04,Account,Resolved
+T6264,C1933,2025-08-10,Billing,Resolved
+T6265,C1935,2025-03-03,Billing,Resolved
+T6266,C1936,2025-07-27,Technical,Resolved
+T6267,C1938,2023-07-04,Billing,Resolved
+T6268,C1938,2023-10-01,Technical,Resolved
+T6269,C1938,2023-09-07,Technical,Resolved
+T6270,C1938,2023-06-28,Account,Resolved
+T6271,C1938,2023-08-01,Technical,Resolved
+T6272,C1940,2025-08-30,Billing,Resolved
+T6273,C1940,2025-11-22,Account,Resolved
+T6274,C1941,2024-04-26,Technical,Resolved
+T6275,C1942,2025-03-16,Billing,Resolved
+T6276,C1942,2025-04-21,Account,Resolved
+T6277,C1942,2024-12-18,Billing,Open
+T6278,C1943,2025-02-24,Billing,Resolved
+T6279,C1943,2025-02-26,Account,Resolved
+T6280,C1944,2025-09-19,Billing,Resolved
+T6281,C1946,2024-12-25,Technical,Resolved
+T6282,C1946,2025-01-02,Service Quality,Resolved
+T6283,C1946,2025-01-04,Technical,Resolved
+T6284,C1946,2025-01-02,Billing,Resolved
+T6285,C1946,2024-12-21,Service Quality,Resolved
+T6286,C1947,2025-11-25,Service Quality,Open
+T6287,C1947,2025-08-28,Account,Resolved
+T6288,C1947,2025-11-20,Other,Resolved
+T6289,C1949,2024-02-23,Billing,Resolved
+T6290,C1949,2024-06-27,Billing,Open
+T6291,C1951,2025-08-23,Other,Resolved
+T6292,C1951,2025-11-06,Billing,Resolved
+T6293,C1951,2025-10-18,Billing,Resolved
+T6294,C1952,2025-10-28,Billing,Resolved
+T6295,C1954,2025-09-23,Technical,Resolved
+T6296,C1954,2025-09-19,Technical,Resolved
+T6297,C1954,2025-10-02,Technical,Resolved
+T6298,C1954,2025-09-26,Technical,Resolved
+T6299,C1955,2025-10-14,Technical,Resolved
+T6300,C1955,2025-10-08,Technical,Resolved
+T6301,C1956,2025-12-25,Billing,Resolved
+T6302,C1956,2025-11-28,Billing,Resolved
+T6303,C1956,2025-07-26,Account,Resolved
+T6304,C1956,2025-10-06,Technical,Resolved
+T6305,C1958,2025-05-02,Technical,Resolved
+T6306,C1958,2024-10-04,Account,Resolved
+T6307,C1959,2025-08-01,Account,Resolved
+T6308,C1959,2025-12-24,Billing,Resolved
+T6309,C1959,2025-07-11,Billing,Resolved
+T6310,C1959,2025-12-27,Service Quality,Resolved
+T6311,C1960,2024-02-08,Other,Resolved
+T6312,C1960,2023-12-13,Technical,Resolved
+T6313,C1960,2023-06-15,Technical,Resolved
+T6314,C1960,2023-09-28,Service Quality,Resolved
+T6315,C1961,2024-03-06,Technical,Open
+T6316,C1961,2024-08-30,Technical,Resolved
+T6317,C1961,2025-02-06,Technical,Resolved
+T6318,C1961,2024-05-12,Billing,Resolved
+T6319,C1961,2024-04-22,Account,Resolved
+T6320,C1968,2025-05-18,Billing,Resolved
+T6321,C1968,2025-05-20,Technical,Resolved
+T6322,C1968,2025-11-12,Service Quality,Resolved
+T6323,C1968,2025-10-03,Billing,Resolved
+T6324,C1968,2025-08-04,Account,Resolved
+T6325,C1972,2025-11-22,Service Quality,Resolved
+T6326,C1972,2025-11-18,Technical,Resolved
+T6327,C1973,2024-12-18,Technical,Resolved
+T6328,C1973,2024-08-21,Billing,Resolved
+T6329,C1973,2024-08-10,Technical,Resolved
+T6330,C1974,2025-07-07,Technical,Resolved
+T6331,C1974,2023-12-24,Other,Resolved
+T6332,C1975,2024-07-15,Account,Resolved
+T6333,C1975,2024-10-19,Technical,Resolved
+T6334,C1975,2025-10-25,Service Quality,Resolved
+T6335,C1977,2025-09-29,Billing,Resolved
+T6336,C1978,2024-02-03,Billing,Resolved
+T6337,C1979,2023-12-31,Service Quality,Resolved
+T6338,C1979,2023-08-25,Billing,Resolved
+T6339,C1979,2024-08-18,Billing,Resolved
+T6340,C1980,2024-04-09,Technical,Resolved
+T6341,C1980,2023-03-03,Service Quality,Resolved
+T6342,C1980,2024-08-02,Technical,Resolved
+T6343,C1980,2023-04-21,Service Quality,Open
+T6344,C1980,2023-07-17,Account,Resolved
+T6345,C1980,2024-08-05,Billing,Resolved
+T6346,C1982,2025-01-01,Account,Resolved
+T6347,C1982,2025-03-17,Billing,Resolved
+T6348,C1983,2025-09-05,Technical,Resolved
+T6349,C1984,2024-08-23,Billing,Resolved
+T6350,C1984,2024-03-27,Technical,Resolved
+T6351,C1985,2025-06-22,Technical,Resolved
+T6352,C1986,2025-10-06,Service Quality,Resolved
+T6353,C1988,2025-11-25,Service Quality,Open
+T6354,C1988,2025-11-19,Billing,Resolved
+T6355,C1989,2025-11-04,Technical,Resolved
+T6356,C1990,2024-10-21,Technical,Resolved
+T6357,C1993,2025-04-08,Technical,Resolved
+T6358,C1993,2024-10-06,Billing,Resolved
+T6359,C1995,2025-05-05,Service Quality,Resolved
+T6360,C1997,2023-05-30,Technical,Resolved
+T6361,C1998,2025-01-09,Account,Resolved
+T6362,C1999,2023-12-07,Technical,Open
+T6363,C2001,2025-09-23,Account,Resolved
+T6364,C2001,2025-09-29,Technical,Resolved
+T6365,C2003,2023-10-27,Billing,Open
+T6366,C2003,2023-11-07,Technical,Resolved
+T6367,C2003,2023-10-27,Billing,Resolved
+T6368,C2004,2025-10-09,Technical,Resolved
+T6369,C2005,2025-08-20,Technical,Open
+T6370,C2009,2025-06-19,Billing,Resolved
+T6371,C2010,2025-05-29,Technical,Resolved
+T6372,C2011,2024-09-03,Account,Resolved
+T6373,C2012,2025-12-24,Billing,Resolved
+T6374,C2013,2024-03-23,Service Quality,Resolved
+T6375,C2013,2025-10-01,Billing,Resolved
+T6376,C2013,2025-06-01,Service Quality,Resolved
+T6377,C2015,2024-05-09,Technical,Resolved
+T6378,C2015,2024-02-16,Technical,Resolved
+T6379,C2015,2023-06-04,Technical,Resolved
+T6380,C2015,2023-11-28,Billing,Resolved
+T6381,C2015,2023-08-11,Billing,Resolved
+T6382,C2015,2024-07-04,Billing,Resolved
+T6383,C2016,2024-09-15,Technical,Resolved
+T6384,C2016,2024-09-18,Service Quality,Resolved
+T6385,C2017,2024-10-30,Other,Resolved
+T6386,C2017,2024-12-14,Billing,Resolved
+T6387,C2017,2024-09-15,Technical,Resolved
+T6388,C2017,2025-02-12,Billing,Resolved
+T6389,C2017,2025-12-20,Service Quality,Resolved
+T6390,C2017,2025-11-05,Account,Resolved
+T6391,C2018,2024-01-22,Technical,Resolved
+T6392,C2018,2024-03-31,Technical,Resolved
+T6393,C2019,2025-09-29,Billing,Resolved
+T6394,C2019,2025-07-25,Technical,Resolved
+T6395,C2022,2025-02-07,Billing,Resolved
+T6396,C2024,2024-11-10,Other,Resolved
+T6397,C2024,2024-07-21,Technical,Resolved
+T6398,C2025,2025-12-01,Account,Resolved
+T6399,C2026,2024-02-26,Service Quality,Resolved
+T6400,C2027,2025-11-23,Service Quality,Resolved
+T6401,C2028,2025-12-15,Technical,Resolved
+T6402,C2029,2024-09-21,Technical,Resolved
+T6403,C2030,2025-04-07,Other,Resolved
+T6404,C2030,2025-04-07,Technical,Resolved
+T6405,C2030,2025-04-05,Billing,Resolved
+T6406,C2030,2025-04-12,Technical,Open
+T6407,C2030,2025-03-27,Billing,Resolved
+T6408,C2030,2025-04-24,Service Quality,Open
+T6409,C2031,2025-12-09,Account,Resolved
+T6410,C2033,2024-06-17,Billing,Resolved
+T6411,C2033,2024-08-09,Technical,Resolved
+T6412,C2034,2024-07-06,Technical,Resolved
+T6413,C2034,2024-01-08,Billing,Resolved
+T6414,C2034,2024-04-18,Technical,Resolved
+T6415,C2037,2025-12-22,Technical,Open
+T6416,C2039,2023-05-24,Account,Resolved
+T6417,C2039,2023-07-07,Technical,Resolved
+T6418,C2039,2023-09-23,Account,Resolved
+T6419,C2039,2023-12-12,Other,Resolved
+T6420,C2041,2025-07-05,Billing,Resolved
+T6421,C2042,2025-06-26,Other,Resolved
+T6422,C2042,2025-06-01,Technical,Resolved
+T6423,C2042,2025-05-31,Service Quality,Resolved
+T6424,C2043,2025-09-24,Technical,Resolved
+T6425,C2043,2025-12-27,Account,Resolved
+T6426,C2046,2025-06-19,Technical,Resolved
+T6427,C2046,2023-11-12,Account,Resolved
+T6428,C2049,2024-07-27,Billing,Resolved
+T6429,C2050,2025-11-26,Service Quality,Resolved
+T6430,C2051,2025-04-03,Billing,Resolved
+T6431,C2052,2024-08-28,Billing,Resolved
+T6432,C2054,2025-05-14,Billing,Resolved
+T6433,C2054,2025-12-23,Technical,Resolved
+T6434,C2055,2025-12-27,Billing,Open
+T6435,C2056,2025-06-21,Service Quality,Resolved
+T6436,C2057,2025-12-27,Billing,Resolved
+T6437,C2057,2025-08-12,Technical,Resolved
+T6438,C2059,2025-10-26,Technical,Resolved
+T6439,C2060,2025-03-20,Account,Resolved
+T6440,C2061,2025-06-01,Service Quality,Resolved
+T6441,C2062,2025-02-22,Technical,Resolved
+T6442,C2065,2024-01-05,Account,Resolved
+T6443,C2066,2025-11-13,Billing,Open
+T6444,C2066,2025-01-19,Account,Resolved
+T6445,C2066,2025-02-08,Billing,Resolved
+T6446,C2068,2025-02-20,Billing,Resolved
+T6447,C2069,2025-06-05,Account,Resolved
+T6448,C2069,2025-05-04,Service Quality,Resolved
+T6449,C2069,2025-07-10,Technical,Open
+T6450,C2069,2025-05-30,Billing,Open
+T6451,C2072,2023-10-29,Billing,Resolved
+T6452,C2072,2023-10-07,Billing,Resolved
+T6453,C2074,2025-10-17,Other,Resolved
+T6454,C2076,2025-03-09,Technical,Open
+T6455,C2076,2025-01-15,Billing,Resolved
+T6456,C2076,2024-03-25,Account,Resolved
+T6457,C2079,2024-11-02,Account,Resolved
+T6458,C2079,2024-12-02,Technical,Resolved
+T6459,C2079,2024-11-18,Account,Resolved
+T6460,C2082,2024-05-22,Billing,Resolved
+T6461,C2082,2024-04-07,Technical,Resolved
+T6462,C2083,2025-07-26,Technical,Resolved
+T6463,C2084,2024-11-02,Technical,Resolved
+T6464,C2086,2025-11-14,Billing,Resolved
+T6465,C2086,2024-06-12,Service Quality,Resolved
+T6466,C2086,2024-04-11,Billing,Resolved
+T6467,C2086,2024-05-23,Service Quality,Resolved
+T6468,C2086,2025-11-23,Account,Resolved
+T6469,C2087,2024-06-18,Service Quality,Resolved
+T6470,C2089,2025-07-08,Service Quality,Resolved
+T6471,C2090,2024-04-13,Billing,Resolved
+T6472,C2090,2023-11-01,Account,Resolved
+T6473,C2094,2023-11-29,Technical,Resolved
+T6474,C2094,2023-11-27,Technical,Resolved
+T6475,C2094,2024-01-24,Service Quality,Resolved
+T6476,C2094,2023-12-09,Billing,Resolved
+T6477,C2096,2025-12-11,Billing,Resolved
+T6478,C2097,2025-11-15,Billing,Resolved
+T6479,C2097,2025-05-25,Technical,Resolved
+T6480,C2097,2025-12-18,Technical,Resolved
+T6481,C2097,2025-12-05,Technical,Resolved
+T6482,C2098,2025-09-08,Account,Resolved
+T6483,C2099,2025-09-10,Other,Resolved
+T6484,C2100,2023-11-09,Billing,Resolved
+T6485,C2101,2025-08-25,Billing,Resolved
+T6486,C2103,2024-03-03,Service Quality,Resolved
+T6487,C2103,2023-05-19,Technical,Resolved
+T6488,C2103,2024-01-13,Technical,Resolved
+T6489,C2103,2023-10-08,Service Quality,Resolved
+T6490,C2103,2024-03-07,Billing,Resolved
+T6491,C2104,2023-05-10,Billing,Resolved
+T6492,C2104,2023-03-07,Billing,Resolved
+T6493,C2104,2023-05-12,Billing,Resolved
+T6494,C2105,2025-02-09,Service Quality,Resolved
+T6495,C2105,2025-02-01,Service Quality,Resolved
+T6496,C2105,2025-02-08,Service Quality,Resolved
+T6497,C2106,2025-12-04,Technical,Resolved
+T6498,C2108,2023-06-08,Technical,Resolved
+T6499,C2110,2025-10-05,Billing,Resolved
+T6500,C2111,2025-07-26,Technical,Resolved
+T6501,C2112,2023-11-03,Service Quality,Resolved
+T6502,C2112,2023-12-24,Account,Resolved
+T6503,C2112,2023-11-02,Service Quality,Resolved
+T6504,C2112,2023-11-11,Service Quality,Open
+T6505,C2112,2023-12-09,Service Quality,Resolved
+T6506,C2113,2024-11-12,Service Quality,Resolved
+T6507,C2115,2023-09-29,Billing,Resolved
+T6508,C2115,2024-01-31,Service Quality,Resolved
+T6509,C2116,2025-09-18,Service Quality,Open
+T6510,C2118,2024-06-21,Service Quality,Resolved
+T6511,C2118,2024-11-08,Service Quality,Resolved
+T6512,C2119,2024-08-24,Billing,Resolved
+T6513,C2119,2024-10-06,Technical,Open
+T6514,C2121,2025-10-11,Service Quality,Resolved
+T6515,C2122,2025-03-11,Billing,Resolved
+T6516,C2122,2024-12-29,Billing,Resolved
+T6517,C2123,2025-07-27,Billing,Resolved
+T6518,C2123,2024-10-13,Technical,Resolved
+T6519,C2123,2025-09-08,Other,Resolved
+T6520,C2123,2024-10-05,Technical,Resolved
+T6521,C2123,2024-03-12,Billing,Resolved
+T6522,C2124,2025-03-26,Technical,Resolved
+T6523,C2124,2025-10-22,Billing,Resolved
+T6524,C2125,2025-05-06,Service Quality,Resolved
+T6525,C2126,2024-08-29,Technical,Resolved
+T6526,C2126,2024-09-13,Technical,Resolved
+T6527,C2128,2025-10-15,Billing,Resolved
+T6528,C2129,2024-07-10,Billing,Resolved
+T6529,C2129,2025-09-18,Billing,Resolved
+T6530,C2129,2025-03-06,Technical,Resolved
+T6531,C2129,2024-07-16,Account,Resolved
+T6532,C2129,2024-05-12,Billing,Resolved
+T6533,C2130,2025-02-01,Account,Resolved
+T6534,C2130,2025-08-06,Service Quality,Resolved
+T6535,C2130,2025-02-26,Billing,Resolved
+T6536,C2132,2023-06-13,Technical,Resolved
+T6537,C2132,2024-11-26,Account,Resolved
+T6538,C2132,2025-04-01,Account,Resolved
+T6539,C2132,2024-12-30,Account,Resolved
+T6540,C2133,2025-11-20,Billing,Resolved
+T6541,C2134,2025-12-27,Technical,Resolved
+T6542,C2134,2025-12-22,Billing,Resolved
+T6543,C2134,2025-07-17,Technical,Resolved
+T6544,C2134,2025-08-30,Service Quality,Resolved
+T6545,C2134,2025-10-03,Service Quality,Resolved
+T6546,C2135,2025-05-18,Other,Resolved
+T6547,C2136,2023-09-15,Billing,Resolved
+T6548,C2136,2023-05-03,Billing,Resolved
+T6549,C2136,2023-12-28,Technical,Resolved
+T6550,C2136,2023-04-20,Technical,Resolved
+T6551,C2138,2024-02-15,Account,Resolved
+T6552,C2139,2025-12-07,Billing,Resolved
+T6553,C2139,2025-11-25,Technical,Resolved
+T6554,C2139,2025-12-10,Other,Resolved
+T6555,C2139,2025-11-23,Billing,Resolved
+T6556,C2140,2023-11-16,Account,Resolved
+T6557,C2140,2024-03-01,Billing,Resolved
+T6558,C2142,2024-11-14,Technical,Resolved
+T6559,C2143,2025-11-03,Technical,Resolved
+T6560,C2143,2025-12-30,Billing,Resolved
+T6561,C2144,2025-07-02,Technical,Resolved
+T6562,C2144,2025-07-11,Billing,Resolved
+T6563,C2144,2025-05-19,Service Quality,Resolved
+T6564,C2144,2025-06-29,Account,Resolved
+T6565,C2146,2024-11-25,Technical,Resolved
+T6566,C2147,2024-09-21,Billing,Resolved
+T6567,C2147,2024-09-21,Account,Resolved
+T6568,C2148,2025-06-30,Billing,Resolved
+T6569,C2148,2025-03-09,Account,Resolved
+T6570,C2148,2025-05-15,Technical,Resolved
+T6571,C2148,2025-05-06,Technical,Open
+T6572,C2148,2025-05-29,Billing,Resolved
+T6573,C2149,2024-04-26,Billing,Resolved
+T6574,C2151,2024-05-15,Service Quality,Resolved
+T6575,C2156,2025-11-27,Billing,Resolved
+T6576,C2156,2025-11-27,Billing,Resolved
+T6577,C2156,2025-12-22,Billing,Resolved
+T6578,C2158,2024-09-01,Other,Resolved
+T6579,C2158,2024-12-19,Account,Resolved
+T6580,C2158,2024-09-16,Service Quality,Resolved
+T6581,C2158,2025-11-28,Billing,Resolved
+T6582,C2158,2025-03-09,Technical,Resolved
+T6583,C2158,2024-12-12,Technical,Resolved
+T6584,C2159,2025-11-25,Service Quality,Resolved
+T6585,C2159,2025-08-16,Service Quality,Resolved
+T6586,C2160,2024-07-18,Account,Open
+T6587,C2162,2024-08-20,Billing,Resolved
+T6588,C2162,2024-07-29,Service Quality,Resolved
+T6589,C2162,2024-07-27,Technical,Resolved
+T6590,C2162,2024-08-07,Billing,Resolved
+T6591,C2163,2023-07-19,Service Quality,Resolved
+T6592,C2164,2025-09-21,Billing,Open
+T6593,C2164,2025-07-14,Technical,Resolved
+T6594,C2164,2025-10-26,Technical,Resolved
+T6595,C2164,2025-09-10,Other,Resolved
+T6596,C2164,2025-08-14,Technical,Open
+T6597,C2164,2025-10-19,Account,Resolved
+T6598,C2165,2025-06-10,Technical,Resolved
+T6599,C2165,2024-03-14,Technical,Resolved
+T6600,C2166,2023-10-13,Billing,Resolved
+T6601,C2167,2024-10-27,Billing,Resolved
+T6602,C2168,2024-07-17,Other,Resolved
+T6603,C2168,2024-05-18,Technical,Resolved
+T6604,C2171,2024-10-25,Service Quality,Resolved
+T6605,C2172,2025-12-03,Billing,Resolved
+T6606,C2172,2025-12-15,Technical,Resolved
+T6607,C2172,2025-08-01,Technical,Open
+T6608,C2173,2024-01-10,Technical,Resolved
+T6609,C2174,2024-09-24,Technical,Resolved
+T6610,C2174,2025-06-02,Billing,Resolved
+T6611,C2175,2025-11-10,Billing,Resolved
+T6612,C2177,2023-10-27,Technical,Resolved
+T6613,C2178,2024-06-30,Technical,Resolved
+T6614,C2178,2024-07-23,Service Quality,Resolved
+T6615,C2179,2024-05-24,Billing,Resolved
+T6616,C2179,2025-04-18,Service Quality,Resolved
+T6617,C2179,2025-06-05,Billing,Resolved
+T6618,C2180,2023-04-15,Technical,Resolved
+T6619,C2180,2023-04-08,Technical,Resolved
+T6620,C2180,2023-04-04,Other,Resolved
+T6621,C2180,2023-04-26,Technical,Resolved
+T6622,C2183,2025-08-30,Service Quality,Resolved
+T6623,C2183,2025-09-27,Billing,Resolved
+T6624,C2185,2025-12-25,Billing,Resolved
+T6625,C2185,2025-12-21,Other,Resolved
+T6626,C2185,2025-11-12,Technical,Resolved
+T6627,C2187,2024-12-27,Billing,Resolved
+T6628,C2189,2024-07-02,Billing,Resolved
+T6629,C2190,2025-05-30,Billing,Resolved
+T6630,C2190,2025-08-09,Technical,Resolved
+T6631,C2193,2025-05-18,Technical,Open
+T6632,C2194,2025-01-29,Technical,Resolved
+T6633,C2195,2025-03-01,Service Quality,Resolved
+T6634,C2195,2025-02-17,Billing,Resolved
+T6635,C2195,2024-07-30,Billing,Resolved
+T6636,C2195,2024-09-11,Billing,Open
+T6637,C2196,2024-12-24,Account,Resolved
+T6638,C2196,2025-11-18,Billing,Resolved
+T6639,C2199,2023-05-04,Billing,Resolved
+T6640,C2200,2025-07-20,Technical,Resolved
+T6641,C2201,2025-08-24,Service Quality,Resolved
+T6642,C2202,2024-03-24,Service Quality,Resolved
+T6643,C2202,2024-05-04,Billing,Resolved
+T6644,C2206,2025-07-07,Billing,Resolved
+T6645,C2207,2024-06-17,Billing,Resolved
+T6646,C2207,2024-07-13,Technical,Resolved
+T6647,C2207,2024-03-25,Billing,Resolved
+T6648,C2207,2024-07-25,Technical,Resolved
+T6649,C2208,2023-04-05,Billing,Resolved
+T6650,C2208,2023-02-15,Billing,Resolved
+T6651,C2208,2023-09-19,Technical,Resolved
+T6652,C2209,2025-08-30,Technical,Resolved
+T6653,C2210,2024-04-15,Billing,Resolved
+T6654,C2210,2025-03-30,Service Quality,Open
+T6655,C2212,2024-11-27,Service Quality,Resolved
+T6656,C2212,2025-03-23,Other,Resolved
+T6657,C2212,2024-12-04,Technical,Resolved
+T6658,C2212,2024-12-15,Other,Resolved
+T6659,C2214,2023-02-10,Technical,Resolved
+T6660,C2214,2023-07-18,Billing,Resolved
+T6661,C2214,2023-01-27,Service Quality,Resolved
+T6662,C2215,2023-10-03,Account,Resolved
+T6663,C2215,2023-10-10,Account,Resolved
+T6664,C2216,2024-07-10,Billing,Resolved
+T6665,C2216,2024-03-13,Service Quality,Resolved
+T6666,C2216,2024-05-15,Technical,Resolved
+T6667,C2216,2024-06-11,Billing,Resolved
+T6668,C2216,2025-12-17,Account,Open
+T6669,C2218,2025-05-24,Billing,Resolved
+T6670,C2218,2025-10-18,Technical,Resolved
+T6671,C2220,2024-05-04,Billing,Resolved
+T6672,C2220,2025-09-23,Billing,Open
+T6673,C2220,2025-02-28,Technical,Resolved
+T6674,C2222,2025-11-25,Technical,Resolved
+T6675,C2225,2025-05-24,Technical,Resolved
+T6676,C2227,2025-03-04,Service Quality,Resolved
+T6677,C2228,2025-12-24,Account,Resolved
+T6678,C2230,2024-10-02,Billing,Resolved
+T6679,C2230,2024-09-21,Other,Resolved
+T6680,C2230,2024-09-26,Billing,Resolved
+T6681,C2231,2025-01-04,Technical,Resolved
+T6682,C2231,2024-11-06,Billing,Resolved
+T6683,C2231,2024-11-02,Service Quality,Resolved
+T6684,C2231,2024-10-13,Service Quality,Resolved
+T6685,C2235,2025-08-02,Technical,Resolved
+T6686,C2236,2024-02-13,Service Quality,Resolved
+T6687,C2236,2024-04-01,Account,Open
+T6688,C2236,2024-03-07,Billing,Resolved
+T6689,C2238,2025-10-05,Service Quality,Resolved
+T6690,C2238,2025-08-14,Technical,Resolved
+T6691,C2239,2023-11-16,Account,Resolved
+T6692,C2239,2023-04-29,Service Quality,Resolved
+T6693,C2239,2025-11-16,Service Quality,Resolved
+T6694,C2242,2025-12-04,Technical,Resolved
+T6695,C2242,2025-03-17,Technical,Resolved
+T6696,C2244,2025-05-11,Billing,Resolved
+T6697,C2244,2025-06-11,Service Quality,Resolved
+T6698,C2244,2025-10-30,Service Quality,Resolved
+T6699,C2244,2025-07-05,Technical,Open
+T6700,C2244,2025-06-28,Technical,Resolved
+T6701,C2245,2025-10-05,Technical,Resolved
+T6702,C2245,2025-08-19,Technical,Resolved
+T6703,C2245,2025-12-23,Billing,Resolved
+T6704,C2245,2025-12-30,Technical,Resolved
+T6705,C2245,2025-12-17,Service Quality,Resolved
+T6706,C2247,2024-05-07,Billing,Resolved
+T6707,C2249,2025-03-14,Service Quality,Resolved
+T6708,C2249,2025-05-21,Billing,Resolved
+T6709,C2250,2025-08-01,Service Quality,Resolved
+T6710,C2250,2024-12-22,Billing,Resolved
+T6711,C2251,2025-04-28,Technical,Resolved
+T6712,C2251,2025-02-23,Billing,Resolved
+T6713,C2251,2025-11-28,Service Quality,Resolved
+T6714,C2251,2025-11-16,Technical,Open
+T6715,C2251,2025-11-20,Billing,Resolved
+T6716,C2251,2025-12-04,Technical,Resolved
+T6717,C2254,2025-12-25,Service Quality,Resolved
+T6718,C2254,2025-04-09,Technical,Resolved
+T6719,C2254,2025-01-18,Service Quality,Resolved
+T6720,C2255,2025-06-03,Technical,Resolved
+T6721,C2255,2025-07-15,Billing,Resolved
+T6722,C2256,2025-05-12,Billing,Resolved
+T6723,C2256,2023-07-05,Technical,Resolved
+T6724,C2257,2025-12-13,Technical,Resolved
+T6725,C2257,2025-11-05,Billing,Resolved
+T6726,C2258,2025-05-09,Service Quality,Resolved
+T6727,C2259,2024-01-25,Technical,Resolved
+T6728,C2260,2025-01-11,Service Quality,Resolved
+T6729,C2260,2024-12-11,Service Quality,Resolved
+T6730,C2260,2024-12-22,Other,Resolved
+T6731,C2260,2024-12-23,Technical,Resolved
+T6732,C2260,2025-01-01,Technical,Resolved
+T6733,C2260,2025-01-09,Billing,Resolved
+T6734,C2260,2025-01-22,Technical,Resolved
+T6735,C2261,2024-02-04,Technical,Resolved
+T6736,C2262,2023-05-19,Service Quality,Resolved
+T6737,C2263,2025-01-24,Account,Resolved
+T6738,C2263,2024-10-11,Service Quality,Resolved
+T6739,C2263,2025-05-23,Technical,Resolved
+T6740,C2264,2025-09-15,Other,Resolved
+T6741,C2265,2025-10-03,Technical,Open
+T6742,C2265,2025-12-19,Technical,Resolved
+T6743,C2265,2025-08-12,Service Quality,Resolved
+T6744,C2265,2025-12-21,Technical,Resolved
+T6745,C2265,2025-11-16,Technical,Resolved
+T6746,C2266,2024-05-22,Service Quality,Resolved
+T6747,C2269,2025-11-09,Service Quality,Resolved
+T6748,C2269,2025-11-28,Service Quality,Resolved
+T6749,C2269,2025-12-14,Billing,Resolved
+T6750,C2270,2024-03-23,Billing,Resolved
+T6751,C2270,2024-03-19,Account,Resolved
+T6752,C2271,2025-10-15,Technical,Resolved
+T6753,C2271,2025-12-02,Billing,Resolved
+T6754,C2271,2025-12-20,Billing,Resolved
+T6755,C2271,2025-10-29,Service Quality,Resolved
+T6756,C2271,2025-09-09,Service Quality,Resolved
+T6757,C2272,2024-08-29,Service Quality,Resolved
+T6758,C2272,2024-09-04,Service Quality,Resolved
+T6759,C2272,2024-08-30,Technical,Resolved
+T6760,C2274,2023-02-06,Service Quality,Resolved
+T6761,C2275,2025-07-28,Service Quality,Resolved
+T6762,C2276,2025-04-02,Technical,Resolved
+T6763,C2277,2023-08-26,Technical,Resolved
+T6764,C2277,2023-11-22,Account,Resolved
+T6765,C2277,2023-10-29,Account,Open
+T6766,C2278,2025-10-08,Billing,Resolved
+T6767,C2278,2024-06-15,Technical,Resolved
+T6768,C2281,2025-05-21,Service Quality,Resolved
+T6769,C2283,2025-12-04,Billing,Resolved
+T6770,C2284,2024-01-24,Billing,Open
+T6771,C2285,2024-03-29,Technical,Resolved
+T6772,C2285,2023-10-17,Billing,Resolved
+T6773,C2286,2025-10-14,Technical,Resolved
+T6774,C2287,2024-05-25,Billing,Resolved
+T6775,C2287,2023-07-02,Billing,Open
+T6776,C2288,2025-04-28,Billing,Resolved
+T6777,C2289,2025-05-02,Service Quality,Resolved
+T6778,C2290,2023-08-18,Service Quality,Resolved
+T6779,C2292,2025-01-07,Billing,Resolved
+T6780,C2292,2024-11-14,Service Quality,Resolved
+T6781,C2294,2025-02-26,Billing,Resolved
+T6782,C2296,2025-11-29,Technical,Resolved
+T6783,C2296,2025-11-22,Technical,Resolved
+T6784,C2297,2025-08-11,Other,Resolved
+T6785,C2297,2025-11-11,Technical,Resolved
+T6786,C2298,2025-07-24,Technical,Resolved
+T6787,C2298,2025-08-19,Other,Resolved
+T6788,C2298,2025-07-19,Technical,Resolved
+T6789,C2298,2025-09-06,Other,Resolved
+T6790,C2298,2024-06-17,Technical,Resolved
+T6791,C2298,2024-10-18,Billing,Resolved
+T6792,C2299,2025-06-20,Other,Open
+T6793,C2300,2025-01-04,Account,Resolved
+T6794,C2301,2025-07-03,Service Quality,Resolved
+T6795,C2301,2025-08-12,Technical,Open
+T6796,C2301,2025-06-25,Technical,Resolved
+T6797,C2302,2024-07-28,Billing,Resolved
+T6798,C2302,2025-04-06,Technical,Open
+T6799,C2302,2024-07-25,Technical,Resolved
+T6800,C2305,2025-08-10,Service Quality,Resolved
+T6801,C2306,2025-06-23,Billing,Resolved
+T6802,C2306,2025-06-07,Service Quality,Resolved
+T6803,C2307,2024-05-03,Technical,Resolved
+T6804,C2308,2024-11-03,Technical,Resolved
+T6805,C2308,2024-10-23,Account,Open
+T6806,C2308,2024-09-13,Service Quality,Resolved
+T6807,C2308,2024-11-17,Technical,Resolved
+T6808,C2308,2024-09-21,Technical,Resolved
+T6809,C2308,2024-07-11,Account,Resolved
+T6810,C2310,2023-10-06,Billing,Resolved
+T6811,C2310,2023-10-07,Technical,Resolved
+T6812,C2311,2023-11-03,Technical,Resolved
+T6813,C2311,2023-11-19,Technical,Resolved
+T6814,C2312,2025-10-20,Technical,Resolved
+T6815,C2312,2025-12-25,Technical,Resolved
+T6816,C2312,2025-11-24,Billing,Resolved
+T6817,C2314,2025-12-02,Other,Resolved
+T6818,C2314,2025-11-22,Billing,Resolved
+T6819,C2314,2025-11-26,Technical,Resolved
+T6820,C2316,2025-07-14,Billing,Resolved
+T6821,C2316,2023-08-21,Account,Resolved
+T6822,C2318,2025-07-13,Other,Resolved
+T6823,C2318,2024-01-23,Account,Resolved
+T6824,C2318,2023-10-22,Account,Resolved
+T6825,C2318,2025-09-19,Technical,Resolved
+T6826,C2319,2025-12-10,Billing,Resolved
+T6827,C2319,2025-08-20,Billing,Resolved
+T6828,C2320,2025-02-13,Billing,Resolved
+T6829,C2320,2025-11-21,Technical,Open
+T6830,C2320,2025-11-24,Technical,Open
+T6831,C2320,2025-08-20,Technical,Open
+T6832,C2321,2025-01-20,Technical,Resolved
+T6833,C2322,2025-03-19,Technical,Open
+T6834,C2322,2024-05-22,Technical,Resolved
+T6835,C2322,2025-11-28,Technical,Resolved
+T6836,C2322,2025-02-27,Account,Resolved
+T6837,C2322,2024-06-26,Billing,Resolved
+T6838,C2322,2025-06-08,Billing,Resolved
+T6839,C2324,2025-12-19,Account,Resolved
+T6840,C2324,2025-10-30,Technical,Resolved
+T6841,C2324,2025-11-15,Service Quality,Resolved
+T6842,C2324,2025-03-18,Billing,Resolved
+T6843,C2324,2025-03-18,Technical,Resolved
+T6844,C2324,2025-03-16,Technical,Resolved
+T6845,C2325,2024-08-14,Billing,Resolved
+T6846,C2325,2024-12-14,Technical,Resolved
+T6847,C2325,2024-12-09,Billing,Resolved
+T6848,C2326,2024-08-26,Technical,Resolved
+T6849,C2326,2023-11-14,Service Quality,Resolved
+T6850,C2326,2025-09-19,Account,Resolved
+T6851,C2326,2025-12-05,Technical,Open
+T6852,C2327,2023-12-04,Billing,Resolved
+T6853,C2328,2023-09-17,Other,Resolved
+T6854,C2328,2023-07-24,Technical,Resolved
+T6855,C2328,2023-08-15,Service Quality,Resolved
+T6856,C2328,2023-08-20,Service Quality,Resolved
+T6857,C2328,2023-08-09,Billing,Resolved
+T6858,C2328,2023-09-12,Service Quality,Resolved
+T6859,C2330,2025-12-09,Service Quality,Resolved
+T6860,C2332,2024-11-20,Service Quality,Resolved
+T6861,C2334,2024-09-28,Billing,Resolved
+T6862,C2335,2025-12-04,Service Quality,Resolved
+T6863,C2335,2025-10-19,Billing,Resolved
+T6864,C2335,2025-10-07,Billing,Resolved
+T6865,C2336,2024-10-06,Technical,Resolved
+T6866,C2337,2025-10-17,Technical,Resolved
+T6867,C2338,2024-06-19,Service Quality,Resolved
+T6868,C2338,2025-03-03,Service Quality,Resolved
+T6869,C2338,2024-03-08,Account,Resolved
+T6870,C2338,2025-12-02,Technical,Resolved
+T6871,C2338,2025-12-16,Account,Resolved
+T6872,C2339,2024-06-13,Service Quality,Resolved
+T6873,C2341,2025-12-21,Account,Resolved
+T6874,C2341,2025-12-22,Service Quality,Open
+T6875,C2342,2025-01-01,Technical,Resolved
+T6876,C2342,2024-12-29,Account,Resolved
+T6877,C2343,2025-06-17,Account,Resolved
+T6878,C2344,2025-09-29,Technical,Resolved
+T6879,C2346,2023-08-07,Account,Resolved
+T6880,C2346,2023-08-16,Billing,Resolved
+T6881,C2347,2025-05-02,Billing,Resolved
+T6882,C2349,2024-10-10,Other,Resolved
+T6883,C2349,2024-08-08,Billing,Resolved
+T6884,C2349,2024-09-01,Billing,Resolved
+T6885,C2352,2024-08-16,Account,Resolved
+T6886,C2353,2024-02-23,Technical,Resolved
+T6887,C2353,2024-01-25,Technical,Open
+T6888,C2353,2024-02-05,Technical,Resolved
+T6889,C2353,2024-02-18,Service Quality,Resolved
+T6890,C2354,2024-12-05,Technical,Resolved
+T6891,C2355,2024-07-02,Service Quality,Resolved
+T6892,C2355,2024-08-01,Technical,Open
+T6893,C2355,2024-11-03,Account,Resolved
+T6894,C2355,2025-02-03,Account,Resolved
+T6895,C2355,2024-08-26,Technical,Resolved
+T6896,C2355,2024-03-30,Service Quality,Resolved
+T6897,C2355,2025-04-03,Technical,Resolved
+T6898,C2356,2025-03-09,Account,Resolved
+T6899,C2357,2025-10-26,Billing,Resolved
+T6900,C2359,2023-09-14,Technical,Resolved
+T6901,C2359,2025-01-23,Service Quality,Resolved
+T6902,C2359,2024-05-05,Technical,Resolved
+T6903,C2360,2024-03-28,Billing,Open
+T6904,C2360,2024-02-22,Billing,Resolved
+T6905,C2360,2024-02-03,Technical,Resolved
+T6906,C2360,2024-02-01,Technical,Resolved
+T6907,C2362,2025-12-29,Other,Resolved
+T6908,C2363,2025-07-31,Billing,Resolved
+T6909,C2363,2024-12-16,Service Quality,Resolved
+T6910,C2363,2025-04-19,Billing,Resolved
+T6911,C2364,2025-11-27,Technical,Resolved
+T6912,C2364,2025-06-03,Other,Resolved
+T6913,C2365,2025-12-27,Service Quality,Resolved
+T6914,C2367,2025-09-29,Billing,Resolved
+T6915,C2367,2025-05-23,Technical,Open
+T6916,C2368,2025-10-29,Technical,Resolved
+T6917,C2369,2025-12-05,Billing,Resolved
+T6918,C2370,2025-08-10,Technical,Resolved
+T6919,C2371,2025-05-05,Account,Resolved
+T6920,C2372,2025-01-04,Technical,Resolved
+T6921,C2372,2024-12-24,Account,Resolved
+T6922,C2374,2023-02-15,Technical,Resolved
+T6923,C2374,2023-04-30,Service Quality,Resolved
+T6924,C2374,2023-02-02,Billing,Resolved
+T6925,C2374,2023-04-21,Technical,Resolved
+T6926,C2374,2023-02-20,Technical,Open
+T6927,C2377,2024-12-13,Technical,Resolved
+T6928,C2378,2024-05-09,Technical,Resolved
+T6929,C2378,2024-04-28,Technical,Open
+T6930,C2379,2025-12-27,Account,Resolved
+T6931,C2380,2023-03-21,Technical,Resolved
+T6932,C2380,2023-03-24,Technical,Resolved
+T6933,C2380,2023-05-07,Billing,Resolved
+T6934,C2380,2023-04-02,Technical,Resolved
+T6935,C2381,2023-04-02,Billing,Resolved
+T6936,C2382,2024-05-19,Other,Resolved
+T6937,C2383,2025-01-25,Technical,Resolved
+T6938,C2383,2025-12-20,Technical,Resolved
+T6939,C2384,2024-04-02,Billing,Resolved
+T6940,C2385,2025-12-15,Billing,Resolved
+T6941,C2386,2025-12-29,Service Quality,Resolved
+T6942,C2388,2023-12-28,Account,Resolved
+T6943,C2389,2025-12-23,Service Quality,Open
+T6944,C2390,2025-02-17,Account,Resolved
+T6945,C2390,2024-08-15,Service Quality,Open
+T6946,C2390,2024-08-01,Account,Resolved
+T6947,C2391,2025-11-13,Service Quality,Resolved
+T6948,C2393,2025-08-21,Account,Resolved
+T6949,C2394,2025-03-28,Technical,Resolved
+T6950,C2394,2025-09-03,Technical,Open
+T6951,C2396,2025-10-20,Service Quality,Resolved
+T6952,C2396,2025-12-17,Other,Resolved
+T6953,C2396,2025-11-24,Service Quality,Resolved
+T6954,C2396,2025-10-28,Account,Resolved
+T6955,C2397,2025-10-04,Technical,Resolved
+T6956,C2397,2025-03-09,Technical,Resolved
+T6957,C2397,2025-04-09,Service Quality,Resolved
+T6958,C2398,2025-09-23,Account,Resolved
+T6959,C2399,2025-03-30,Billing,Resolved
+T6960,C2400,2024-01-14,Account,Resolved
+T6961,C2401,2025-03-01,Technical,Open
+T6962,C2401,2025-10-12,Billing,Resolved
+T6963,C2401,2024-02-15,Service Quality,Resolved
+T6964,C2401,2025-11-21,Billing,Resolved
+T6965,C2403,2025-01-12,Technical,Resolved
+T6966,C2404,2025-09-17,Service Quality,Resolved
+T6967,C2404,2025-11-09,Billing,Open
+T6968,C2404,2025-11-20,Billing,Resolved
+T6969,C2405,2025-12-29,Billing,Open
+T6970,C2409,2024-05-18,Technical,Open
+T6971,C2412,2025-12-21,Technical,Resolved
+T6972,C2412,2025-09-23,Other,Resolved
+T6973,C2413,2024-04-25,Service Quality,Open
+T6974,C2413,2024-05-15,Billing,Open
+T6975,C2413,2024-03-11,Service Quality,Resolved
+T6976,C2415,2024-10-30,Technical,Resolved
+T6977,C2415,2024-11-18,Account,Resolved
+T6978,C2415,2024-10-30,Service Quality,Resolved
+T6979,C2415,2024-10-24,Other,Resolved
+T6980,C2415,2025-07-16,Technical,Resolved
+T6981,C2415,2025-08-31,Other,Resolved
+T6982,C2416,2025-11-29,Billing,Resolved
+T6983,C2416,2025-12-05,Billing,Resolved
+T6984,C2416,2025-12-02,Billing,Resolved
+T6985,C2416,2025-11-25,Technical,Resolved
+T6986,C2417,2025-08-11,Billing,Resolved
+T6987,C2418,2025-01-10,Billing,Resolved
+T6988,C2418,2024-12-21,Service Quality,Resolved
+T6989,C2419,2024-02-24,Technical,Resolved
+T6990,C2419,2024-04-07,Service Quality,Resolved
+T6991,C2419,2024-03-18,Service Quality,Resolved
+T6992,C2420,2025-09-19,Service Quality,Resolved
+T6993,C2420,2024-12-30,Service Quality,Resolved
+T6994,C2422,2025-11-06,Other,Resolved
+T6995,C2423,2025-12-13,Service Quality,Resolved
+T6996,C2423,2025-12-27,Account,Open
+T6997,C2424,2024-12-26,Technical,Resolved
+T6998,C2426,2025-09-29,Service Quality,Resolved
+T6999,C2428,2025-04-24,Billing,Resolved
+T7000,C2428,2025-04-09,Service Quality,Resolved
+T7001,C2430,2025-02-16,Billing,Resolved
+T7002,C2430,2024-03-28,Billing,Resolved
+T7003,C2430,2024-07-23,Technical,Resolved
+T7004,C2431,2024-07-21,Account,Resolved
+T7005,C2431,2024-07-14,Account,Resolved
+T7006,C2433,2025-08-15,Service Quality,Resolved
+T7007,C2435,2025-10-26,Technical,Resolved
+T7008,C2436,2025-09-24,Billing,Resolved
+T7009,C2437,2025-10-14,Service Quality,Resolved
+T7010,C2438,2024-06-24,Technical,Resolved
+T7011,C2438,2024-07-19,Technical,Open
+T7012,C2439,2023-10-22,Service Quality,Resolved
+T7013,C2439,2024-10-13,Service Quality,Resolved
+T7014,C2441,2025-11-06,Technical,Resolved
+T7015,C2441,2025-07-18,Technical,Resolved
+T7016,C2442,2025-04-08,Billing,Open
+T7017,C2442,2025-05-15,Service Quality,Resolved
+T7018,C2442,2025-05-27,Billing,Resolved
+T7019,C2443,2025-08-20,Technical,Resolved
+T7020,C2443,2025-10-22,Service Quality,Resolved
+T7021,C2444,2024-08-05,Technical,Resolved
+T7022,C2444,2023-07-14,Technical,Resolved
+T7023,C2444,2024-03-07,Service Quality,Resolved
+T7024,C2444,2025-03-07,Account,Resolved
+T7025,C2444,2024-04-08,Billing,Resolved
+T7026,C2446,2025-04-21,Technical,Resolved
+T7027,C2447,2025-12-19,Technical,Resolved
+T7028,C2448,2023-10-17,Technical,Resolved
+T7029,C2449,2025-05-05,Service Quality,Resolved
+T7030,C2449,2025-09-11,Billing,Resolved
+T7031,C2450,2025-05-04,Billing,Resolved
+T7032,C2450,2025-05-28,Billing,Resolved
+T7033,C2450,2025-08-27,Service Quality,Resolved
+T7034,C2450,2025-05-05,Billing,Resolved
+T7035,C2451,2025-08-30,Service Quality,Resolved
+T7036,C2452,2025-03-30,Service Quality,Open
+T7037,C2452,2023-10-15,Service Quality,Resolved
+T7038,C2454,2025-10-17,Technical,Open
+T7039,C2455,2025-05-16,Technical,Resolved
+T7040,C2455,2025-12-02,Billing,Open
+T7041,C2455,2025-03-08,Technical,Resolved
+T7042,C2457,2025-03-27,Technical,Resolved
+T7043,C2457,2025-05-25,Billing,Resolved
+T7044,C2458,2024-10-13,Billing,Open
+T7045,C2458,2025-04-07,Service Quality,Resolved
+T7046,C2459,2024-07-19,Service Quality,Resolved
+T7047,C2461,2025-05-25,Billing,Resolved
+T7048,C2462,2024-12-14,Account,Resolved
+T7049,C2462,2025-08-28,Account,Resolved
+T7050,C2463,2025-09-26,Technical,Resolved
+T7051,C2463,2025-02-07,Billing,Resolved
+T7052,C2463,2025-01-30,Billing,Resolved
+T7053,C2464,2024-04-02,Billing,Resolved
+T7054,C2465,2025-12-08,Account,Resolved
+T7055,C2466,2025-01-18,Billing,Resolved
+T7056,C2467,2023-04-24,Service Quality,Resolved
+T7057,C2468,2023-10-24,Technical,Resolved
+T7058,C2468,2023-11-11,Account,Resolved
+T7059,C2468,2023-10-31,Service Quality,Open
+T7060,C2468,2023-10-25,Technical,Resolved
+T7061,C2468,2023-11-16,Service Quality,Resolved
+T7062,C2469,2025-07-05,Service Quality,Resolved
+T7063,C2470,2025-03-18,Technical,Resolved
+T7064,C2471,2025-01-25,Billing,Resolved
+T7065,C2471,2024-04-18,Billing,Resolved
+T7066,C2471,2024-03-28,Technical,Resolved
+T7067,C2474,2025-12-07,Account,Resolved
+T7068,C2476,2024-07-17,Service Quality,Resolved
+T7069,C2477,2025-12-19,Technical,Resolved
+T7070,C2477,2025-12-07,Billing,Resolved
+T7071,C2479,2024-10-28,Technical,Resolved
+T7072,C2479,2024-09-01,Account,Resolved
+T7073,C2481,2025-09-26,Billing,Resolved
+T7074,C2481,2025-12-01,Technical,Resolved
+T7075,C2481,2025-08-11,Account,Resolved
+T7076,C2481,2025-12-04,Billing,Resolved
+T7077,C2482,2025-02-21,Service Quality,Open
+T7078,C2487,2023-06-09,Other,Resolved
+T7079,C2488,2025-08-26,Billing,Resolved
+T7080,C2488,2025-07-27,Technical,Resolved
+T7081,C2488,2025-12-06,Billing,Resolved
+T7082,C2489,2024-12-16,Technical,Resolved
+T7083,C2490,2025-01-29,Account,Resolved
+T7084,C2490,2025-12-04,Technical,Resolved
+T7085,C2491,2025-03-13,Billing,Resolved
+T7086,C2492,2025-11-02,Billing,Resolved
+T7087,C2493,2025-12-28,Service Quality,Resolved
+T7088,C2493,2025-08-08,Technical,Resolved
+T7089,C2495,2024-03-30,Billing,Resolved
+T7090,C2496,2025-08-27,Service Quality,Resolved
+T7091,C2497,2025-09-26,Service Quality,Resolved
+T7092,C2498,2024-05-08,Service Quality,Resolved
+T7093,C2498,2024-04-23,Service Quality,Resolved
+T7094,C2498,2024-05-11,Account,Resolved
+T7095,C2499,2025-09-22,Technical,Resolved
+T7096,C2500,2025-11-20,Service Quality,Resolved
+T7097,C2502,2024-05-18,Technical,Open
+T7098,C2502,2024-05-08,Service Quality,Resolved
+T7099,C2502,2024-06-17,Billing,Resolved
+T7100,C2507,2023-11-06,Technical,Resolved
+T7101,C2507,2023-12-20,Technical,Resolved
+T7102,C2507,2023-09-12,Service Quality,Resolved
+T7103,C2507,2023-11-24,Technical,Resolved
+T7104,C2509,2025-10-06,Service Quality,Resolved
+T7105,C2509,2025-04-21,Service Quality,Resolved
+T7106,C2509,2024-08-24,Technical,Resolved
+T7107,C2509,2023-04-04,Billing,Resolved
+T7108,C2511,2025-12-17,Technical,Resolved
+T7109,C2512,2025-05-02,Billing,Open
+T7110,C2513,2025-08-07,Technical,Resolved
+T7111,C2513,2025-05-03,Service Quality,Resolved
+T7112,C2513,2025-09-26,Other,Resolved
+T7113,C2514,2024-07-19,Billing,Resolved
+T7114,C2515,2025-07-26,Service Quality,Resolved
+T7115,C2515,2025-07-23,Technical,Resolved
+T7116,C2515,2025-07-17,Account,Resolved
+T7117,C2515,2025-06-16,Service Quality,Resolved
+T7118,C2515,2025-07-03,Technical,Resolved
+T7119,C2516,2024-02-01,Service Quality,Resolved
+T7120,C2516,2024-12-15,Billing,Resolved
+T7121,C2516,2023-04-22,Technical,Resolved
+T7122,C2516,2023-06-30,Account,Resolved
+T7123,C2516,2024-03-17,Technical,Open
+T7124,C2516,2023-08-07,Billing,Resolved
+T7125,C2516,2024-09-03,Account,Resolved
+T7126,C2517,2025-12-07,Technical,Open
+T7127,C2518,2025-08-05,Technical,Resolved
+T7128,C2521,2025-08-14,Billing,Resolved
+T7129,C2522,2025-12-06,Service Quality,Resolved
+T7130,C2523,2025-10-08,Billing,Resolved
+T7131,C2523,2025-12-21,Technical,Resolved
+T7132,C2523,2025-10-23,Technical,Resolved
+T7133,C2523,2025-09-23,Service Quality,Resolved
+T7134,C2523,2025-10-28,Technical,Resolved
+T7135,C2523,2025-11-20,Technical,Open
+T7136,C2525,2024-12-10,Account,Resolved
+T7137,C2525,2025-01-14,Billing,Resolved
+T7138,C2526,2025-10-01,Billing,Resolved
+T7139,C2526,2025-12-16,Technical,Resolved
+T7140,C2526,2025-07-28,Service Quality,Resolved
+T7141,C2526,2025-02-11,Billing,Resolved
+T7142,C2527,2025-05-28,Technical,Resolved
+T7143,C2527,2025-07-03,Technical,Resolved
+T7144,C2527,2025-01-18,Billing,Resolved
+T7145,C2527,2024-11-21,Billing,Resolved
+T7146,C2528,2024-08-27,Technical,Open
+T7147,C2528,2024-09-03,Billing,Resolved
+T7148,C2529,2025-12-15,Service Quality,Resolved
+T7149,C2529,2025-10-18,Billing,Resolved
+T7150,C2530,2025-08-12,Service Quality,Resolved
+T7151,C2530,2025-03-01,Service Quality,Resolved
+T7152,C2531,2024-07-17,Technical,Resolved
+T7153,C2534,2025-01-02,Other,Resolved
+T7154,C2535,2025-11-08,Technical,Resolved
+T7155,C2535,2025-11-03,Other,Resolved
+T7156,C2536,2025-11-18,Billing,Resolved
+T7157,C2537,2023-11-03,Billing,Open
+T7158,C2537,2024-07-20,Service Quality,Resolved
+T7159,C2537,2025-04-14,Billing,Resolved
+T7160,C2539,2025-07-11,Billing,Resolved
+T7161,C2539,2025-05-07,Service Quality,Open
+T7162,C2539,2025-04-28,Technical,Resolved
+T7163,C2540,2025-10-26,Technical,Resolved
+T7164,C2540,2023-08-06,Billing,Resolved
+T7165,C2540,2024-05-30,Technical,Resolved
+T7166,C2541,2025-12-21,Service Quality,Resolved
+T7167,C2541,2025-10-28,Technical,Resolved
+T7168,C2541,2025-12-11,Service Quality,Resolved
+T7169,C2541,2025-12-12,Technical,Resolved
+T7170,C2542,2024-05-04,Account,Resolved
+T7171,C2543,2025-07-29,Technical,Resolved
+T7172,C2543,2025-09-22,Account,Resolved
+T7173,C2543,2025-03-26,Billing,Resolved
+T7174,C2544,2025-04-18,Account,Resolved
+T7175,C2544,2025-05-25,Technical,Resolved
+T7176,C2545,2024-10-09,Technical,Resolved
+T7177,C2546,2025-04-24,Other,Resolved
+T7178,C2546,2025-04-24,Technical,Resolved
+T7179,C2546,2025-11-09,Billing,Resolved
+T7180,C2547,2024-12-16,Service Quality,Resolved
+T7181,C2549,2024-07-01,Other,Open
+T7182,C2549,2023-11-29,Technical,Resolved
+T7183,C2549,2024-07-11,Technical,Resolved
+T7184,C2549,2024-02-13,Service Quality,Resolved
+T7185,C2551,2025-07-24,Service Quality,Resolved
+T7186,C2551,2025-01-12,Technical,Resolved
+T7187,C2552,2025-12-17,Account,Resolved
+T7188,C2552,2025-08-10,Billing,Resolved
+T7189,C2553,2025-09-01,Technical,Resolved
+T7190,C2553,2025-07-14,Other,Resolved
+T7191,C2554,2025-11-24,Service Quality,Open
+T7192,C2554,2025-11-13,Technical,Resolved
+T7193,C2556,2025-03-29,Technical,Resolved
+T7194,C2558,2024-06-12,Service Quality,Resolved
+T7195,C2558,2025-05-16,Billing,Resolved
+T7196,C2559,2025-11-30,Account,Resolved
+T7197,C2559,2025-11-20,Technical,Resolved
+T7198,C2559,2025-10-30,Account,Resolved
+T7199,C2559,2025-11-10,Service Quality,Resolved
+T7200,C2559,2025-12-10,Technical,Open
+T7201,C2561,2025-10-09,Technical,Resolved
+T7202,C2561,2025-08-15,Billing,Resolved
+T7203,C2563,2025-09-28,Account,Open
+T7204,C2564,2024-03-27,Service Quality,Resolved
+T7205,C2566,2025-12-28,Billing,Resolved
+T7206,C2566,2025-10-18,Technical,Resolved
+T7207,C2566,2025-12-19,Technical,Resolved
+T7208,C2567,2024-10-26,Billing,Resolved
+T7209,C2568,2025-11-30,Billing,Resolved
+T7210,C2568,2025-08-25,Billing,Resolved
+T7211,C2569,2023-11-18,Service Quality,Resolved
+T7212,C2571,2025-05-12,Billing,Resolved
+T7213,C2573,2025-06-11,Service Quality,Resolved
+T7214,C2576,2025-06-18,Account,Resolved
+T7215,C2577,2023-05-18,Billing,Resolved
+T7216,C2579,2024-07-11,Other,Resolved
+T7217,C2581,2023-09-25,Account,Resolved
+T7218,C2581,2023-08-02,Technical,Resolved
+T7219,C2584,2024-09-22,Technical,Resolved
+T7220,C2584,2024-10-17,Billing,Open
+T7221,C2584,2024-04-28,Service Quality,Resolved
+T7222,C2584,2024-11-26,Technical,Resolved
+T7223,C2586,2024-09-07,Billing,Resolved
+T7224,C2587,2025-03-30,Other,Resolved
+T7225,C2590,2025-12-14,Technical,Resolved
+T7226,C2592,2024-03-04,Account,Resolved
+T7227,C2593,2025-10-23,Technical,Resolved
+T7228,C2594,2025-03-05,Billing,Resolved
+T7229,C2594,2025-12-25,Billing,Resolved
+T7230,C2594,2025-11-05,Technical,Resolved
+T7231,C2595,2025-06-19,Billing,Open
+T7232,C2598,2025-08-17,Billing,Resolved
+T7233,C2598,2025-07-16,Service Quality,Resolved
+T7234,C2599,2024-04-29,Technical,Resolved
+T7235,C2600,2025-11-04,Technical,Resolved
+T7236,C2600,2025-11-22,Technical,Resolved
+T7237,C2600,2024-09-01,Account,Resolved
+T7238,C2600,2025-11-07,Billing,Resolved
+T7239,C2600,2025-09-27,Technical,Resolved
+T7240,C2600,2025-09-24,Account,Resolved
+T7241,C2601,2025-04-09,Service Quality,Resolved
+T7242,C2602,2025-10-28,Billing,Resolved
+T7243,C2602,2025-02-13,Service Quality,Resolved
+T7244,C2602,2025-08-31,Service Quality,Open
+T7245,C2602,2024-11-24,Technical,Resolved
+T7246,C2602,2024-06-17,Service Quality,Resolved
+T7247,C2603,2025-01-30,Technical,Resolved
+T7248,C2605,2025-12-08,Technical,Resolved
+T7249,C2605,2025-05-28,Service Quality,Open
+T7250,C2605,2025-11-24,Billing,Resolved
+T7251,C2607,2024-07-01,Technical,Resolved
+T7252,C2607,2025-01-12,Account,Resolved
+T7253,C2610,2025-05-21,Technical,Resolved
+T7254,C2611,2025-10-11,Other,Resolved
+T7255,C2612,2025-09-13,Billing,Resolved
+T7256,C2613,2025-11-02,Account,Resolved
+T7257,C2614,2025-12-18,Technical,Resolved
+T7258,C2614,2025-12-27,Technical,Resolved
+T7259,C2617,2025-12-03,Technical,Resolved
+T7260,C2617,2025-09-30,Technical,Resolved
+T7261,C2617,2025-10-22,Technical,Open
+T7262,C2620,2025-02-08,Technical,Resolved
+T7263,C2622,2025-11-25,Service Quality,Resolved
+T7264,C2623,2025-06-27,Technical,Resolved
+T7265,C2623,2025-06-22,Billing,Resolved
+T7266,C2624,2025-11-21,Technical,Resolved
+T7267,C2625,2025-12-23,Service Quality,Resolved
+T7268,C2625,2025-12-06,Billing,Resolved
+T7269,C2627,2023-11-30,Billing,Resolved
+T7270,C2628,2025-10-03,Service Quality,Resolved
+T7271,C2628,2024-04-16,Billing,Resolved
+T7272,C2629,2024-09-14,Technical,Resolved
+T7273,C2629,2023-03-18,Technical,Resolved
+T7274,C2634,2025-01-11,Billing,Resolved
+T7275,C2636,2023-07-08,Billing,Resolved
+T7276,C2637,2024-03-27,Technical,Resolved
+T7277,C2637,2024-10-11,Technical,Resolved
+T7278,C2637,2023-10-31,Technical,Resolved
+T7279,C2638,2025-08-12,Service Quality,Resolved
+T7280,C2638,2025-08-17,Technical,Resolved
+T7281,C2638,2025-08-19,Technical,Resolved
+T7282,C2638,2025-08-12,Technical,Resolved
+T7283,C2638,2025-08-18,Technical,Resolved
+T7284,C2639,2025-10-12,Billing,Resolved
+T7285,C2639,2025-11-08,Technical,Resolved
+T7286,C2639,2025-12-23,Technical,Resolved
+T7287,C2639,2025-12-20,Account,Resolved
+T7288,C2639,2025-11-11,Technical,Resolved
+T7289,C2639,2025-10-29,Technical,Resolved
+T7290,C2644,2025-07-07,Service Quality,Resolved
+T7291,C2644,2025-05-28,Service Quality,Resolved
+T7292,C2644,2025-10-04,Billing,Resolved
+T7293,C2645,2025-08-30,Technical,Resolved
+T7294,C2646,2025-03-05,Account,Resolved
+T7295,C2648,2024-10-14,Billing,Resolved
+T7296,C2648,2024-08-17,Other,Resolved
+T7297,C2648,2024-01-04,Account,Resolved
+T7298,C2648,2024-01-08,Technical,Resolved
+T7299,C2651,2025-03-02,Technical,Resolved
+T7300,C2652,2025-07-29,Other,Resolved
+T7301,C2654,2025-04-06,Billing,Resolved
+T7302,C2654,2025-11-05,Billing,Resolved
+T7303,C2655,2025-07-25,Other,Resolved
+T7304,C2656,2025-11-02,Service Quality,Resolved
+T7305,C2656,2025-11-05,Technical,Resolved
+T7306,C2656,2025-10-26,Billing,Resolved
+T7307,C2656,2025-10-30,Technical,Resolved
+T7308,C2657,2025-09-25,Technical,Resolved
+T7309,C2661,2025-11-07,Service Quality,Resolved
+T7310,C2662,2025-06-21,Technical,Resolved
+T7311,C2662,2024-10-14,Service Quality,Resolved
+T7312,C2664,2025-12-18,Technical,Resolved
+T7313,C2667,2023-09-27,Technical,Resolved
+T7314,C2669,2024-02-07,Technical,Resolved
+T7315,C2670,2025-12-24,Technical,Open
+T7316,C2673,2025-10-08,Billing,Resolved
+T7317,C2675,2023-05-27,Other,Resolved
+T7318,C2676,2025-12-08,Technical,Resolved
+T7319,C2676,2025-12-22,Technical,Resolved
+T7320,C2677,2024-12-15,Billing,Resolved
+T7321,C2677,2025-08-21,Other,Resolved
+T7322,C2678,2025-08-17,Billing,Resolved
+T7323,C2679,2025-11-01,Technical,Resolved
+T7324,C2679,2025-07-03,Billing,Resolved
+T7325,C2681,2025-09-20,Account,Resolved
+T7326,C2682,2025-09-06,Billing,Resolved
+T7327,C2682,2025-09-24,Service Quality,Resolved
+T7328,C2684,2023-03-25,Billing,Resolved
+T7329,C2684,2023-06-30,Billing,Resolved
+T7330,C2684,2023-06-18,Billing,Resolved
+T7331,C2684,2023-02-17,Billing,Resolved
+T7332,C2684,2023-06-18,Technical,Resolved
+T7333,C2685,2025-01-13,Technical,Resolved
+T7334,C2685,2025-09-28,Billing,Resolved
+T7335,C2685,2025-01-14,Account,Resolved
+T7336,C2687,2023-09-12,Account,Resolved
+T7337,C2687,2023-08-24,Account,Resolved
+T7338,C2687,2023-09-15,Billing,Resolved
+T7339,C2689,2025-04-02,Account,Resolved
+T7340,C2689,2025-02-27,Technical,Resolved
+T7341,C2689,2025-02-07,Service Quality,Resolved
+T7342,C2689,2025-01-26,Account,Open
+T7343,C2689,2025-01-15,Service Quality,Resolved
+T7344,C2689,2025-04-08,Service Quality,Resolved
+T7345,C2692,2025-09-30,Service Quality,Resolved
+T7346,C2693,2024-08-06,Billing,Resolved
+T7347,C2693,2024-08-29,Billing,Resolved
+T7348,C2694,2024-05-01,Account,Resolved
+T7349,C2695,2025-03-22,Service Quality,Resolved
+T7350,C2697,2025-12-04,Technical,Resolved
+T7351,C2703,2025-11-11,Billing,Resolved
+T7352,C2703,2025-11-30,Billing,Resolved
+T7353,C2703,2025-12-06,Service Quality,Resolved
+T7354,C2703,2025-12-05,Billing,Resolved
+T7355,C2704,2024-12-16,Technical,Resolved
+T7356,C2704,2025-07-01,Technical,Open
+T7357,C2704,2025-05-22,Billing,Resolved
+T7358,C2704,2024-08-25,Technical,Resolved
+T7359,C2705,2025-11-10,Account,Resolved
+T7360,C2706,2025-07-21,Account,Resolved
+T7361,C2707,2025-05-07,Technical,Resolved
+T7362,C2708,2025-11-27,Technical,Resolved
+T7363,C2708,2025-12-14,Billing,Resolved
+T7364,C2709,2024-12-20,Technical,Resolved
+T7365,C2709,2024-10-14,Billing,Resolved
+T7366,C2710,2025-07-04,Technical,Resolved
+T7367,C2710,2025-12-26,Billing,Resolved
+T7368,C2712,2025-05-24,Billing,Resolved
+T7369,C2715,2025-05-08,Account,Resolved
+T7370,C2715,2025-12-18,Technical,Resolved
+T7371,C2717,2025-03-08,Account,Resolved
+T7372,C2718,2025-07-25,Service Quality,Resolved
+T7373,C2721,2025-05-12,Service Quality,Resolved
+T7374,C2721,2025-08-10,Account,Resolved
+T7375,C2721,2025-11-06,Billing,Resolved
+T7376,C2721,2025-07-07,Service Quality,Resolved
+T7377,C2721,2025-09-14,Billing,Open
+T7378,C2722,2025-10-27,Billing,Resolved
+T7379,C2722,2025-11-03,Billing,Resolved
+T7380,C2727,2024-10-20,Technical,Resolved
+T7381,C2727,2024-11-30,Technical,Resolved
+T7382,C2727,2024-09-15,Technical,Resolved
+T7383,C2727,2024-10-22,Technical,Resolved
+T7384,C2727,2024-11-14,Technical,Resolved
+T7385,C2728,2024-09-09,Account,Resolved
+T7386,C2728,2024-03-11,Billing,Resolved
+T7387,C2728,2024-03-01,Billing,Resolved
+T7388,C2728,2024-01-02,Service Quality,Resolved
+T7389,C2728,2024-04-22,Service Quality,Resolved
+T7390,C2728,2024-02-16,Technical,Resolved
+T7391,C2729,2025-06-05,Service Quality,Resolved
+T7392,C2732,2025-10-22,Account,Resolved
+T7393,C2732,2025-05-12,Technical,Resolved
+T7394,C2733,2025-07-19,Billing,Resolved
+T7395,C2733,2025-06-28,Technical,Resolved
+T7396,C2733,2025-06-28,Billing,Resolved
+T7397,C2734,2025-11-06,Service Quality,Resolved
+T7398,C2735,2023-06-15,Technical,Resolved
+T7399,C2735,2023-07-29,Billing,Resolved
+T7400,C2735,2023-06-29,Technical,Resolved
+T7401,C2735,2023-07-25,Account,Resolved
+T7402,C2735,2023-06-08,Billing,Resolved
+T7403,C2735,2023-06-16,Technical,Resolved
+T7404,C2735,2023-06-19,Technical,Resolved
+T7405,C2736,2025-05-13,Billing,Resolved
+T7406,C2738,2025-12-06,Service Quality,Resolved
+T7407,C2744,2025-02-09,Account,Resolved
+T7408,C2745,2024-12-30,Account,Resolved
+T7409,C2747,2023-05-03,Billing,Resolved
+T7410,C2747,2023-09-05,Billing,Resolved
+T7411,C2747,2023-06-17,Technical,Resolved
+T7412,C2747,2023-09-20,Other,Resolved
+T7413,C2748,2023-01-29,Billing,Resolved
+T7414,C2748,2024-02-28,Billing,Resolved
+T7415,C2748,2023-11-19,Service Quality,Resolved
+T7416,C2748,2024-09-05,Technical,Resolved
+T7417,C2749,2024-09-30,Technical,Resolved
+T7418,C2751,2024-10-30,Technical,Resolved
+T7419,C2751,2024-10-21,Account,Open
+T7420,C2752,2023-02-24,Billing,Resolved
+T7421,C2752,2023-03-19,Account,Resolved
+T7422,C2755,2025-10-15,Service Quality,Resolved
+T7423,C2755,2025-03-26,Service Quality,Resolved
+T7424,C2755,2025-03-27,Service Quality,Resolved
+T7425,C2755,2025-05-05,Technical,Resolved
+T7426,C2756,2024-07-30,Technical,Resolved
+T7427,C2757,2025-03-01,Service Quality,Resolved
+T7428,C2760,2025-07-10,Service Quality,Resolved
+T7429,C2761,2025-01-23,Service Quality,Open
+T7430,C2763,2025-10-26,Service Quality,Resolved
+T7431,C2764,2025-06-06,Service Quality,Resolved
+T7432,C2764,2025-05-03,Service Quality,Resolved
+T7433,C2765,2025-08-02,Service Quality,Resolved
+T7434,C2769,2024-07-30,Billing,Resolved
+T7435,C2775,2024-06-06,Other,Resolved
+T7436,C2775,2025-09-03,Service Quality,Resolved
+T7437,C2779,2024-08-10,Technical,Resolved
+T7438,C2781,2024-11-28,Technical,Resolved
+T7439,C2781,2025-10-16,Service Quality,Open
+T7440,C2782,2023-12-08,Technical,Resolved
+T7441,C2782,2024-03-16,Billing,Resolved
+T7442,C2782,2024-03-24,Technical,Resolved
+T7443,C2783,2024-10-10,Billing,Resolved
+T7444,C2783,2024-12-03,Technical,Resolved
+T7445,C2783,2025-07-26,Service Quality,Resolved
+T7446,C2784,2023-03-04,Technical,Open
+T7447,C2784,2023-03-19,Billing,Resolved
+T7448,C2784,2023-02-28,Service Quality,Resolved
+T7449,C2784,2023-03-11,Account,Resolved
+T7450,C2784,2023-03-23,Technical,Resolved
+T7451,C2784,2023-03-25,Technical,Resolved
+T7452,C2784,2023-03-16,Other,Resolved
+T7453,C2785,2025-12-12,Technical,Resolved
+T7454,C2786,2025-04-06,Billing,Resolved
+T7455,C2787,2025-11-23,Billing,Resolved
+T7456,C2789,2025-11-04,Technical,Resolved
+T7457,C2789,2025-06-19,Technical,Resolved
+T7458,C2790,2024-03-31,Billing,Resolved
+T7459,C2793,2025-12-14,Billing,Open
+T7460,C2793,2025-12-29,Service Quality,Resolved
+T7461,C2793,2025-12-06,Service Quality,Resolved
+T7462,C2796,2025-02-24,Technical,Resolved
+T7463,C2796,2024-12-26,Technical,Resolved
+T7464,C2798,2024-09-06,Service Quality,Resolved
+T7465,C2798,2024-09-16,Technical,Resolved
+T7466,C2798,2024-06-19,Billing,Resolved
+T7467,C2799,2025-10-12,Service Quality,Resolved
+T7468,C2800,2025-04-23,Other,Resolved
+T7469,C2803,2025-11-04,Technical,Resolved
+T7470,C2803,2025-10-27,Billing,Resolved
+T7471,C2803,2025-12-09,Service Quality,Resolved
+T7472,C2803,2025-10-19,Technical,Resolved
+T7473,C2805,2024-03-12,Other,Resolved
+T7474,C2805,2024-03-31,Service Quality,Resolved
+T7475,C2805,2024-03-21,Other,Resolved
+T7476,C2805,2024-03-30,Billing,Resolved
+T7477,C2805,2024-03-21,Technical,Resolved
+T7478,C2806,2025-04-08,Service Quality,Resolved
+T7479,C2807,2025-05-29,Billing,Resolved
+T7480,C2808,2023-04-15,Service Quality,Resolved
+T7481,C2808,2023-03-17,Billing,Resolved
+T7482,C2811,2025-10-05,Technical,Resolved
+T7483,C2811,2025-10-07,Technical,Resolved
+T7484,C2811,2025-12-04,Technical,Resolved
+T7485,C2813,2024-02-03,Account,Resolved
+T7486,C2814,2024-12-14,Billing,Resolved
+T7487,C2814,2024-01-20,Billing,Resolved
+T7488,C2815,2025-11-10,Technical,Resolved
+T7489,C2816,2025-09-21,Service Quality,Open
+T7490,C2816,2025-05-24,Other,Resolved
+T7491,C2819,2025-12-09,Technical,Resolved
+T7492,C2823,2025-01-28,Technical,Resolved
+T7493,C2823,2024-10-01,Billing,Resolved
+T7494,C2824,2025-04-07,Technical,Resolved
+T7495,C2824,2025-04-12,Technical,Open
+T7496,C2824,2025-08-21,Billing,Resolved
+T7497,C2825,2025-05-17,Technical,Resolved
+T7498,C2826,2024-11-02,Billing,Resolved
+T7499,C2829,2025-07-17,Billing,Resolved
+T7500,C2829,2024-05-30,Technical,Resolved
+T7501,C2829,2024-07-10,Billing,Resolved
+T7502,C2830,2025-05-24,Billing,Resolved
+T7503,C2830,2025-09-27,Billing,Resolved
+T7504,C2831,2024-02-14,Billing,Resolved
+T7505,C2832,2025-05-19,Technical,Open
+T7506,C2832,2025-04-04,Technical,Resolved
+T7507,C2832,2025-04-02,Other,Resolved
+T7508,C2832,2025-05-16,Account,Resolved
+T7509,C2832,2025-04-14,Billing,Open
+T7510,C2832,2025-04-10,Technical,Resolved
+T7511,C2833,2023-07-26,Service Quality,Resolved
+T7512,C2833,2023-08-01,Account,Resolved
+T7513,C2834,2024-06-04,Service Quality,Resolved
+T7514,C2836,2024-11-06,Technical,Resolved
+T7515,C2836,2025-04-04,Technical,Resolved
+T7516,C2836,2024-09-27,Technical,Resolved
+T7517,C2837,2024-10-07,Technical,Open
+T7518,C2838,2025-02-03,Billing,Resolved
+T7519,C2841,2025-02-13,Billing,Resolved
+T7520,C2842,2025-05-21,Billing,Resolved
+T7521,C2844,2024-06-03,Account,Resolved
+T7522,C2845,2025-10-05,Other,Resolved
+T7523,C2846,2025-11-13,Billing,Resolved
+T7524,C2847,2025-09-28,Service Quality,Resolved
+T7525,C2847,2025-11-14,Technical,Resolved
+T7526,C2848,2025-09-16,Technical,Resolved
+T7527,C2848,2025-01-28,Account,Resolved
+T7528,C2848,2023-03-30,Service Quality,Open
+T7529,C2848,2024-01-16,Service Quality,Resolved
+T7530,C2849,2025-12-01,Service Quality,Resolved
+T7531,C2850,2023-10-12,Billing,Resolved
+T7532,C2850,2025-03-09,Technical,Resolved
+T7533,C2850,2025-12-11,Technical,Resolved
+T7534,C2851,2025-05-30,Other,Resolved
+T7535,C2852,2023-10-03,Billing,Resolved
+T7536,C2853,2025-11-30,Technical,Resolved
+T7537,C2855,2024-01-15,Account,Resolved
+T7538,C2855,2024-01-18,Other,Resolved
+T7539,C2857,2025-05-20,Service Quality,Resolved
+T7540,C2861,2025-06-05,Technical,Resolved
+T7541,C2861,2023-11-24,Technical,Open
+T7542,C2862,2025-02-15,Other,Resolved
+T7543,C2863,2025-04-23,Account,Resolved
+T7544,C2864,2025-07-03,Service Quality,Resolved
+T7545,C2866,2025-06-21,Technical,Open
+T7546,C2866,2025-11-26,Technical,Resolved
+T7547,C2866,2025-05-14,Technical,Resolved
+T7548,C2866,2025-11-25,Service Quality,Resolved
+T7549,C2867,2025-09-02,Billing,Resolved
+T7550,C2867,2025-10-12,Technical,Resolved
+T7551,C2867,2025-11-20,Billing,Resolved
+T7552,C2867,2025-09-04,Service Quality,Resolved
+T7553,C2868,2025-06-20,Other,Resolved
+T7554,C2869,2024-04-08,Account,Resolved
+T7555,C2870,2025-08-13,Technical,Resolved
+T7556,C2871,2025-02-17,Technical,Resolved
+T7557,C2871,2025-06-01,Service Quality,Resolved
+T7558,C2871,2025-04-13,Billing,Resolved
+T7559,C2872,2025-03-31,Billing,Open
+T7560,C2872,2024-09-26,Technical,Resolved
+T7561,C2872,2025-12-01,Account,Open
+T7562,C2874,2023-08-02,Technical,Resolved
+T7563,C2876,2025-10-29,Other,Resolved
+T7564,C2876,2025-01-09,Service Quality,Resolved
+T7565,C2876,2024-12-31,Billing,Resolved
+T7566,C2877,2024-03-18,Technical,Resolved
+T7567,C2878,2025-04-20,Account,Resolved
+T7568,C2878,2025-07-23,Technical,Resolved
+T7569,C2879,2024-12-02,Billing,Resolved
+T7570,C2880,2023-07-04,Billing,Resolved
+T7571,C2888,2025-11-20,Service Quality,Resolved
+T7572,C2888,2025-11-27,Technical,Resolved
+T7573,C2890,2023-04-15,Billing,Resolved
+T7574,C2890,2023-07-17,Technical,Resolved
+T7575,C2892,2023-12-20,Service Quality,Resolved
+T7576,C2892,2024-10-07,Other,Resolved
+T7577,C2893,2025-10-13,Technical,Resolved
+T7578,C2893,2025-08-01,Technical,Resolved
+T7579,C2894,2025-03-20,Billing,Resolved
+T7580,C2896,2025-12-13,Service Quality,Resolved
+T7581,C2896,2025-12-20,Other,Resolved
+T7582,C2896,2025-12-23,Billing,Resolved
+T7583,C2896,2025-12-21,Other,Resolved
+T7584,C2897,2025-11-07,Technical,Resolved
+T7585,C2898,2024-12-30,Account,Resolved
+T7586,C2899,2025-12-30,Billing,Resolved
+T7587,C2899,2025-11-30,Technical,Resolved
+T7588,C2899,2024-01-21,Technical,Resolved
+T7589,C2900,2025-09-24,Technical,Resolved
+T7590,C2900,2025-02-23,Service Quality,Resolved
+T7591,C2901,2024-06-22,Technical,Resolved
+T7592,C2901,2024-09-06,Service Quality,Resolved
+T7593,C2903,2024-10-24,Account,Resolved
+T7594,C2903,2023-11-25,Billing,Resolved
+T7595,C2904,2025-12-24,Technical,Resolved
+T7596,C2905,2025-10-13,Technical,Resolved
+T7597,C2905,2024-10-26,Technical,Resolved
+T7598,C2906,2024-11-16,Account,Open
+T7599,C2907,2025-11-10,Account,Resolved
+T7600,C2908,2025-02-15,Technical,Resolved
+T7601,C2908,2025-01-12,Billing,Resolved
+T7602,C2908,2025-11-10,Billing,Resolved
+T7603,C2910,2025-07-31,Billing,Resolved
+T7604,C2912,2025-08-03,Billing,Resolved
+T7605,C2913,2025-07-20,Account,Resolved
+T7606,C2914,2025-10-24,Account,Resolved
+T7607,C2915,2025-11-01,Service Quality,Resolved
+T7608,C2916,2025-10-30,Service Quality,Resolved
+T7609,C2917,2025-10-06,Other,Resolved
+T7610,C2917,2025-09-01,Other,Resolved
+T7611,C2917,2024-10-06,Account,Resolved
+T7612,C2918,2024-09-19,Billing,Resolved
+T7613,C2918,2024-07-16,Technical,Resolved
+T7614,C2919,2023-08-28,Account,Resolved
+T7615,C2921,2025-07-01,Account,Resolved
+T7616,C2921,2025-04-29,Other,Resolved
+T7617,C2922,2025-09-27,Account,Resolved
+T7618,C2927,2023-03-13,Technical,Resolved
+T7619,C2927,2025-02-20,Billing,Resolved
+T7620,C2927,2023-10-26,Technical,Open
+T7621,C2928,2024-11-15,Service Quality,Resolved
+T7622,C2929,2025-12-12,Billing,Resolved
+T7623,C2930,2025-10-09,Other,Resolved
+T7624,C2930,2025-06-02,Billing,Resolved
+T7625,C2931,2025-03-05,Billing,Resolved
+T7626,C2931,2025-04-01,Service Quality,Open
+T7627,C2931,2025-02-16,Service Quality,Resolved
+T7628,C2931,2025-04-19,Account,Resolved
+T7629,C2932,2025-04-14,Technical,Resolved
+T7630,C2932,2025-10-29,Service Quality,Resolved
+T7631,C2933,2025-11-03,Account,Resolved
+T7632,C2934,2025-05-10,Technical,Resolved
+T7633,C2937,2025-09-15,Billing,Resolved
+T7634,C2938,2024-05-15,Billing,Resolved
+T7635,C2939,2024-08-10,Billing,Resolved
+T7636,C2939,2024-06-07,Account,Resolved
+T7637,C2939,2024-03-27,Technical,Resolved
+T7638,C2939,2024-12-03,Technical,Resolved
+T7639,C2939,2024-10-02,Billing,Resolved
+T7640,C2939,2025-02-01,Billing,Resolved
+T7641,C2941,2024-07-30,Account,Resolved
+T7642,C2941,2024-04-17,Technical,Resolved
+T7643,C2941,2024-01-15,Billing,Resolved
+T7644,C2943,2025-05-26,Billing,Resolved
+T7645,C2943,2025-05-13,Billing,Resolved
+T7646,C2944,2025-12-26,Other,Resolved
+T7647,C2947,2025-10-15,Technical,Resolved
+T7648,C2948,2023-10-09,Service Quality,Resolved
+T7649,C2949,2025-03-23,Account,Resolved
+T7650,C2950,2025-09-22,Account,Resolved
+T7651,C2951,2025-05-14,Account,Resolved
+T7652,C2951,2024-04-18,Technical,Resolved
+T7653,C2952,2024-11-16,Billing,Resolved
+T7654,C2953,2025-11-04,Billing,Open
+T7655,C2954,2025-12-30,Technical,Resolved
+T7656,C2955,2023-12-12,Billing,Resolved
+T7657,C2956,2025-12-07,Other,Resolved
+T7658,C2957,2023-12-23,Service Quality,Resolved
+T7659,C2957,2024-03-25,Technical,Resolved
+T7660,C2958,2024-05-26,Service Quality,Resolved
+T7661,C2960,2025-04-23,Technical,Resolved
+T7662,C2960,2025-04-02,Account,Resolved
+T7663,C2962,2024-08-23,Technical,Resolved
+T7664,C2962,2025-05-31,Other,Resolved
+T7665,C2963,2025-03-29,Service Quality,Resolved
+T7666,C2964,2025-11-17,Billing,Open
+T7667,C2965,2024-10-22,Account,Open
+T7668,C2965,2025-06-15,Account,Resolved
+T7669,C2968,2024-06-20,Technical,Resolved
+T7670,C2969,2025-07-09,Billing,Resolved
+T7671,C2969,2025-01-30,Technical,Resolved
+T7672,C2969,2024-06-21,Service Quality,Resolved
+T7673,C2969,2025-03-08,Technical,Resolved
+T7674,C2969,2024-02-09,Service Quality,Resolved
+T7675,C2970,2025-12-06,Billing,Resolved
+T7676,C2970,2025-12-27,Billing,Resolved
+T7677,C2970,2025-11-13,Service Quality,Open
+T7678,C2971,2025-06-10,Technical,Resolved
+T7679,C2971,2025-05-17,Technical,Resolved
+T7680,C2972,2025-04-02,Technical,Resolved
+T7681,C2972,2025-12-08,Billing,Resolved
+T7682,C2974,2025-10-05,Technical,Resolved
+T7683,C2974,2025-11-12,Billing,Resolved
+T7684,C2976,2024-05-21,Account,Resolved
+T7685,C2976,2024-03-25,Billing,Resolved
+T7686,C2976,2024-06-07,Account,Resolved
+T7687,C2978,2025-10-06,Billing,Resolved
+T7688,C2978,2024-12-27,Account,Resolved
+T7689,C2979,2025-07-22,Other,Resolved
+T7690,C2979,2025-01-07,Billing,Resolved
+T7691,C2979,2025-11-10,Service Quality,Resolved
+T7692,C2980,2025-04-03,Technical,Open
+T7693,C2980,2025-05-20,Billing,Open
+T7694,C2981,2024-11-02,Technical,Resolved
+T7695,C2981,2024-05-14,Account,Resolved
+T7696,C2981,2025-08-11,Technical,Resolved
+T7697,C2981,2025-07-09,Account,Resolved
+T7698,C2981,2025-06-15,Service Quality,Resolved
+T7699,C2981,2025-06-20,Technical,Resolved
+T7700,C2982,2023-10-21,Billing,Resolved
+T7701,C2983,2025-11-11,Technical,Resolved
+T7702,C2983,2025-12-12,Service Quality,Open
+T7703,C2983,2025-11-18,Service Quality,Resolved
+T7704,C2983,2025-10-28,Account,Resolved
+T7705,C2986,2025-11-06,Billing,Resolved
+T7706,C2986,2025-11-19,Technical,Resolved
+T7707,C2987,2025-04-21,Technical,Resolved
+T7708,C2987,2025-03-29,Technical,Resolved
+T7709,C2988,2025-12-13,Billing,Resolved
+T7710,C2988,2025-11-14,Billing,Resolved
+T7711,C2990,2025-07-12,Technical,Resolved
+T7712,C2991,2025-12-30,Service Quality,Resolved
+T7713,C2992,2024-11-25,Billing,Open
+T7714,C2993,2025-10-27,Billing,Resolved
+T7715,C2994,2025-04-02,Technical,Resolved
+T7716,C2994,2025-01-18,Billing,Resolved
+T7717,C2994,2025-08-12,Account,Resolved
+T7718,C2995,2023-09-21,Technical,Resolved
+T7719,C2999,2024-05-20,Service Quality,Resolved

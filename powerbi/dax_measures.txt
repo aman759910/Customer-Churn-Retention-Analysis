@@ -1,0 +1,70 @@
+// ===== Customer Churn & Retention: DAX =====
+// Tables: Customers (customers.csv), Tickets (tickets.csv)
+// Relationship: Customers[customer_id] (1) -> Tickets[customer_id] (*), single direction
+
+// ---------- Calculated columns on Customers ----------
+Ticket Count = COUNTROWS ( RELATEDTABLE ( Tickets ) )
+
+Ticket Band =
+SWITCH ( TRUE (),
+    Customers[Ticket Count] = 0, "0 tickets",
+    Customers[Ticket Count] <= 2, "1-2 tickets",
+    Customers[Ticket Count] <= 4, "3-4 tickets",
+    "5+ tickets" )
+
+Ticket Band Sort =
+SWITCH ( TRUE (),
+    Customers[Ticket Count] = 0, 1,
+    Customers[Ticket Count] <= 2, 2,
+    Customers[Ticket Count] <= 4, 3,
+    4 )
+
+Tenure Band =
+SWITCH ( TRUE (),
+    Customers[tenure_months] <= 6, "0-6 months",
+    Customers[tenure_months] <= 12, "7-12 months",
+    Customers[tenure_months] <= 24, "13-24 months",
+    "25+ months" )
+
+Tenure Band Sort =
+SWITCH ( TRUE (),
+    Customers[tenure_months] <= 6, 1,
+    Customers[tenure_months] <= 12, 2,
+    Customers[tenure_months] <= 24, 3,
+    4 )
+
+Churn Month = DATE ( YEAR ( Customers[churn_date] ), MONTH ( Customers[churn_date] ), 1 )
+
+Risk Score =
+IF ( Customers[churned] = "No",
+    IF ( Customers[contract_type] = "Monthly", 2, 0 )
+      + IF ( Customers[Ticket Count] >= 3, 2, 0 )
+      + IF ( Customers[tenure_months] <= 6, 1, 0 ) )
+
+// In the Data view, set "Ticket Band" to sort by "Ticket Band Sort"
+// and "Tenure Band" to sort by "Tenure Band Sort".
+
+// ---------- Measures ----------
+Total Customers = COUNTROWS ( Customers )
+
+Churned Customers = CALCULATE ( COUNTROWS ( Customers ), Customers[churned] = "Yes" )
+
+Active Customers = CALCULATE ( COUNTROWS ( Customers ), Customers[churned] = "No" )
+
+Churn Rate % = DIVIDE ( [Churned Customers], [Total Customers] )
+
+Revenue Lost = CALCULATE ( SUM ( Customers[monthly_charge] ), Customers[churned] = "Yes" )
+
+Revenue Base = SUM ( Customers[monthly_charge] )
+
+Revenue Lost % = DIVIDE ( [Revenue Lost], [Revenue Base] )
+
+At-Risk Customers (score 4-5) =
+CALCULATE ( COUNTROWS ( Customers ), Customers[churned] = "No", Customers[Risk Score] >= 4 )
+
+At-Risk Revenue =
+CALCULATE ( SUM ( Customers[monthly_charge] ), Customers[churned] = "No", Customers[Risk Score] >= 4 )
+
+// ---------- Expected values with no filters (use for testing) ----------
+// Total Customers 2000 | Churned 593 | Churn Rate 29.7% | Revenue Lost 270,107
+// Revenue Base 947,500 | Revenue Lost % 28.5% | At-Risk (4-5) 92 | At-Risk Revenue 40,808
